@@ -1,0 +1,87 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F
+ICON true
+RESULT settling in: white for 5388 ms | mix 36687 > dark 330 > mix 2000 > WHITE 5388 > dark 5627 | frames 121
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 2292 ms | mix 41320 > dark 3775 > WHITE 2292 > dark 6973 | frames 119
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening as it is live, 1: white for 2733 ms | mix 35502 > dark 2205 > WHITE 2733 > dark 9820 | frames 221
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening as it is live, 2: white for 4003 ms | mix 25137 > dark 2415 > mix 202 > WHITE 4003 > mix 197 > dark 6880 | frames 333
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening as it is live, 3: white for 2342 ms | mix 42423 > dark 1443 > mix 167 > WHITE 2342 > mix 220 > dark 9988 | frames 346
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 3353 ms | mix 29975 > dark 1730 > WHITE 3353 > mix 297 > dark 7975 | frames 302
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 2437 ms | mix 21707 > dark 1938 > WHITE 2437 > dark 9920 | frames 186
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening with 200 letters, 1: white for 1615 ms | mix 32825 > dark 2500 > WHITE 1615 > mix 352 > dark 9877 | frames 379
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening with 200 letters, 2: white for 3290 ms | mix 28010 > dark 1408 > mix 177 > WHITE 3290 > dark 10038 | frames 351
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening with 200 letters, 3: white for 3118 ms | mix 24123 > dark 1327 > mix 108 > WHITE 3118 > mix 992 > dark 9218 | frames 384
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 0 ms | mix 35193 > dark 878 > mix 4087 > dark 8847 | frames 332
+   most white on screen in any one frame: 12%
+RESULT settling in: white for 2838 ms | mix 22258 > dark 1568 > mix 172 > WHITE 2838 > mix 270 > dark 9943 | frames 402
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, tiny page (the phone's own time), 1: white for 2583 ms | mix 24133 > dark 843 > mix 188 > WHITE 2583 > dark 9877 | frames 168
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, tiny page (the phone's own time), 2: white for 2145 ms | mix 19867 > dark 1395 > mix 287 > WHITE 2145 > mix 188 > dark 10035 | frames 362
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 2163 ms | mix 26237 > dark 1048 > mix 270 > WHITE 2163 > mix 132 > dark 10017 | frames 396
+   most white on screen in any one frame: 100%
+RESULT settling in: white for 2800 ms | mix 20330 > dark 1303 > mix 77 > WHITE 2800 > mix 202 > dark 9855 | frames 426
+   most white on screen in any one frame: 100%
+RESULT OLD ICON, opening as it is live, again: white for 2398 ms | mix 26273 > dark 1130 > mix 282 > WHITE 2398 > dark 9817 | frames 202
+   most white on screen in any one frame: 100%
+968E1BE014DF457A86235F1DF9338652.webclip
+C47A055488804C54B88B4C8625F51366.webclip
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/968E1BE014DF457A86235F1DF9338652.webclip:
+StagedCookies
+Storage
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/968E1BE014DF457A86235F1DF9338652.webclip/StagedCookies:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/968E1BE014DF457A86235F1DF9338652.webclip/Storage:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/C47A055488804C54B88B4C8625F51366.webclip:
+ApplicationManifest
+Cookies
+icon.png
+Info.plist
+Storage
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/C47A055488804C54B88B4C8625F51366.webclip/Cookies:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C3F5B6D3-0E59-4738-A0F5-E2FCAD02886F/data/Library/WebClips/C47A055488804C54B88B4C8625F51366.webclip/Storage:
+___IndexedDB
+AlternativeService.sqlite
+AlternativeService.sqlite-shm
+AlternativeService.sqlite-wal
+Default
+MediaCache
+MediaKeys
+NetworkCache
+observations.db
+{
+  "ApplicationBundleVersion" => 1
+  "ClassicMode" => 0
+  "ConfigurationIsManaged" => 0
+  "ContentMode" => "UIWebClipContentModeRecommended"
+  "Eligibility" => 0
+  "FullScreen" => 1
+  "IconIsPrecomposed" => 0
+  "IconIsScreenShotBased" => 0
+  "IgnoreManifestScope" => 0
+  "IsAppClip" => 0
+  "Orientations" => 0
+  "PlaceholderBundleIdentifier" => "com.apple.WebKit.PushBundle.C47A055488804C54B88B4C8625F51366"
+  "ScenelessBackgroundLaunch" => 0
+  "Title" => "Dark Test"
+  "TrustedClientBundleIdentifiers" => [
+    0 => "com.apple.mobilesafari"
+  ]
+  "URL" => "http://localhost:8820/pro/?app=1"
+  "WebClipStatusBarStyle" => "UIWebClipStatusBarStyleLegacyBlack"
+}

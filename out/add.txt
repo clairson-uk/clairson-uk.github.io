@@ -1,0 +1,9 @@
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND More
+FOUND Share
+NOT FOUND ["Add to Home Screen"]
+FOUND second More
+FOUND Add to Home Screen
+FOUND Add in bar, try 0
+ICON true
