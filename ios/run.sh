@@ -1,6 +1,6 @@
 #!/bin/bash
 # an icon is added while the page is the OLD one, then the page is fixed. The icon is never touched again.
-set -x; cd "$(dirname "$0")"; R=$PWD/../out; mkdir -p $R; S=$PWD/../site
+set -x; PS4='+ $(date +%T) '; cd "$(dirname "$0")"; R=$PWD/../out; mkdir -p $R; S=$PWD/../site
 xcrun simctl list runtimes | tail -8; xcrun simctl list devicetypes | grep -i "iphone 1[67]" | tail -6
 RT=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS'];r.sort(key=lambda x:[int(n) for n in x['version'].split('.')]);print(r[-1]['identifier'])")
 U=$(xcrun simctl create T "iPhone 17" $RT) || U=$(xcrun simctl create T "iPhone 16" $RT); echo "RUNTIME $RT $U" | tee -a $R/ios.txt
