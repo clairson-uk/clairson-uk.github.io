@@ -13,9 +13,13 @@ L(){ KILL; xcrun simctl io $U recordVideo --codec h264 --force $R/v.mov >/dev/nu
 ADD(){ xcrun simctl openurl $U http://localhost:8820/pro/; sleep 12; T testAdd; xcrun simctl io $U screenshot $R/ios-added-$1.png >/dev/null 2>&1; }
 xcrun simctl ui $U appearance light
 echo old > $S/MODE; ADD old
-echo new-pic > $S/MODE; L "settling in" x0; L "settling in" x1
-for i in 1 2 3; do L "OLD ICON, helper on the phone, $i" s$i; done
-echo shell > $S/MODE; L "settling in" y0; L "settling in" y1
-for i in 1 2 3; do L "OLD ICON, phone's own web cache, no helper, $i" w$i; done
+echo now > $S/MODE; L "settling in" x0; L "settling in" x1
+for i in 1 2 3; do L "OLD ICON, opening as it is live, $i" a$i; done
+echo words > $S/MODE; L "settling in" y0; L "settling in" y1
+for i in 1 2 3; do L "OLD ICON, opening with 200 letters, $i" b$i; done
+echo floor > $S/MODE; L "settling in" z0; L "settling in" z1
+for i in 1 2; do L "OLD ICON, tiny page (the phone's own time), $i" c$i; done
+echo now > $S/MODE; L "settling in" q0; L "settling in" q1
+L "OLD ICON, opening as it is live, again" a4
 rm -f $R/v.mov; ls -R ~/Library/Developer/CoreSimulator/Devices/$U/data/Library/WebClips 2>/dev/null | head -30 | tee -a $R/ios.txt
 for f in ~/Library/Developer/CoreSimulator/Devices/$U/data/Library/WebClips/*/Info.plist; do plutil -p "$f"; done 2>/dev/null | tee -a $R/ios.txt
