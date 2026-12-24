@@ -1,0 +1,858 @@
++ PS4='+ $(date +%T) '
+++ 19:20:12 dirname ios/run.sh
++ 19:20:12 cd ios
++ 19:20:12 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 19:20:12 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 19:20:12 S=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site
++ 19:20:12 tail -8
++ 19:20:12 xcrun simctl list runtimes
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
++ 19:20:46 xcrun simctl list devicetypes
++ 19:20:46 tail -6
++ 19:20:46 grep -i 'iphone 1[67]'
+iPhone 17 (com.apple.CoreSimulator.SimDeviceType.iPhone-17)
+iPhone 16 Pro (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro)
+iPhone 16 Pro Max (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max)
+iPhone 16e (com.apple.CoreSimulator.SimDeviceType.iPhone-16e)
+iPhone 16 (com.apple.CoreSimulator.SimDeviceType.iPhone-16)
+iPhone 16 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus)
+++ 19:20:47 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
+++ 19:20:47 xcrun simctl list runtimes -j
++ 19:20:47 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-2
+++ 19:20:47 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-2
++ 19:20:47 U=822831EA-67FF-474E-B28A-86A3FD5DFF85
++ 19:20:47 echo 'RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 822831EA-67FF-474E-B28A-86A3FD5DFF85'
++ 19:20:47 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 822831EA-67FF-474E-B28A-86A3FD5DFF85
++ 19:20:47 xcrun simctl boot 822831EA-67FF-474E-B28A-86A3FD5DFF85
++ 19:20:50 xcrun simctl bootstatus 822831EA-67FF-474E-B28A-86A3FD5DFF85 -b
++ 19:22:24 python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site/server.py 8820 0.12 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-server.log
++ 19:22:24 sleep 1
++ 19:22:27 xcodegen generate -q
++ 19:22:35 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -quiet
++ 19:22:35 tail -5
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:822831EA-67FF-474E-B28A-86A3FD5DFF85, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:822831EA-67FF-474E-B28A-86A3FD5DFF85, OS:26.2, name:T }
++ 19:25:26 xcrun simctl ui 822831EA-67FF-474E-B28A-86A3FD5DFF85 appearance light
++ 19:25:29 echo old
++ 19:25:29 ADD old
++ 19:25:29 xcrun simctl openurl 822831EA-67FF-474E-B28A-86A3FD5DFF85 http://localhost:8820/pro/
++ 19:25:32 sleep 12
++ 19:25:46 T testAdd
++ 19:25:47 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testAdd
++ 19:25:47 grep -vE '^\s*(t =|Test|$)'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50866)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51272)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52201)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 19:28:47 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
++ 19:28:47 tail -12
+FOUND xmark.circle.fill
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND More
+FOUND Share
+NOT FOUND ["Add to Home Screen"]
+FOUND second More
+FOUND Add to Home Screen
+FOUND Add in bar, try 0
+ICON true
++ 19:28:47 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-old.png
++ 19:28:51 echo new-pic
++ 19:28:51 L 'settling in' x0
++ 19:28:51 KILL
++ 19:28:51 ps ax
++ 19:28:51 grep -iE 'webapp|Web\.app|WebKit'
++ 19:28:51 grep -v grep
++ 19:28:51 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:28:51 awk '{print $1}'
++ 19:28:51 xargs kill -9
++ 19:28:51 sleep 2
++ 19:28:53 V=13460
++ 19:28:53 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:28:54 sleep 2
++ 19:28:56 T testLaunch
++ 19:28:56 grep -vE '^\s*(t =|Test|$)'
++ 19:28:56 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:29:46 tail -12
++ 19:29:46 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:29:46 kill -INT 13460
++ 19:29:46 wait 13460
++ 19:29:52 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-x0.jpg all
++ 19:29:52 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53458)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 6957 ms | mix 30843 > dark 1932 > mix 525 > WHITE 6957 > dark 5803 | frames 103
+   most white on screen in any one frame: 100%
++ 19:30:11 L 'settling in' x1
++ 19:30:11 KILL
++ 19:30:11 ps ax
++ 19:30:11 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:30:11 grep -iE 'webapp|Web\.app|WebKit'
++ 19:30:11 grep -v grep
++ 19:30:11 awk '{print $1}'
++ 19:30:11 xargs kill -9
++ 19:30:12 sleep 2
++ 19:30:15 V=16370
++ 19:30:15 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:30:15 sleep 2
++ 19:30:17 T testLaunch
++ 19:30:17 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:30:17 grep -vE '^\s*(t =|Test|$)'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54723)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 19:31:10 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:31:10 tail -12
++ 19:31:10 kill -INT 16370
++ 19:31:10 wait 16370
++ 19:31:10 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-x1.jpg all
++ 19:31:10 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 3037 ms | mix 36213 > dark 1015 > mix 260 > WHITE 3037 > mix 75 > dark 9047 | frames 181
+   most white on screen in any one frame: 100%
++ 19:31:25 for i in 1 2 3
++ 19:31:25 L 'OLD ICON, helper on the phone, 1' s1
++ 19:31:25 KILL
++ 19:31:25 ps ax
++ 19:31:25 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:31:25 grep -iE 'webapp|Web\.app|WebKit'
++ 19:31:25 grep -v grep
++ 19:31:25 xargs kill -9
++ 19:31:25 awk '{print $1}'
++ 19:31:26 sleep 2
++ 19:31:28 V=19895
++ 19:31:28 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:31:28 sleep 2
++ 19:31:30 T testLaunch
++ 19:31:30 grep -vE '^\s*(t =|Test|$)'
++ 19:31:30 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55260)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 19:32:11 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:32:11 tail -12
++ 19:32:11 kill -INT 19895
++ 19:32:11 wait 19895
++ 19:32:12 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 19:32:12 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, helper on the phone, 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-s1.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55269)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, helper on the phone, 1: white for 3968 ms | mix 25397 > dark 1210 > mix 165 > WHITE 3968 > dark 7975 | frames 279
+   most white on screen in any one frame: 100%
++ 19:32:31 for i in 1 2 3
++ 19:32:31 L 'OLD ICON, helper on the phone, 2' s2
++ 19:32:31 KILL
++ 19:32:31 ps ax
++ 19:32:31 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:32:31 grep -iE 'webapp|Web\.app|WebKit'
++ 19:32:31 awk '{print $1}'
++ 19:32:31 xargs kill -9
++ 19:32:31 grep -v grep
++ 19:32:32 sleep 2
++ 19:32:34 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:32:34 V=23509
++ 19:32:34 sleep 2
++ 19:32:36 T testLaunch
++ 19:32:36 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:32:36 grep -vE '^\s*(t =|Test|$)'
++ 19:33:28 tail -12
++ 19:33:28 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:33:28 kill -INT 23509
++ 19:33:28 wait 23509
++ 19:33:28 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, helper on the phone, 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-s2.jpg all
++ 19:33:28 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55938)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55960)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, helper on the phone, 2: white for 3375 ms | mix 37102 > dark 1848 > WHITE 3375 > mix 1137 > dark 6933 | frames 362
+   most white on screen in any one frame: 100%
++ 19:34:02 for i in 1 2 3
++ 19:34:02 L 'OLD ICON, helper on the phone, 3' s3
++ 19:34:02 KILL
++ 19:34:02 ps ax
++ 19:34:02 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:34:02 grep -iE 'webapp|Web\.app|WebKit'
++ 19:34:02 grep -v grep
++ 19:34:02 awk '{print $1}'
++ 19:34:02 xargs kill -9
++ 19:34:04 sleep 2
++ 19:34:06 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:34:06 V=28054
++ 19:34:06 sleep 2
++ 19:34:08 T testLaunch
++ 19:34:08 grep -vE '^\s*(t =|Test|$)'
++ 19:34:08 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56590)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 19:35:02 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:35:02 tail -12
++ 19:35:02 kill -INT 28054
++ 19:35:02 wait 28054
++ 19:35:02 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, helper on the phone, 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-s3.jpg all
++ 19:35:02 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56601)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, helper on the phone, 3: white for 4598 ms | mix 35607 > dark 1407 > mix 262 > WHITE 4598 > dark 7653 | frames 250
+   most white on screen in any one frame: 100%
++ 19:35:34 echo shell
++ 19:35:34 L 'settling in' y0
++ 19:35:34 KILL
++ 19:35:34 ps ax
++ 19:35:35 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:35:35 grep -iE 'webapp|Web\.app|WebKit'
++ 19:35:35 grep -v grep
++ 19:35:35 awk '{print $1}'
++ 19:35:35 xargs kill -9
++ 19:35:36 sleep 2
++ 19:35:38 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:35:38 V=32132
++ 19:35:38 sleep 2
++ 19:35:40 T testLaunch
++ 19:35:40 grep -vE '^\s*(t =|Test|$)'
++ 19:35:40 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58129)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 19:36:37 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:36:37 tail -12
++ 19:36:37 kill -INT 32132
++ 19:36:37 wait 32132
++ 19:36:39 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-y0.jpg all
++ 19:36:39 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58149)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58150)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 2540 ms | mix 38470 > dark 2355 > WHITE 2540 > dark 8602 | frames 136
+   most white on screen in any one frame: 100%
++ 19:37:02 L 'settling in' y1
++ 19:37:02 KILL
++ 19:37:02 ps ax
++ 19:37:02 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:37:02 grep -v grep
++ 19:37:02 grep -iE 'webapp|Web\.app|WebKit'
++ 19:37:02 awk '{print $1}'
++ 19:37:02 xargs kill -9
++ 19:37:02 sleep 2
++ 19:37:05 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:37:05 V=34999
++ 19:37:05 sleep 2
++ 19:37:07 T testLaunch
++ 19:37:07 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:37:07 grep -vE '^\s*(t =|Test|$)'
++ 19:37:51 tail -12
++ 19:37:51 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:37:51 kill -INT 34999
++ 19:37:51 wait 34999
++ 19:37:51 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-y1.jpg all
++ 19:37:51 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59548)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 3853 ms | mix 27640 > dark 728 > mix 332 > WHITE 3853 > mix 317 > dark 8212 | frames 198
+   most white on screen in any one frame: 100%
++ 19:38:19 for i in 1 2 3
++ 19:38:19 L 'OLD ICON, phone'\''s own web cache, no helper, 1' w1
++ 19:38:19 KILL
++ 19:38:19 ps ax
++ 19:38:19 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:38:19 grep -iE 'webapp|Web\.app|WebKit'
++ 19:38:19 grep -v grep
++ 19:38:19 awk '{print $1}'
++ 19:38:19 xargs kill -9
++ 19:38:20 sleep 2
++ 19:38:22 V=38516
++ 19:38:22 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:38:22 sleep 2
++ 19:38:24 T testLaunch
++ 19:38:24 grep -vE '^\s*(t =|Test|$)'
++ 19:38:24 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:39:15 tail -12
++ 19:39:15 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:39:15 kill -INT 38516
++ 19:39:15 wait 38516
++ 19:39:16 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 19:39:16 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, phone'\''s own web cache, no helper, 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-w1.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60838)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60851)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, phone's own web cache, no helper, 1: white for 3862 ms | mix 33055 > dark 1710 > mix 253 > WHITE 3862 > mix 1525 > dark 6658 | frames 292
+   most white on screen in any one frame: 100%
++ 19:39:53 for i in 1 2 3
++ 19:39:53 L 'OLD ICON, phone'\''s own web cache, no helper, 2' w2
++ 19:39:53 KILL
++ 19:39:54 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:39:54 ps ax
++ 19:39:54 grep -v grep
++ 19:39:54 awk '{print $1}'
++ 19:39:54 grep -iE 'webapp|Web\.app|WebKit'
++ 19:39:54 xargs kill -9
++ 19:39:55 sleep 2
++ 19:39:57 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:39:57 V=42751
++ 19:39:57 sleep 2
++ 19:39:59 T testLaunch
++ 19:39:59 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:39:59 grep -vE '^\s*(t =|Test|$)'
++ 19:40:46 tail -12
++ 19:40:46 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:40:46 kill -INT 42751
++ 19:40:46 wait 42751
++ 19:40:46 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, phone'\''s own web cache, no helper, 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-w2.jpg all
++ 19:40:46 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61729)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61742)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, phone's own web cache, no helper, 2: white for 3283 ms | mix 27820 > dark 1005 > mix 165 > WHITE 3283 > mix 330 > dark 9530 | frames 293
+   most white on screen in any one frame: 100%
++ 19:41:25 for i in 1 2 3
++ 19:41:25 L 'OLD ICON, phone'\''s own web cache, no helper, 3' w3
++ 19:41:25 KILL
++ 19:41:25 ps ax
++ 19:41:25 grep '822831EA-67FF-474E-B28A-86A3FD5DFF85\|CoreSimulator'
++ 19:41:25 grep -iE 'webapp|Web\.app|WebKit'
++ 19:41:25 grep -v grep
++ 19:41:25 awk '{print $1}'
++ 19:41:25 xargs kill -9
++ 19:41:27 sleep 2
++ 19:41:29 V=47179
++ 19:41:29 xcrun simctl io 822831EA-67FF-474E-B28A-86A3FD5DFF85 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:41:29 sleep 2
++ 19:41:31 T testLaunch
++ 19:41:31 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=822831EA-67FF-474E-B28A-86A3FD5DFF85 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 19:41:31 grep -vE '^\s*(t =|Test|$)'
++ 19:42:31 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 19:42:31 tail -12
++ 19:42:32 kill -INT 47179
++ 19:42:32 wait 47179
++ 19:42:32 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 19:42:32 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, phone'\''s own web cache, no helper, 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-w3.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63241)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, phone's own web cache, no helper, 3: white for 4520 ms | mix 40517 > dark 1395 > WHITE 4520 > dark 7415 | frames 185
+   most white on screen in any one frame: 100%
++ 19:42:59 rm -f /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 19:42:59 ls -R /Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips
++ 19:42:59 head -30
++ 19:42:59 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+5A86E519B0F6424FBB532A46ADD80265.webclip
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips/5A86E519B0F6424FBB532A46ADD80265.webclip:
+ApplicationManifest
+Cookies
+icon.png
+Info.plist
+Storage
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips/5A86E519B0F6424FBB532A46ADD80265.webclip/Cookies:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips/5A86E519B0F6424FBB532A46ADD80265.webclip/Storage:
+___IndexedDB
+AlternativeService.sqlite
+AlternativeService.sqlite-shm
+AlternativeService.sqlite-wal
+Default
+MediaCache
+MediaKeys
+NetworkCache
+observations.db
+observations.db-shm
+observations.db-wal
+salt
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips/5A86E519B0F6424FBB532A46ADD80265.webclip/Storage/___IndexedDB:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/822831EA-67FF-474E-B28A-86A3FD5DFF85/data/Library/WebClips/5A86E519B0F6424FBB532A46ADD80265.webclip/Storage/Default:
+KeVEMu-2qEggwZ_RK-YjGZZ3skqVIVUjV8yj5avtzKQ
+salt
++ 19:42:59 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+{
+  "ApplicationBundleVersion" => 1
+  "ClassicMode" => 0
+  "ConfigurationIsManaged" => 0
+  "ContentMode" => "UIWebClipContentModeRecommended"
+  "Eligibility" => 0
+  "FullScreen" => 1
+  "IconIsPrecomposed" => 0
+  "IconIsScreenShotBased" => 0
+  "IgnoreManifestScope" => 0
+  "IsAppClip" => 0
+  "Orientations" => 0
+  "PlaceholderBundleIdentifier" => "com.apple.WebKit.PushBundle.5A86E519B0F6424FBB532A46ADD80265"
+  "ScenelessBackgroundLaunch" => 0
+  "Title" => "Dark Test"
+  "TrustedClientBundleIdentifiers" => [
+    0 => "com.apple.mobilesafari"
+  ]
+  "URL" => "http://localhost:8820/pro/?app=1"
+  "WebClipStatusBarStyle" => "UIWebClipStatusBarStyleLegacyBlack"
+}
