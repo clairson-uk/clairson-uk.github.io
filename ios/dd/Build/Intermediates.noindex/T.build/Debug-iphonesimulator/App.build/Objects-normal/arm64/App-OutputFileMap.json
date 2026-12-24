@@ -1,0 +1,18 @@
+{
+  "" : {
+    "diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App-master.dia",
+    "emit-module-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App-master-emit-module.dia",
+    "swift-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App-master.swiftdeps"
+  },
+  "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/App/App.swift" : {
+    "const-values" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.d",
+    "diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.dia",
+    "index-unit-output-path" : "/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.o",
+    "llvm-bc" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.bc",
+    "object" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.o",
+    "swift-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/App.build/Objects-normal/arm64/App~partial.swiftmodule"
+  }
+}

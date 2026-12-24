@@ -1,0 +1,26 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=2FD99850-CBCE-4AF0-815D-74FDD9B68CE3 -derivedDataPath dd "-only-testing:UITests/UITests/testRemove"
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2FD99850-CBCE-4AF0-815D-74FDD9B68CE3, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:2FD99850-CBCE-4AF0-815D-74FDD9B68CE3, OS:26.2, name:T }
+2026-12-24 19:14:10.056649+0000 UITests-Runner[31104:90575] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-24 19:14:10.085691+0000 UITests-Runner[31104:90575] [Default] Running tests...
+2026-12-24 19:14:10.253417+0000 UITests-Runner[31104:90685] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 19:14:10.299850+0000 UITests-Runner[31104:90683] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+NOT FOUND ["Remove App"]
+FOUND Delete Bookmark
+NOT FOUND ["Delete App"]
+NOT FOUND ["Remove Bookmark"]
+FOUND Delete
+NOT FOUND ["Delete App"]
+NOT FOUND ["Delete Bookmark"]
+NOT FOUND ["Delete"]
+ICON LEFT false
+	 Executed 1 test, with 0 failures (0 unexpected) in 143.155 (143.156) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 143.155 (143.157) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 143.155 (143.159) seconds
+2026-12-24 19:16:39.733 xcodebuild[30407:88800] [MT] IDETestOperationsObserverDebug: 165.332 elapsed -- Testing started completed.
+2026-12-24 19:16:39.733 xcodebuild[30407:88800] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 19:16:39.733 xcodebuild[30407:88800] [MT] IDETestOperationsObserverDebug: 165.333 sec, +165.333 sec -- end
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Logs/Test/Test-T-2026.12.24_19-13-54-+0000.xcresult
+** TEST EXECUTE SUCCEEDED **
