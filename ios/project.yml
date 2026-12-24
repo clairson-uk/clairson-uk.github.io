@@ -1,0 +1,21 @@
+name: T
+options:
+  bundleIdPrefix: test.phone
+targets:
+  App:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [App]
+    settings: {GENERATE_INFOPLIST_FILE: YES, PRODUCT_BUNDLE_IDENTIFIER: test.phone.app, CODE_SIGNING_ALLOWED: NO}
+  UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [UITests]
+    dependencies: [{target: App}]
+    settings: {GENERATE_INFOPLIST_FILE: YES, PRODUCT_BUNDLE_IDENTIFIER: test.phone.uitests}
+schemes:
+  T:
+    build: {targets: {App: all, UITests: [test]}}
+    test: {targets: [UITests]}

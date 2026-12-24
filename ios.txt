@@ -1,0 +1,1 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 5F5DED9C-126C-4526-976D-B7FE18D6FF4C
