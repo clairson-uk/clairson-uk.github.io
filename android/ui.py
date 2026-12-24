@@ -40,3 +40,9 @@ if __name__=='__main__':
             if r: sh('input','tap',str(r[0]),str(r[1])); print('tapped icon'); sys.exit()
             sh('input','swipe','900','1200','100','1200','200') if k<2 else sh('input','swipe','540','1900','540','500','200'); time.sleep(1.2)
         print('NO ICON',re.findall(r'(?:text|content-desc)="([^"]+)"',dump())[:40])
+    if c=='where':
+        sh('input','keyevent','3'); time.sleep(1.5)
+        for k in range(4):
+            r=find([sys.argv[2],sys.argv[2]+'*'],dump())
+            if r: time.sleep(1.5); r=find([sys.argv[2],sys.argv[2]+'*'],dump()) or r; print(r[0],r[1]); sys.exit()
+            sh('input','swipe','900','1200','100','1200','200'); time.sleep(1.5)
