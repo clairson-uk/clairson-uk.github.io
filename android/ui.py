@@ -26,9 +26,11 @@ def tap(words,wait=6,must=True):
     return False
 if __name__=='__main__':
     c=sys.argv[1]
+    if c=='hush':
+        for w in (['No thanks'],['Got it'],['Accept & continue'],['Use without an account'],['More','Skip']): tap(w,1,False)
     if c=='add':
         for w in (['No thanks'],['Got it'],['Accept & continue'],['Use without an account'],['More','Skip']): tap(w,0,False)
-        tap(['More options','Customize and control Google Chrome*'],8); time.sleep(1.5)
+        tap(['More options','Customize and control Google Chrome*','Update available*','More options*'],8); time.sleep(1.5)
         if not tap(['Add to Home screen','Install app','Add to home screen'],3,False):
             sh('input','swipe','700','1700','700','700','300'); time.sleep(1); tap(['Add to Home screen','Install app','Add to home screen'],5)
         time.sleep(2); tap(['Install','Add to Home screen'],3,False); time.sleep(1.5); tap(['Install','Add'],5); time.sleep(3)

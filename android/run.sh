@@ -9,7 +9,7 @@ L(){ adb shell input keyevent 3; sleep 1; adb shell am force-stop com.android.ch
  XY=$(python3 ui.py where "$3"); [ -z "$XY" ] && { echo "NOT OPENED $1: no icon" | tee -a $R/android.txt; return; }
  adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4 & sleep 1; adb shell input tap $XY; sleep 9.5; wait %% 2>/dev/null; sleep 1; adb pull /sdcard/v.mp4 $R/v.mp4 >/dev/null 2>&1; python3 ../analyze.py $R/v.mp4 "$1" ${2:-/tmp/x.jpg} all 2>/dev/null | tee -a $R/android.txt; }
 adb shell cmd uimode night no
-echo old > $S/MODE; OPEN http://localhost:8820/pro/; sleep 25; adb exec-out screencap -p > $R/android-0.png; python3 ui.py add 5 | tee -a $R/android.txt; adb shell input keyevent 3; sleep 2; adb exec-out screencap -p > $R/android-added.png
+echo old > $S/MODE; OPEN http://localhost:8820/pro/; sleep 20; python3 ui.py hush; OPEN http://localhost:8820/pro/; sleep 15; adb exec-out screencap -p > $R/android-0.png; python3 ui.py add 5 | tee -a $R/android.txt; adb shell input keyevent 3; sleep 2; adb exec-out screencap -p > $R/android-added.png
 L "Android, light, old page 1" $R/android-a1.jpg "Dark Test"; L "Android, light, old page 2" $R/android-a2.jpg "Dark Test"
 echo new-pic > $S/MODE; L "Android, light, SAME ICON, first opening after the fix" $R/android-b0.jpg "Dark Test"
 L "Android, light, SAME ICON, after the fix 1" $R/android-b1.jpg "Dark Test"; L "Android, light, SAME ICON, after the fix 2" $R/android-b2.jpg "Dark Test"
