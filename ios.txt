@@ -1,0 +1,56 @@
+PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-5 26.7.3 arm64
+objc[18575]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107124310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106bb0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+RESULT warming up: 330 frames, the home screen is 10.3% white, the whitest frame of all 26.4%, whitest once the app is up 0.2%
+objc[22078]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a998310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a10c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+RESULT light, first: 395 frames, the home screen is 11.4% white, the whitest frame of all 19.7%, whitest once the app is up 0.2%
+objc[26201]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105bb8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106048398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+RESULT light, again: 380 frames, the home screen is 11.4% white, the whitest frame of all 20.0%, whitest once the app is up 0.2%
+objc[30618]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10bdb4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a90c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+RESULT dark: 353 frames, the home screen is 2.2% white, the whitest frame of all 10.5%, whitest once the app is up 0.2%
+objc[34744]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10bdc4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a90c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   the page opens in the app
+SIZE size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 421
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+FAIL a calendar file opens the share sheet  []
+FAIL the printer screen opens  [Attributes: Application, 0x118158dc0, pid: 34984, label: 'Phone Test' Element subtree:  →Application, 0x118158dc0, pid: 34984, label: 'Phone Test'     Window (Main), 0x118158f00, {{0.0, 0.0}, {402.0, 874.0}}       Other, 0x118159a40, {{0.0, 0.0}, {402.0, 874.0}}         Other, 0x118159b80, {{0.0, 0.]
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   no email app: it says what to do
+FAIL a yes or no question works  []
+FAIL button Copy words is there  []
+FAIL copying works  []
+FAIL button Use camera is there  []
+CAMERA  |  | []
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/UITests/UITests.swift:28: error: -[UITests.UITests testInside] : Failed to tap "Phone Test page" StaticText: No matches found for first query match sequence: `Descendants matching type WebView` -> `Descendants matching type StaticText` -> `Elements matching predicate '"Phone Test page" IN identifiers'`, given input App element pid: 34984
+objc[44059]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10816c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1089bc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   ready for a job
+ok   it offers a ping in the app's own words
+ok   then the phone asks
+ok   no ping while they are looking
+AWAY
+ok   app closed: the ping comes when it's done
+ok   back in the app, the answer is there
+objc[47491]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1066e8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106790398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   opens with the phone's biggest text
+BIG size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 421
+objc[49497]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108c08310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108cb0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+RESULT no internet, very first opening: 446 frames, the home screen is 11.4% white, the whitest frame of all 19.5%, whitest once the app is up 0.0%
+objc[53823]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106368310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106410398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   no internet: our own screen
+objc[54750]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108ed4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108f5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   it opens by itself when the internet is back
+-rw-rw-r--@ 1 runner  staff  1896240 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0001.JPG
+-rw-rw-r--@ 1 runner  staff  2604768 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0002.JPG
+-rw-rw-r--@ 1 runner  staff  2505426 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0003.JPG
+-rw-rw-r--@ 1 runner  staff  1268382 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0004.JPG
+-rw-rw-r--@ 1 runner  staff  1852262 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0005.JPG
+-rw-rw-r--@ 1 runner  staff  2808983 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0006.HEIC
+-rw-r--r--@ 1 runner  staff    22828 Dec 24 20:06 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0007.PNG
+-rw-r--r--@ 1 runner  staff    12839 Dec 24 20:07 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0008.MP4
+crash reports of the app: 0

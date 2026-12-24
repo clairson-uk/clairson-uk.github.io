@@ -1,0 +1,349 @@
++ PS4='+ $(date +%T) '
+++ 19:47:58 dirname run.sh
++ 19:47:58 cd .
++ 19:47:58 W=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io
++ 19:47:58 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out
++ 19:47:58 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out /tmp/shots /tmp/cert
++ 19:47:58 chmod 777 /tmp/shots
+++ 19:47:58 sort -V
+++ 19:47:58 tail -1
+++ 19:47:58 ls -d /Applications/Xcode_26.0.1.app /Applications/Xcode_26.0.app /Applications/Xcode_26.1.1.app /Applications/Xcode_26.1.app /Applications/Xcode_26.2.0.app /Applications/Xcode_26.2.app /Applications/Xcode_26.3.0.app /Applications/Xcode_26.3.app /Applications/Xcode_26.4.1.app /Applications/Xcode_26.4.app /Applications/Xcode_26.5.0.app /Applications/Xcode_26.5.app /Applications/Xcode_26.6.0.app /Applications/Xcode_26.6.app
++ 19:47:58 sudo xcode-select -s /Applications/Xcode_26.6.0.app
++ 19:47:58 xcodebuild -version
+Xcode 26.6
+Build version 17F113
++ 19:47:59 cat
++ 19:47:59 ls /tmp/cert
+ca.crt
+ca.key
+ca.srl
+s.crt
+s.csr
+s.key
+x.cnf
++ 19:47:59 sudo tee -a /etc/hosts
++ 19:47:59 echo '127.0.0.1 www.phonetest.test phonetest.test'
+127.0.0.1 www.phonetest.test phonetest.test
++ 19:47:59 touch /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 19:47:59 chmod 666 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 19:47:59 UPS
+++ 19:47:59 which python3
++ 19:47:59 sudo -b nohup /opt/homebrew/bin/python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/site/server.py /tmp/cert /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 19:47:59 sleep 2
++ 19:48:01 curl -sk https://www.phonetest.test/pro/
++ 19:48:01 head -c 80
+<!DOCTYPE html><html lang="en" style="background:#060813"><head><meta charset="u+ 19:48:02 npm ci
++ 19:48:02 tail -2
+
+found 0 vulnerabilities
++ 19:48:04 npm run sync
++ 19:48:04 tail -12
+
+✔ Copying web assets from www to ios/App/App/public in 3.02ms
+✔ Creating capacitor.config.json in ios/App/App in 399.54μs
+✔ copy ios in 9.94ms
+✔ Updating iOS plugins in 315.50μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 2 Capacitor plugins for ios:
+       @capacitor/filesystem@9.0.0
+       @capacitor/share@9.0.3
+✔ update ios in 17.83ms
+[info] Sync finished in 0.038s
++ 19:48:04 D='generic/platform=iOS Simulator'
++ 19:48:04 xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=NO build
++ 19:49:31 B=0
++ 19:49:31 grep -E 'error:|warning: .*App/|BUILD' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 19:49:31 sort -u
++ 19:49:31 head -40
++ 19:49:31 tee /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
+** BUILD SUCCEEDED **
++ 19:49:31 '[' 0 = 0 ']'
++ 19:49:31 xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination generic/platform=iOS -derivedDataPath ddr CODE_SIGNING_ALLOWED=NO build
++ 19:50:16 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
++ 19:50:16 sort -u
++ 19:50:16 sed 's/^/release for a real phone: /'
++ 19:50:16 grep -E 'error:|BUILD' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
+release for a real phone: ** BUILD SUCCEEDED **
+++ 19:50:16 find dd/Build/Products -name '*.app' -maxdepth 2
+++ 19:50:16 head -1
++ 19:50:16 A=dd/Build/Products/Debug-iphonesimulator/App.app
++ 19:50:16 du -sh dd/Build/Products/Debug-iphonesimulator/App.app ddr/Build/Products/Release-iphoneos/App.app
++ 19:50:16 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
+5.9M	dd/Build/Products/Debug-iphonesimulator/App.app
+2.1M	ddr/Build/Products/Release-iphoneos/App.app
++ 19:50:16 plutil -p dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist
++ 19:50:16 grep -E 'Device|Orient|Minimum|XcodeBuild'
+  "DTXcodeBuild" => "17F113"
+  "MinimumOSVersion" => "16.0"
+  "UIDeviceFamily" => [
+  "UIRequiredDeviceCapabilities" => [
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
++ 19:50:16 ls dd/Build/Products/Debug-iphonesimulator/App.app
++ 19:50:16 head -30
+__preview.dylib
+App
+App.debug.dylib
+AppIcon60x60@2x.png
+AppIcon76x76@2x~ipad.png
+Assets.car
+Base.lproj
+Capacitor_Capacitor.bundle
+capacitor.config.json
+config.xml
+Info.plist
+PkgInfo
+PrivacyInfo.xcprivacy
+public
++ 19:50:16 xcrun simctl list runtimes
++ 19:50:16 tail -5
+watchOS 26.4 (26.4 - 23T240b) - com.apple.CoreSimulator.SimRuntime.watchOS-26-4
+watchOS 26.5 (26.5 - 23T570) - com.apple.CoreSimulator.SimRuntime.watchOS-26-5
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+visionOS 26.4 (26.4.1 - 23O249a) - com.apple.CoreSimulator.SimRuntime.xrOS-26-4
+visionOS 26.5 (26.5 - 23O470) - com.apple.CoreSimulator.SimRuntime.xrOS-26-5
+++ 19:50:19 xcrun simctl list runtimes -j
+++ 19:50:19 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
++ 19:50:19 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-5
+++ 19:50:19 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-5
++ 19:50:20 U=7E2298C8-C7F1-464A-9A02-151C951569B0
+++ 19:50:20 sw_vers -productVersion
++ 19:50:20 tee /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+++ 19:50:20 uname -m
++ 19:50:20 echo 'PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-5 26.7.3 arm64'
+PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-5 26.7.3 arm64
++ 19:50:20 xcrun simctl boot 7E2298C8-C7F1-464A-9A02-151C951569B0
++ 19:50:31 xcrun simctl bootstatus 7E2298C8-C7F1-464A-9A02-151C951569B0 -b
++ 19:55:29 xcrun simctl keychain 7E2298C8-C7F1-464A-9A02-151C951569B0 add-root-cert /tmp/cert/ca.crt
++ 19:56:16 xcrun simctl install 7E2298C8-C7F1-464A-9A02-151C951569B0 dd/Build/Products/Debug-iphonesimulator/App.app
++ 19:56:33 xcodegen generate -q
++ 19:56:34 tail -5
++ 19:56:34 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -quiet
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
++ 19:57:25 xcrun simctl ui 7E2298C8-C7F1-464A-9A02-151C951569B0 appearance light
++ 19:57:27 FILM 'warming up' w0
++ 19:57:27 xcrun simctl terminate 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 19:57:27 sleep 1
++ 19:57:29 xcrun simctl io 7E2298C8-C7F1-464A-9A02-151C951569B0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 19:57:29 V=17037
++ 19:57:29 sleep 3
++ 19:57:33 T testOpen
++ 19:57:34 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 19:59:28 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 19:59:28 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 19:59:28 sed 's/^CHECK //'
+objc[18575]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107124310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106bb0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
++ 19:59:28 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 19:59:28 kill -INT 17037
++ 19:59:28 wait 17037
++ 19:59:30 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 19:59:30 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'warming up' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-w0.jpg
+RESULT warming up: 330 frames, the home screen is 10.3% white, the whitest frame of all 26.4%, whitest once the app is up 0.2%
++ 20:00:09 FILM 'light, first' light1
++ 20:00:09 xcrun simctl terminate 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 20:00:12 sleep 1
++ 20:00:13 xcrun simctl io 7E2298C8-C7F1-464A-9A02-151C951569B0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 20:00:13 V=21373
++ 20:00:13 sleep 3
++ 20:00:16 T testOpen
++ 20:00:16 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 20:00:58 sed 's/^CHECK //'
++ 20:00:58 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 20:00:58 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+objc[22078]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a998310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a10c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
++ 20:00:58 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:00:58 kill -INT 21373
++ 20:00:58 wait 21373
++ 20:00:58 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:00:58 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, first' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-light1.jpg
+RESULT light, first: 395 frames, the home screen is 11.4% white, the whitest frame of all 19.7%, whitest once the app is up 0.2%
++ 20:01:50 FILM 'light, again' light2
++ 20:01:50 xcrun simctl terminate 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 20:01:54 sleep 1
++ 20:01:55 V=25162
++ 20:01:55 xcrun simctl io 7E2298C8-C7F1-464A-9A02-151C951569B0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 20:01:55 sleep 3
++ 20:01:58 T testOpen
++ 20:01:58 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 20:02:51 sed 's/^CHECK //'
++ 20:02:51 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:02:51 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
+objc[26201]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105bb8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106048398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
++ 20:02:51 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:02:51 kill -INT 25162
++ 20:02:51 wait 25162
++ 20:02:52 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:02:52 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, again' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-light2.jpg
+RESULT light, again: 380 frames, the home screen is 11.4% white, the whitest frame of all 20.0%, whitest once the app is up 0.2%
++ 20:03:43 xcrun simctl ui 7E2298C8-C7F1-464A-9A02-151C951569B0 appearance dark
++ 20:04:05 FILM dark dark
++ 20:04:06 xcrun simctl terminate 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 20:04:09 sleep 1
++ 20:04:10 V=29501
++ 20:04:10 xcrun simctl io 7E2298C8-C7F1-464A-9A02-151C951569B0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 20:04:10 sleep 3
++ 20:04:13 T testOpen
++ 20:04:13 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 20:05:18 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 20:05:18 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:05:18 sed 's/^CHECK //'
+objc[30618]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10bdb4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a90c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
++ 20:05:19 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:05:19 kill -INT 29501
++ 20:05:19 wait 29501
++ 20:05:19 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov dark /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-dark.jpg
++ 20:05:19 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+RESULT dark: 353 frames, the home screen is 2.2% white, the whitest frame of all 10.5%, whitest once the app is up 0.2%
++ 20:05:58 xcrun simctl ui 7E2298C8-C7F1-464A-9A02-151C951569B0 appearance light
++ 20:06:02 T testInside
++ 20:06:02 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testInside
++ 20:09:55 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
++ 20:09:55 sed 's/^CHECK //'
++ 20:09:55 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+objc[34744]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10bdc4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a90c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   the page opens in the app
+SIZE size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 421
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+FAIL a calendar file opens the share sheet  []
+FAIL the printer screen opens  [Attributes: Application, 0x118158dc0, pid: 34984, label: 'Phone Test' Element subtree:  →Application, 0x118158dc0, pid: 34984, label: 'Phone Test'     Window (Main), 0x118158f00, {{0.0, 0.0}, {402.0, 874.0}}       Other, 0x118159a40, {{0.0, 0.0}, {402.0, 874.0}}         Other, 0x118159b80, {{0.0, 0.]
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   no email app: it says what to do
+FAIL a yes or no question works  []
+FAIL button Copy words is there  []
+FAIL copying works  []
+FAIL button Use camera is there  []
+CAMERA  |  | []
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/UITests/UITests.swift:28: error: -[UITests.UITests testInside] : Failed to tap "Phone Test page" StaticText: No matches found for first query match sequence: `Descendants matching type WebView` -> `Descendants matching type StaticText` -> `Elements matching predicate '"Phone Test page" IN identifiers'`, given input App element pid: 34984
++ 20:09:55 cp /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:09:55 T testPing
++ 20:09:55 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testPing
++ 20:11:15 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 20:11:15 sed 's/^CHECK //'
++ 20:11:15 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+objc[44059]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10816c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1089bc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   ready for a job
+ok   it offers a ping in the app's own words
+ok   then the phone asks
+ok   no ping while they are looking
+AWAY
+ok   app closed: the ping comes when it's done
+ok   back in the app, the answer is there
++ 20:11:16 cp /tmp/shots/back.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:11:16 xcrun simctl ui 7E2298C8-C7F1-464A-9A02-151C951569B0 content_size accessibility-extra-extra-extra-large
++ 20:11:18 T testBigText
++ 20:11:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testBigText
++ 20:11:50 sed 's/^CHECK //'
++ 20:11:50 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
++ 20:11:50 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+objc[47491]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1066e8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106790398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   opens with the phone's biggest text
+BIG size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 421
++ 20:11:50 cp /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:11:50 xcrun simctl ui 7E2298C8-C7F1-464A-9A02-151C951569B0 content_size large
++ 20:11:51 DOWN
++ 20:11:51 sudo pkill -f site/server.py
++ 20:11:51 sleep 1
++ 20:11:53 xcrun simctl uninstall 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 20:11:55 xcrun simctl install 7E2298C8-C7F1-464A-9A02-151C951569B0 dd/Build/Products/Debug-iphonesimulator/App.app
++ 20:11:57 FILM 'no internet, very first opening' offline
++ 20:11:57 xcrun simctl terminate 7E2298C8-C7F1-464A-9A02-151C951569B0 test.phone.app
++ 20:11:58 sleep 1
++ 20:11:59 V=48339
++ 20:11:59 xcrun simctl io 7E2298C8-C7F1-464A-9A02-151C951569B0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 20:11:59 sleep 3
++ 20:12:02 T testOpen
++ 20:12:02 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 20:12:38 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:12:38 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 20:12:38 sed 's/^CHECK //'
+objc[49497]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108c08310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108cb0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
++ 20:12:38 cp /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:12:38 kill -INT 48339
++ 20:12:38 wait 48339
++ 20:12:38 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'no internet, very first opening' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-offline.jpg
++ 20:12:38 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+RESULT no internet, very first opening: 446 frames, the home screen is 11.4% white, the whitest frame of all 19.5%, whitest once the app is up 0.0%
++ 20:13:18 T testOffline
++ 20:13:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testOffline
++ 20:13:46 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:13:46 sed 's/^CHECK //'
++ 20:13:46 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
+objc[53823]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106368310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106410398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   no internet: our own screen
++ 20:13:46 cp /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/offline.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:13:46 UPS
+++ 20:13:46 which python3
++ 20:13:46 sudo -b nohup /opt/homebrew/bin/python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/site/server.py /tmp/cert /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 20:13:47 sleep 2
++ 20:13:49 T testBackOnline
++ 20:13:49 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt -only-testing:UITests/UITests/testBackOnline
++ 20:14:19 sed 's/^CHECK //'
++ 20:14:19 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:14:19 grep -E '^(CHECK|SIZE|SIDEWAYS|BIG|ASKED|CAMERA|AWAY)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
+objc[54750]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108ed4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108f5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+ok   it opens by itself when the internet is back
++ 20:14:19 cp /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/mail.png /tmp/shots/offline.png /tmp/shots/online.png /tmp/shots/opened.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 20:14:19 P=/Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data
++ 20:14:19 find /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM -type f
++ 20:14:19 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:14:19 xargs ls -la
+-rw-rw-r--@ 1 runner  staff  1896240 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0001.JPG
+-rw-rw-r--@ 1 runner  staff  2604768 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0002.JPG
+-rw-rw-r--@ 1 runner  staff  2505426 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0003.JPG
+-rw-rw-r--@ 1 runner  staff  1268382 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0004.JPG
+-rw-rw-r--@ 1 runner  staff  1852262 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0005.JPG
+-rw-rw-r--@ 1 runner  staff  2808983 May  6  2026 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0006.HEIC
+-rw-r--r--@ 1 runner  staff    22828 Dec 24 20:06 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0007.PNG
+-rw-r--r--@ 1 runner  staff    12839 Dec 24 20:07 /Users/runner/Library/Developer/CoreSimulator/Devices/7E2298C8-C7F1-464A-9A02-151C951569B0/data/Media/DCIM/100APPLE/IMG_0008.MP4
++ 20:14:19 ls /Users/runner/Library/Logs/DiagnosticReports
++ 20:14:19 grep -iE '^App'
++ 20:14:19 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 20:14:19 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+++ 20:14:19 ls /Users/runner/Library/Logs/DiagnosticReports
+++ 20:14:19 grep -ciE '^App'
++ 20:14:19 echo 'crash reports of the app: 0'
+crash reports of the app: 0
++ 20:14:19 rm -f /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 20:14:19 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 20:14:19 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 20:14:19 tail -c 20000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
++ 20:14:19 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
++ 20:14:19 for f in '$R/t-*.log'
++ 20:14:19 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
++ 20:14:19 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
++ 20:14:19 for f in '$R/t-*.log'
++ 20:14:20 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
++ 20:14:20 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
++ 20:14:20 for f in '$R/t-*.log'
++ 20:14:20 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
++ 20:14:20 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
++ 20:14:20 for f in '$R/t-*.log'
++ 20:14:20 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
++ 20:14:20 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
++ 20:14:20 for f in '$R/t-*.log'
++ 20:14:20 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 20:14:20 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 20:14:20 for f in '$R/t-*.log'
++ 20:14:20 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 20:14:20 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 20:14:20 grep -c '^ok' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+19
++ 20:14:20 grep '^FAIL' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+FAIL a calendar file opens the share sheet  []
+FAIL the printer screen opens  [Attributes: Application, 0x118158dc0, pid: 34984, label: 'Phone Test' Element subtree:  →Application, 0x118158dc0, pid: 34984, label: 'Phone Test'     Window (Main), 0x118158f00, {{0.0, 0.0}, {402.0, 874.0}}       Other, 0x118159a40, {{0.0, 0.0}, {402.0, 874.0}}         Other, 0x118159b80, {{0.0, 0.]
+FAIL a yes or no question works  []
+FAIL button Copy words is there  []
+FAIL copying works  []
+FAIL button Use camera is there  []

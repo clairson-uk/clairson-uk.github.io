@@ -1,0 +1,39 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt "-only-testing:UITests/UITests/testBackOnline"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+2026-12-24 20:14:10.787452+0000 UITests-Runner[54750:151339] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 20:14:14.946.
+Test Suite 'UITests.xctest' started at 2026-12-24 20:14:14.948.
+Test Suite 'UITests' started at 2026-12-24 20:14:14.948.
+Test Case '-[UITests.UITests testBackOnline]' started.
+    t =     0.08s Start Test at 2026-12-24 20:14:15.033
+    t =     0.35s Set Up
+    t =     0.36s Waiting 25.0s for "Phone Test page" StaticText to exist
+objc[54750]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108ed4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108f5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     1.40s         Checking existence of `"Phone Test page" StaticText`
+    t =     1.62s Requesting snapshot of accessibility hierarchy for app with pid 50252
+    t =     2.11s Requesting snapshot of accessibility hierarchy for app with pid 50252
+CHECK ok   it opens by itself when the internet is back
+    t =     2.51s Tear Down
+Test Case '-[UITests.UITests testBackOnline]' passed (2.828 seconds).
+Test Suite 'UITests' passed at 2026-12-24 20:14:17.862.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.828 (2.914) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-24 20:14:17.864.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.828 (2.917) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 20:14:17.866.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.828 (2.920) seconds
+2026-12-24 20:14:18.678 xcodebuild[54256:149793] [MT] IDETestOperationsObserverDebug: 16.514 elapsed -- Testing started completed.
+2026-12-24 20:14:18.678 xcodebuild[54256:149793] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:14:18.678 xcodebuild[54256:149793] [MT] IDETestOperationsObserverDebug: 16.514 sec, +16.514 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.24_20-13-58-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

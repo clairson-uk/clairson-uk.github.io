@@ -1,0 +1,157 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt "-only-testing:UITests/UITests/testPing"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+2026-12-24 20:10:14.277374+0000 UITests-Runner[44059:124040] [Default] Running tests...
+2026-12-24 20:10:14.520297+0000 UITests-Runner[44059:124103] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+2026-12-24 20:10:16.662848+0000 UITests-Runner[44059:124106] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'Selected tests' started at 2026-12-24 20:10:16.897.
+Test Suite 'UITests.xctest' started at 2026-12-24 20:10:16.899.
+Test Suite 'UITests' started at 2026-12-24 20:10:16.899.
+Test Case '-[UITests.UITests testPing]' started.
+    t =     0.00s Start Test at 2026-12-24 20:10:16.901
+    t =     0.20s Set Up
+    t =     0.21s Open test.phone.app
+    t =     0.21s     Launch test.phone.app
+    t =     0.21s         Terminate test.phone.app:34984
+    t =     3.12s         Setting up automation session
+objc[44059]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10816c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1089bc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     4.23s         Wait for test.phone.app to idle
+    t =     8.17s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     9.19s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     9.19s         Checking existence of `"Phone Test page" StaticText`
+    t =     9.27s         Capturing element debug description
+    t =    10.26s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =    10.26s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   ready for a job
+    t =    10.47s Waiting 8.0s for "Start job" Button to exist
+    t =    11.51s     Checking `Expect predicate `existsNoRetry == 1` for object "Start job" Button`
+    t =    11.51s         Checking existence of `"Start job" Button`
+    t =    11.56s Tap "Start job" Button
+    t =    11.56s     Wait for test.phone.app to idle
+    t =    11.57s     Find the "Start job" Button
+    t =    11.61s     Check for interrupting elements affecting "Start job" Button
+    t =    11.71s     Synthesize event
+    t =    12.05s     Wait for test.phone.app to idle
+    t =    12.05s Waiting 8.0s for "Yes please" Button to exist
+    t =    13.09s     Checking `Expect predicate `existsNoRetry == 1` for object "Yes please" Button`
+    t =    13.09s         Checking existence of `"Yes please" Button`
+CHECK ok   it offers a ping in the app's own words
+    t =    13.38s Checking existence of `"Yes please" Button`
+    t =    13.43s Tap "Yes please" Button
+    t =    13.43s     Wait for test.phone.app to idle
+    t =    13.43s     Find the "Yes please" Button
+    t =    13.49s     Check for interrupting elements affecting "Yes please" Button
+    t =    13.55s     Synthesize event
+    t =    13.85s     Wait for test.phone.app to idle
+    t =    13.85s Checking existence of `"Allow" Button`
+    t =    14.09s Find the Alert (First Match)
+    t =    14.17s Tap "Allow" Button
+    t =    14.18s     Wait for com.apple.springboard to idle
+    t =    14.36s     Find the "Allow" Button
+    t =    14.44s     Check for interrupting elements affecting "Allow" Button
+    t =    14.51s     Synthesize event
+    t =    14.88s     Wait for com.apple.springboard to idle
+    t =    15.22s Requesting snapshot of accessibility hierarchy for app with pid 44080
+    t =    15.61s Requesting snapshot of accessibility hierarchy for app with pid 44080
+CHECK ok   then the phone asks
+    t =    31.68s Waiting 1.0s for Any (First Match) to exist
+    t =    32.70s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.70s         Checking existence of `Any (First Match)`
+    t =    32.81s         Capturing element debug description
+    t =    32.81s     Checking existence of `Any (First Match)`
+    t =    32.84s Collecting debug information to assist test failure triage
+    t =    32.84s     Requesting snapshot of accessibility hierarchy for app with pid 5195
+CHECK ok   no ping while they are looking
+    t =    32.91s Waiting 8.0s for "Start job" Button to exist
+    t =    33.95s     Checking `Expect predicate `existsNoRetry == 1` for object "Start job" Button`
+    t =    33.95s         Checking existence of `"Start job" Button`
+    t =    33.99s Tap "Start job" Button
+    t =    33.99s     Wait for test.phone.app to idle
+    t =    33.99s     Find the "Start job" Button
+    t =    34.01s     Check for interrupting elements affecting "Start job" Button
+    t =    34.04s     Synthesize event
+    t =    34.35s     Wait for test.phone.app to idle
+    t =    35.36s Pressing Home button
+AWAY
+    t =    35.85s Waiting 28.0s for Any (First Match) to exist
+    t =    36.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.92s         Checking existence of `Any (First Match)`
+    t =    37.37s         Capturing element debug description
+    t =    37.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.86s         Checking existence of `Any (First Match)`
+    t =    37.94s         Capturing element debug description
+    t =    38.89s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    38.89s         Checking existence of `Any (First Match)`
+    t =    38.99s         Capturing element debug description
+    t =    39.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    39.86s         Checking existence of `Any (First Match)`
+    t =    39.94s         Capturing element debug description
+    t =    40.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    40.86s         Checking existence of `Any (First Match)`
+    t =    40.93s         Capturing element debug description
+    t =    41.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    41.86s         Checking existence of `Any (First Match)`
+    t =    41.92s         Capturing element debug description
+    t =    42.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    42.86s         Checking existence of `Any (First Match)`
+    t =    42.92s         Capturing element debug description
+    t =    43.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    43.86s         Checking existence of `Any (First Match)`
+    t =    43.95s         Capturing element debug description
+    t =    44.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    44.86s         Checking existence of `Any (First Match)`
+    t =    44.96s         Capturing element debug description
+    t =    45.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    45.86s         Checking existence of `Any (First Match)`
+    t =    45.93s         Capturing element debug description
+    t =    46.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    46.88s         Checking existence of `Any (First Match)`
+    t =    46.96s         Capturing element debug description
+    t =    47.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    47.86s         Checking existence of `Any (First Match)`
+    t =    47.94s         Capturing element debug description
+    t =    48.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    48.86s         Checking existence of `Any (First Match)`
+    t =    49.03s         Capturing element debug description
+    t =    49.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    49.86s         Checking existence of `Any (First Match)`
+    t =    51.20s Requesting snapshot of accessibility hierarchy for app with pid 5195
+    t =    53.07s Requesting snapshot of accessibility hierarchy for app with pid 5195
+CHECK ok   app closed: the ping comes when it's done
+    t =    53.21s Checking existence of `Any (First Match)`
+    t =    53.28s Find the Any (First Match)
+    t =    53.37s Tap "NotificationShortLookView" BannerNotification
+    t =    53.37s     Wait for com.apple.springboard to idle
+    t =    53.38s     Find the "NotificationShortLookView" BannerNotification
+    t =    53.46s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    53.58s     Synthesize event
+    t =    54.56s     Wait for com.apple.springboard to idle
+    t =    55.57s Wait for test.phone.app to become Running Foreground
+    t =    55.57s Waiting 8.0s for Any (First Match) to exist
+    t =    56.62s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    56.62s         Checking existence of `Any (First Match)`
+    t =    56.69s Requesting snapshot of accessibility hierarchy for app with pid 44080
+    t =    57.19s Requesting snapshot of accessibility hierarchy for app with pid 44080
+CHECK ok   back in the app, the answer is there
+    t =    57.43s Tear Down
+Test Case '-[UITests.UITests testPing]' passed (57.728 seconds).
+Test Suite 'UITests' passed at 2026-12-24 20:11:14.629.
+	 Executed 1 test, with 0 failures (0 unexpected) in 57.728 (57.731) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-24 20:11:14.630.
+	 Executed 1 test, with 0 failures (0 unexpected) in 57.728 (57.731) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 20:11:14.630.
+	 Executed 1 test, with 0 failures (0 unexpected) in 57.728 (57.733) seconds
+2026-12-24 20:11:15.389 xcodebuild[43289:122064] [MT] IDETestOperationsObserverDebug: 68.540 elapsed -- Testing started completed.
+2026-12-24 20:11:15.389 xcodebuild[43289:122064] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:11:15.390 xcodebuild[43289:122064] [MT] IDETestOperationsObserverDebug: 68.540 sec, +68.540 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.24_20-10-01-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,4 @@
+** BUILD SUCCEEDED **
+release for a real phone: ** BUILD SUCCEEDED **
+5.9M	dd/Build/Products/Debug-iphonesimulator/App.app
+2.1M	ddr/Build/Products/Release-iphoneos/App.app

@@ -1,0 +1,39 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt "-only-testing:UITests/UITests/testOffline"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+2026-12-24 20:13:41.067530+0000 UITests-Runner[53823:148682] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 20:13:43.435.
+Test Suite 'UITests.xctest' started at 2026-12-24 20:13:43.437.
+Test Suite 'UITests' started at 2026-12-24 20:13:43.438.
+Test Case '-[UITests.UITests testOffline]' started.
+    t =     0.03s Start Test at 2026-12-24 20:13:43.465
+    t =     0.24s Set Up
+    t =     0.24s Waiting 20.0s for Any (First Match) to exist
+objc[53823]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106368310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106410398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.25s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =     1.26s         Checking existence of `Any (First Match)`
+    t =     1.70s Requesting snapshot of accessibility hierarchy for app with pid 50252
+    t =     1.88s Requesting snapshot of accessibility hierarchy for app with pid 50252
+CHECK ok   no internet: our own screen
+    t =     2.10s Tear Down
+Test Case '-[UITests.UITests testOffline]' passed (2.114 seconds).
+Test Suite 'UITests' passed at 2026-12-24 20:13:45.579.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.114 (2.142) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-24 20:13:45.580.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.114 (2.143) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 20:13:45.580.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.114 (2.145) seconds
+2026-12-24 20:13:46.228 xcodebuild[52821:146192] [MT] IDETestOperationsObserverDebug: 12.151 elapsed -- Testing started completed.
+2026-12-24 20:13:46.228 xcodebuild[52821:146192] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:13:46.228 xcodebuild[52821:146192] [MT] IDETestOperationsObserverDebug: 12.151 sec, +12.151 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.24_20-13-26-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

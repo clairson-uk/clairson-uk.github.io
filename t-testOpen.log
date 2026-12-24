@@ -1,0 +1,51 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E2298C8-C7F1-464A-9A02-151C951569B0 -derivedDataPath ddt "-only-testing:UITests/UITests/testOpen"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:7E2298C8-C7F1-464A-9A02-151C951569B0, OS:26.5, name:T }
+2026-12-24 20:12:16.952094+0000 UITests-Runner[49497:138249] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 20:12:19.118.
+Test Suite 'UITests.xctest' started at 2026-12-24 20:12:19.119.
+Test Suite 'UITests' started at 2026-12-24 20:12:19.119.
+Test Case '-[UITests.UITests testOpen]' started.
+    t =     0.00s Start Test at 2026-12-24 20:12:19.120
+    t =     0.05s Set Up
+    t =     0.05s Pressing Home button
+objc[49497]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108c08310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108cb0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.83s Checking existence of `"Phone Test" Icon`
+    t =     3.08s Find the "Phone Test" Icon
+    t =     3.19s Swipe left Application 'com.apple.springboard'
+    t =     3.19s     Wait for com.apple.springboard to idle
+    t =     3.20s     Find the Application 'com.apple.springboard'
+    t =     3.34s     Check for interrupting elements affecting " " Application
+    t =     3.46s     Synthesize event
+    t =     3.99s     Wait for com.apple.springboard to idle
+    t =     6.44s Checking existence of `"Phone Test" Icon`
+    t =     6.49s Find the "Phone Test" Icon
+    t =     6.57s Checking existence of `"Phone Test" Icon`
+    t =     7.62s Tap "Phone Test" Icon
+    t =     7.62s     Wait for com.apple.springboard to idle
+    t =     7.63s     Find the "Phone Test" Icon
+    t =     7.70s     Check for interrupting elements affecting "Phone Test" Icon
+    t =     7.76s     Synthesize event
+    t =     8.07s     Wait for com.apple.springboard to idle
+    t =    17.74s Tear Down
+Test Case '-[UITests.UITests testOpen]' passed (17.829 seconds).
+Test Suite 'UITests' passed at 2026-12-24 20:12:36.952.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.829 (17.834) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-24 20:12:36.953.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.829 (17.835) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 20:12:36.955.
+	 Executed 1 test, with 0 failures (0 unexpected) in 17.829 (17.836) seconds
+2026-12-24 20:12:37.944 xcodebuild[48595:135930] [MT] IDETestOperationsObserverDebug: 26.071 elapsed -- Testing started completed.
+2026-12-24 20:12:37.946 xcodebuild[48595:135930] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:12:37.946 xcodebuild[48595:135930] [MT] IDETestOperationsObserverDebug: 26.071 sec, +26.071 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.24_20-12-06-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
