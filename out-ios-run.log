@@ -1,0 +1,102 @@
++ PS4='+ $(date +%T) '
+++ 18:21:43 dirname ios/run.sh
++ 18:21:43 cd ios
++ 18:21:43 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 18:21:43 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 18:21:43 S=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site
++ 18:21:43 xcrun simctl list runtimes
++ 18:21:43 tail -8
+tvOS 26.4 (26.4 - 23L243a) - com.apple.CoreSimulator.SimRuntime.tvOS-26-4
+tvOS 26.5 (26.5 - 23L470) - com.apple.CoreSimulator.SimRuntime.tvOS-26-5
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+watchOS 26.4 (26.4 - 23T240b) - com.apple.CoreSimulator.SimRuntime.watchOS-26-4
+watchOS 26.5 (26.5 - 23T570) - com.apple.CoreSimulator.SimRuntime.watchOS-26-5
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+visionOS 26.4 (26.4.1 - 23O249a) - com.apple.CoreSimulator.SimRuntime.xrOS-26-4
+visionOS 26.5 (26.5 - 23O470) - com.apple.CoreSimulator.SimRuntime.xrOS-26-5
++ 18:21:47 xcrun simctl list devicetypes
++ 18:21:47 grep -i 'iphone 1[67]'
++ 18:21:47 tail -6
+iPhone 17 (com.apple.CoreSimulator.SimDeviceType.iPhone-17)
+iPhone 16 Pro (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro)
+iPhone 16 Pro Max (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max)
+iPhone 16e (com.apple.CoreSimulator.SimDeviceType.iPhone-16e)
+iPhone 16 (com.apple.CoreSimulator.SimDeviceType.iPhone-16)
+iPhone 16 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus)
+++ 18:21:47 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
+++ 18:21:47 xcrun simctl list runtimes -j
++ 18:21:47 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-5
+++ 18:21:47 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-5
++ 18:21:48 U=4273AF64-8FAC-45DE-BD08-22025193866C
++ 18:21:48 echo 'RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 4273AF64-8FAC-45DE-BD08-22025193866C'
++ 18:21:48 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 4273AF64-8FAC-45DE-BD08-22025193866C
++ 18:21:48 xcrun simctl boot 4273AF64-8FAC-45DE-BD08-22025193866C
++ 18:21:50 xcrun simctl bootstatus 4273AF64-8FAC-45DE-BD08-22025193866C -b
++ 18:23:30 sleep 1
++ 18:23:30 python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site/server.py 8820 0.12 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-server.log
++ 18:23:34 xcodegen generate -q
++ 18:24:21 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=4273AF64-8FAC-45DE-BD08-22025193866C -derivedDataPath dd -quiet
++ 18:24:21 tail -5
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:4273AF64-8FAC-45DE-BD08-22025193866C, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:4273AF64-8FAC-45DE-BD08-22025193866C, OS:26.5, name:T }
++ 18:26:27 xcrun simctl ui 4273AF64-8FAC-45DE-BD08-22025193866C appearance light
++ 18:27:26 echo old
++ 18:27:26 ADD old
++ 18:27:26 xcrun simctl openurl 4273AF64-8FAC-45DE-BD08-22025193866C http://localhost:8820/pro/
++ 18:27:58 sleep 12
++ 18:28:11 T testAdd
++ 18:28:11 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=4273AF64-8FAC-45DE-BD08-22025193866C -derivedDataPath dd -only-testing:UITests/UITests/testAdd
++ 18:28:11 grep -vE '^\s*(t =|Test|$)'
++ 18:33:37 tail -12
++ 18:33:37 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
+NOT FOUND ["Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+NOT FOUND ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"]
+NOT FOUND ["ShareButton", "Share", "Share…"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:22: error: -[UITests.UITests testAdd] : failed - no add
++ 18:33:37 xcrun simctl io 4273AF64-8FAC-45DE-BD08-22025193866C screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-old.png
++ 18:33:40 L 'iPhone, light, old page 1' a1
++ 18:33:40 KILL
++ 18:33:40 ps ax
++ 18:33:40 grep '4273AF64-8FAC-45DE-BD08-22025193866C\|CoreSimulator'
++ 18:33:40 grep -v grep
++ 18:33:40 awk '{print $1}'
++ 18:33:40 grep -iE 'webapp|Web\.app|WebKit'
++ 18:33:40 xargs kill -9
++ 18:33:41 sleep 2
++ 18:33:43 xcrun simctl io 4273AF64-8FAC-45DE-BD08-22025193866C recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 18:33:43 V=20875
++ 18:33:43 sleep 2
++ 18:33:45 T testLaunch
++ 18:33:45 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=4273AF64-8FAC-45DE-BD08-22025193866C -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 18:33:45 grep -vE '^\s*(t =|Test|$)'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53462)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------

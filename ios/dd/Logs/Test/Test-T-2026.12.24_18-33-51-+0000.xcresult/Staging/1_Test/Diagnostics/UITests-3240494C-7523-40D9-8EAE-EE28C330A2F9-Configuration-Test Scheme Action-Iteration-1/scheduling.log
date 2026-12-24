@@ -1,0 +1,5 @@
+2026-12-24 18:33:58 +0000: Received worker from worker provider: <XCTHTestRunner: 0x977d98140, PID: 0, device: T (4273AF64-8FAC-45DE-BD08-22025193866C)>
+2026-12-24 18:34:58 +0000: Worker <XCTHTestRunner: 0x977d98140, PID: 21779, device: T (4273AF64-8FAC-45DE-BD08-22025193866C)> finished bootstrapping
+2026-12-24 18:34:58 +0000: Parallelization disabled; test execution driven by the test process
+2026-12-24 18:35:12 +0000: Worker <XCTHTestRunner: 0x977d98140, PID: 21779, device: T (4273AF64-8FAC-45DE-BD08-22025193866C)> finished successfully
+2026-12-24 18:35:12 +0000: Finished executing tests (cancelled: No)

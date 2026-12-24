@@ -1,0 +1,24 @@
+18:33:58.829 xcodebuild[20887:64052] Sim T: Unregistering for sim device notification with token 3
+18:33:58.833 xcodebuild[20887:64052] Calling -[SimDevice getenv:error:] for TESTMANAGERD_SIM_SOCK
+18:33:58.843 xcodebuild[20887:64052] Sim T has testmanagerd socket at /private/var/tmp/com.apple.launchd.0KoMVIJzQX/com.apple.testmanagerd.unix-domain.socket
+18:33:58.843 xcodebuild[20887:64052] Validating test connection socket path (/private/var/tmp/com.apple.launchd.0KoMVIJzQX/com.apple.testmanagerd.unix-domain.socket)
+18:33:58.844 xcodebuild[20887:64052] Constructing transport for test connection socket
+18:33:58.844 xcodebuild[20887:64052] Connected socket 29 to testmanagerd for Sim T
+18:33:58.848 xcodebuild[20887:64052] Initiating control session with IDE capabilities: <XCTCapabilities: 0x975c63700>: {
+}
+18:34:04.520 xcodebuild[20887:64115] Got reply to control session initiation request (result:error): <XCTCapabilities: 0x975c63bc0>: {
+    "authorize test session capability" = 1;
+    "automation mode" = 1;
+    "daemon container sandbox extension" = 1;
+    "initiate daemon control session capability" = 4;
+    "initiate test runner session capability" = 2;
+    "record UI interaction capability" = 2;
+    "recording events as source code" = 1;
+    "report crashes capability" = 1;
+    "request log archive capability" = 1;
+    "supports delayed attachment transfers" = 1;
+}: (null)
+18:34:04.633 xcodebuild[20887:64115] Requesting crash report collection for process names: FrontBoard, xctest, backboardd, App, debugserver, runningboardd, testmanagerd, DTServiceHub, SpringBoard, assertiond, UITests, UITests-Runner
+18:34:05.538 xcodebuild[20887:64111] Got reply to crash report collection request (error: (null))
+18:34:58.123 xcodebuild[20887:71627] Requesting authorization for pid 21779
+18:34:58.133 xcodebuild[20887:67927] Got reply to authorization request for pid 21779 (result:error): 1: (null)
