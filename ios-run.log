@@ -1,0 +1,451 @@
+++ dirname ios/run.sh
++ cd ios
++ R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ S=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site
++ xcrun simctl list runtimes
++ tail -8
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
++ xcrun simctl list devicetypes
++ grep -i 'iphone 1[67]'
++ tail -6
+iPhone 17 (com.apple.CoreSimulator.SimDeviceType.iPhone-17)
+iPhone 16 Pro (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro)
+iPhone 16 Pro Max (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max)
+iPhone 16e (com.apple.CoreSimulator.SimDeviceType.iPhone-16e)
+iPhone 16 (com.apple.CoreSimulator.SimDeviceType.iPhone-16)
+iPhone 16 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus)
+++ xcrun simctl list runtimes -j
+++ python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
++ RT=com.apple.CoreSimulator.SimRuntime.iOS-26-2
+++ xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-2
++ U=D292615D-7DC8-4E0B-9D3B-463AB152DDF9
++ echo 'RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 D292615D-7DC8-4E0B-9D3B-463AB152DDF9'
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 D292615D-7DC8-4E0B-9D3B-463AB152DDF9
++ xcrun simctl boot D292615D-7DC8-4E0B-9D3B-463AB152DDF9
++ xcrun simctl bootstatus D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -b
++ sleep 1
++ python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site/server.py 8820 0.12 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-server.log
++ xcodegen -q generate
+
+Usage: xcodegen [options]
+
+Generate an Xcode project from a spec
+
+Options:
+      --cache-path <value>      Where the cache file will be loaded from and save to. Defaults to ~/.xcodegen/cache/{SPEC_PATH_HASH}
+  -h, --help                    Show help information
+  -n, --no-env                  Disable environment variable expansions
+      --only-plists             Generate only plist files
+  -p, --project <value>         The path to the directory where the project should be generated. Defaults to the directory the spec is in. The filename is defined in the project spec
+  -r, --project-root <value>    The path to the project root directory. Defaults to the directory containing the project spec.
+  -q, --quiet                   Suppress all informational and success output
+  -s, --spec <value>            The path to the project spec file. Defaults to project.yml. (It is also possible to link to multiple spec files by comma separating them. Note that all other flags will be the same.)
+  -c, --use-cache               Use a cache for the xcodegen spec. This will prevent unnecessarily generating the project if nothing has changed
+
+Error: command requires exactly 0 arguments
+
++ xcrun simctl ui D292615D-7DC8-4E0B-9D3B-463AB152DDF9 appearance light
++ echo old
++ xcrun simctl openurl D292615D-7DC8-4E0B-9D3B-463AB152DDF9 http://localhost:8820/pro/
++ sleep 25
++ ADD old
++ xcrun simctl openurl D292615D-7DC8-4E0B-9D3B-463AB152DDF9 http://localhost:8820/pro/
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50311)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ sleep 12
++ T testAdd
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testAdd
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-old.png
++ L 'iPhone, light, old page 1' a1
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=6622
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 6622
++ wait 6622
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, old page 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a1.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, old page 1: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
++ L 'iPhone, light, old page 2' a2
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=8060
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 8060
++ wait 8060
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, old page 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a2.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, old page 2: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ L 'iPhone, light, old page 3' a3
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ V=8725
++ sleep 2
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 8725
++ wait 8725
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, old page 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a3.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, old page 3: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
++ echo new-pic
++ L 'iPhone, light, SAME ICON, first opening after the fix' b0
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=9361
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 9361
++ wait 9361
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, SAME ICON, first opening after the fix' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b0.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, SAME ICON, first opening after the fix: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ L 'iPhone, light, SAME ICON, after the fix 1' b1
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=9665
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 9665
++ wait 9665
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, SAME ICON, after the fix 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b1.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, SAME ICON, after the fix 1: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ L 'iPhone, light, SAME ICON, after the fix 2' b2
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=10122
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 10122
++ wait 10122
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, SAME ICON, after the fix 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b2.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, SAME ICON, after the fix 2: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
++ L 'iPhone, light, SAME ICON, after the fix 3' b3
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=10759
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 10759
++ wait 10759
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, SAME ICON, after the fix 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b3.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, SAME ICON, after the fix 3: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ xcrun simctl ui D292615D-7DC8-4E0B-9D3B-463AB152DDF9 appearance dark
++ L 'iPhone, dark, SAME ICON, after the fix 1' c1
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=11624
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51891)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 11624
++ wait 11624
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, dark, SAME ICON, after the fix 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-c1.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT iPhone, dark, SAME ICON, after the fix 1: white for 0 ms | dark 5908 | frames 125
+   most white on screen in any one frame: 0%
++ L 'iPhone, dark, SAME ICON, after the fix 2' c2
++ KILL
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ ps ax
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=12906
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ sleep 2
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 12906
++ wait 12906
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, dark, SAME ICON, after the fix 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-c2.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, dark, SAME ICON, after the fix 2: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
++ xcrun simctl ui D292615D-7DC8-4E0B-9D3B-463AB152DDF9 appearance light
++ T testRemove
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testRemove
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testRemove.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ ADD new
++ xcrun simctl openurl D292615D-7DC8-4E0B-9D3B-463AB152DDF9 http://localhost:8820/pro/
++ sleep 12
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51992)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ T testAdd
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testAdd
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-new.png
++ L 'iPhone, light, NEW ICON 1' d1
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=14251
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 14251
++ wait 14251
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, NEW ICON 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-d1.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, NEW ICON 1: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ L 'iPhone, light, NEW ICON 2' d2
++ KILL
++ ps ax
++ grep 'D292615D-7DC8-4E0B-9D3B-463AB152DDF9\|CoreSimulator'
++ grep -iE 'webapp|Web\.app|WebKit'
++ grep -v grep
++ awk '{print $1}'
++ xargs kill -9
++ sleep 2
++ V=14478
++ sleep 2
++ xcrun simctl io D292615D-7DC8-4E0B-9D3B-463AB152DDF9 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ T testLaunch
++ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D292615D-7DC8-4E0B-9D3B-463AB152DDF9 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ grep -vE '^\s*(t =|Test|$)'
++ grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ tail -12
+xcodebuild: error: 'T.xcodeproj' does not exist.
++ kill -INT 14478
++ wait 14478
++ python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, NEW ICON 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-d2.jpg all
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+RESULT iPhone, light, NEW ICON 2: white for 67 ms | WHITE 67 | frames 1
+   most white on screen in any one frame: 98%
++ rm -f /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ ls -R /Users/runner/Library/Developer/CoreSimulator/Devices/D292615D-7DC8-4E0B-9D3B-463AB152DDF9/data/Library/WebClips
++ head -30
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/D292615D-7DC8-4E0B-9D3B-463AB152DDF9/data/Library/WebClips/*/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/D292615D-7DC8-4E0B-9D3B-463AB152DDF9/data/Library/WebClips/*/Info.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/D292615D-7DC8-4E0B-9D3B-463AB152DDF9/data/Library/WebClips/*/Info.plist, NSUnderlyingError=0x6000035845a0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})
