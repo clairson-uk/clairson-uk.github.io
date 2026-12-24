@@ -44,7 +44,7 @@ final class UITests: XCTestCase {
     let i = icon()
     for _ in 0..<3 { if i.exists && i.isHittable { break }; sb.swipeLeft(); sleep(2) }
     if !i.exists { dump(sb, "home"); XCTFail("no icon"); return }
-    sleep(1); i.tap(); sleep(6)
+    sleep(1); i.tap(); sleep(13)
   }
   func testRemove() {
     XCUIDevice.shared.press(.home); sleep(1)
