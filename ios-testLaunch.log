@@ -1,0 +1,11 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=E922A626-1067-41B8-8E50-B8DE0221F3BE -derivedDataPath dd "-only-testing:UITests/UITests/testLaunch"
+2026-12-24 21:03:26.922577+0000 UITests-Runner[94196:251869] [Default] Running tests...
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.808 (40.840) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.808 (40.843) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.808 (40.848) seconds
+2026-12-24 21:04:23.297 xcodebuild[93244:249546] [MT] IDETestOperationsObserverDebug: 70.751 elapsed -- Testing started completed.
+2026-12-24 21:04:23.303 xcodebuild[93244:249546] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 21:04:23.303 xcodebuild[93244:249546] [MT] IDETestOperationsObserverDebug: 70.751 sec, +70.751 sec -- end
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Logs/Test/Test-T-2026.12.24_21-03-09-+0000.xcresult
+** TEST EXECUTE SUCCEEDED **

@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'UITests' in project 'T'
+➜ Explicit dependency on target 'App' in project 'T'
+Target 'App' in project 'T' (no dependencies)

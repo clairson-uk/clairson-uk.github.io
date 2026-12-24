@@ -1,0 +1,21 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=E922A626-1067-41B8-8E50-B8DE0221F3BE -derivedDataPath dd "-only-testing:UITests/UITests/testAdd"
+2026-12-24 20:29:33.255023+0000 UITests-Runner[35130:97266] [Default] Running tests...
+FOUND xmark.circle.fill
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND MoreMenuButton
+FOUND ShareButton
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+FOUND Add to Home Screen
+FOUND Add in bar, try 0
+ICON true
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.444 (130.451) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.444 (130.455) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.444 (130.459) seconds
+2026-12-24 20:32:26.986 xcodebuild[31519:87612] [MT] IDETestOperationsObserverDebug: 283.386 elapsed -- Testing started completed.
+2026-12-24 20:32:26.986 xcodebuild[31519:87612] [MT] IDETestOperationsObserverDebug: 0.500 sec, +0.500 sec -- start
+2026-12-24 20:32:26.986 xcodebuild[31519:87612] [MT] IDETestOperationsObserverDebug: 283.386 sec, +282.886 sec -- end
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Logs/Test/Test-T-2026.12.24_20-27-35-+0000.xcresult
+** TEST EXECUTE SUCCEEDED **

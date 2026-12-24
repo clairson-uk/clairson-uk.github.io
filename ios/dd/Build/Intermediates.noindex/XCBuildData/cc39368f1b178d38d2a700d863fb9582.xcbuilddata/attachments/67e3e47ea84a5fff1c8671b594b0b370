@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-primary.dia",
+    "emit-module-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-primary-emit-module.dia",
+    "pch" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-primary.swiftdeps"
+  },
+  "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift" : {
+    "const-values" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.d",
+    "diagnostics" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.dia",
+    "index-unit-output-path" : "/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.o",
+    "llvm-bc" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.bc",
+    "object" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.o",
+    "swift-dependencies" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Build/Intermediates.noindex/T.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests~partial.swiftmodule"
+  }
+}
