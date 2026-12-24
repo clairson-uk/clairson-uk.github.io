@@ -20,21 +20,35 @@ final class UITests: XCTestCase {
     }
     for _ in 0..<4 where add == nil { sf.swipeUp(); sleep(1); add = any(sf, ["Add to Home Screen"], 2) }
     if add == nil { dump(sf, "sheet"); XCTFail("no add"); return }
-    add!.tap(); sleep(3)
-    if let a = any(sf, ["Add"], 5) { a.tap(); sleep(4) } else { dump(sf, "addpanel"); XCTFail("no add button") }
-    XCUIDevice.shared.press(.home); sleep(2)
-    print("ICON \(sb.icons["Dark Test"].exists)")
+    add!.tap(); sleep(10)
+    let hosts = [sf, XCUIApplication(bundleIdentifier: "com.apple.AddToHomeScreen"), sb]
+    var done = false
+    for k in 0..<6 where !done {
+      for a in hosts {
+        let b = a.navigationBars.buttons["Add"].firstMatch
+        if b.exists && b.isEnabled && b.isHittable { print("FOUND Add in bar, try \(k)"); b.tap(); done = true; break }
+        let c = a.buttons.matching(NSPredicate(format: "label == 'Add'")).allElementsBoundByIndex.last(where: { $0.exists && $0.isEnabled && $0.isHittable })
+        if let c = c { print("FOUND Add button, try \(k)"); c.tap(); done = true; break }
+      }
+      if !done { sleep(4) }
+    }
+    if !done { dump(sf, "addpanel"); XCTFail("no add button") }
+    sleep(12)
+    if sf.navigationBars["Add to Home Screen"].exists { dump(sf, "still-open") }
+    XCUIDevice.shared.press(.home); sleep(4)
+    print("ICON \(icon().exists)")
   }
+  func icon() -> XCUIElement { sb.icons.matching(NSPredicate(format: "label BEGINSWITH 'Dark'")).firstMatch }
   func testLaunch() {
     XCUIDevice.shared.press(.home); sleep(1)
-    let i = sb.icons["Dark Test"]
-    if !i.waitForExistence(timeout: 3) || !i.isHittable { sb.swipeLeft(); sleep(1) }
+    let i = icon()
+    for _ in 0..<3 { if i.exists && i.isHittable { break }; sb.swipeLeft(); sleep(2) }
     if !i.exists { dump(sb, "home"); XCTFail("no icon"); return }
     sleep(1); i.tap(); sleep(6)
   }
   func testRemove() {
     XCUIDevice.shared.press(.home); sleep(1)
-    let i = sb.icons["Dark Test"]; if !i.isHittable { sb.swipeLeft(); sleep(1) }
+    let i = icon(); if !i.isHittable { sb.swipeLeft(); sleep(1) }
     i.press(forDuration: 1.4); sleep(1)
     for n in ["Remove App", "Delete Bookmark", "Delete App", "Remove Bookmark", "Delete"] { if let e = any(sb, [n], 1) { e.tap(); sleep(1) } }
     for n in ["Delete App", "Delete Bookmark", "Delete"] { if let e = any(sb, [n], 1) { e.tap(); sleep(1) } }
