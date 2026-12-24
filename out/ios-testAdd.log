@@ -1,0 +1,26 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -derivedDataPath dd "-only-testing:UITests/UITests/testAdd"
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D, OS:26.5, name:T }
+2026-12-24 18:51:00.629298+0000 UITests-Runner[7848:29039] [Default] Running tests...
+objc[7848]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10aaac310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10ab70398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+FOUND xmark.circle.fill
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND MoreMenuButton
+FOUND ShareButton
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+FOUND Add to Home Screen
+FOUND Add
+ICON false
+	 Executed 1 test, with 0 failures (0 unexpected) in 110.617 (110.628) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 110.617 (110.630) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 110.617 (110.631) seconds
+2026-12-24 18:53:02.220 xcodebuild[5197:21829] [MT] IDETestOperationsObserverDebug: 169.648 elapsed -- Testing started completed.
+2026-12-24 18:53:02.220 xcodebuild[5197:21829] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 18:53:02.220 xcodebuild[5197:21829] [MT] IDETestOperationsObserverDebug: 169.648 sec, +169.648 sec -- end
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/dd/Logs/Test/Test-T-2026.12.24_18-50-06-+0000.xcresult
+** TEST EXECUTE SUCCEEDED **

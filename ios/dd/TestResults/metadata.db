@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FormatVersion</key>
+	<integer>1</integer>
+	<key>Store</key>
+	<dict>
+		<key>UITests</key>
+		<dict>
+			<key>UITests</key>
+			<dict>
+				<key>testAdd</key>
+				<dict>
+					<key>mrnet</key>
+					<real>110.61665499210358</real>
+				</dict>
+				<key>testLaunch</key>
+				<dict>
+					<key>mrnet</key>
+					<real>15.958590030670166</real>
+				</dict>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

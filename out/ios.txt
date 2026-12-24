@@ -1,0 +1,3 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D
+RESULT iPhone, light, old page 1: white for 0 ms | mix 155377 | frames 325
+   most white on screen in any one frame: 22%

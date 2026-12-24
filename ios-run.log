@@ -1,0 +1,200 @@
++ PS4='+ $(date +%T) '
+++ 18:44:43 dirname ios/run.sh
++ 18:44:43 cd ios
++ 18:44:43 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 18:44:43 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 18:44:43 S=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site
++ 18:44:43 xcrun simctl list runtimes
++ 18:44:43 tail -8
+tvOS 26.4 (26.4 - 23L243a) - com.apple.CoreSimulator.SimRuntime.tvOS-26-4
+tvOS 26.5 (26.5 - 23L470) - com.apple.CoreSimulator.SimRuntime.tvOS-26-5
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+watchOS 26.4 (26.4 - 23T240b) - com.apple.CoreSimulator.SimRuntime.watchOS-26-4
+watchOS 26.5 (26.5 - 23T570) - com.apple.CoreSimulator.SimRuntime.watchOS-26-5
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+visionOS 26.4 (26.4.1 - 23O249a) - com.apple.CoreSimulator.SimRuntime.xrOS-26-4
+visionOS 26.5 (26.5 - 23O470) - com.apple.CoreSimulator.SimRuntime.xrOS-26-5
++ 18:44:48 xcrun simctl list devicetypes
++ 18:44:48 grep -i 'iphone 1[67]'
++ 18:44:48 tail -6
+iPhone 17 (com.apple.CoreSimulator.SimDeviceType.iPhone-17)
+iPhone 16 Pro (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro)
+iPhone 16 Pro Max (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max)
+iPhone 16e (com.apple.CoreSimulator.SimDeviceType.iPhone-16e)
+iPhone 16 (com.apple.CoreSimulator.SimDeviceType.iPhone-16)
+iPhone 16 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus)
+++ 18:44:48 xcrun simctl list runtimes -j
+++ 18:44:48 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
++ 18:44:49 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-5
+++ 18:44:49 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-5
++ 18:44:49 U=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D
++ 18:44:49 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 18:44:49 echo 'RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D'
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D
++ 18:44:49 xcrun simctl boot 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D
++ 18:44:52 xcrun simctl bootstatus 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -b
++ 18:46:51 sleep 1
++ 18:46:51 python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site/server.py 8820 0.12 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-server.log
++ 18:46:53 xcodegen generate -q
++ 18:47:32 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -derivedDataPath dd -quiet
++ 18:47:32 tail -5
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D, OS:26.5, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D, OS:26.5, name:T }
++ 18:48:44 xcrun simctl ui 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D appearance light
++ 18:49:01 echo old
++ 18:49:01 ADD old
++ 18:49:01 xcrun simctl openurl 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D http://localhost:8820/pro/
++ 18:49:15 sleep 12
++ 18:49:30 T testAdd
++ 18:49:30 grep -vE '^\s*(t =|Test|$)'
++ 18:49:30 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -derivedDataPath dd -only-testing:UITests/UITests/testAdd
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50864)
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50867)
+Exception occurred during processing of request from ('127.0.0.1', 50863)
+Exception occurred during processing of request from ('127.0.0.1', 50862)
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 18:53:03 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
++ 18:53:03 tail -12
+FOUND xmark.circle.fill
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND MoreMenuButton
+FOUND ShareButton
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+NOT FOUND ["Add to Home Screen"]
+FOUND Add to Home Screen
+FOUND Add
+ICON false
++ 18:53:03 xcrun simctl io 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-old.png
++ 18:53:22 L 'iPhone, light, old page 1' a1
++ 18:53:22 KILL
++ 18:53:22 ps ax
++ 18:53:22 grep '550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D\|CoreSimulator'
++ 18:53:22 grep -iE 'webapp|Web\.app|WebKit'
++ 18:53:22 grep -v grep
++ 18:53:22 awk '{print $1}'
++ 18:53:22 xargs kill -9
++ 18:53:23 sleep 2
++ 18:53:25 xcrun simctl io 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 18:53:25 V=11636
++ 18:53:25 sleep 2
++ 18:53:27 T testLaunch
++ 18:53:27 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 18:53:27 grep -vE '^\s*(t =|Test|$)'
++ 18:56:15 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 18:56:15 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:32: error: -[UITests.UITests testLaunch] : failed - no icon
++ 18:56:15 kill -INT 11636
++ 18:56:15 wait 11636
++ 18:56:17 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 18:56:17 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'iPhone, light, old page 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a1.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT iPhone, light, old page 1: white for 0 ms | mix 155377 | frames 325
+   most white on screen in any one frame: 22%
++ 18:56:48 L 'iPhone, light, old page 2' a2
++ 18:56:48 KILL
++ 18:56:48 ps ax
++ 18:56:48 grep '550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D\|CoreSimulator'
++ 18:56:48 grep -iE 'webapp|Web\.app|WebKit'
++ 18:56:48 grep -v grep
++ 18:56:48 awk '{print $1}'
++ 18:56:48 xargs kill -9
++ 18:56:48 sleep 2
++ 18:56:50 xcrun simctl io 550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 18:56:50 V=19844
++ 18:56:50 sleep 2
++ 18:56:53 T testLaunch
++ 18:56:53 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 18:56:53 grep -vE '^\s*(t =|Test|$)'

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>2116950D-DA36-43D7-AAE4-4197CBC60E35</key>
+		<dict>
+			<key>className</key>
+			<string>IDESchemeActionsInvocationRecord</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>com.apple.dt.unit.cocoaUnitTest</string>
+			<key>fileName</key>
+			<string>Test-T-2026.12.24_18-53-32-+0000.xcresult</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>T</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>1</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>T project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>T</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Test T</string>
+			<key>timeStartedRecording</key>
+			<real>819831212.88289201</real>
+			<key>timeStoppedRecording</key>
+			<real>819831370.37880194</real>
+			<key>title</key>
+			<string>Test T</string>
+			<key>uniqueIdentifier</key>
+			<string>2116950D-DA36-43D7-AAE4-4197CBC60E35</string>
+		</dict>
+		<key>A1971D29-D6A3-4599-A637-0A42D3CC802D</key>
+		<dict>
+			<key>className</key>
+			<string>IDESchemeActionsInvocationRecord</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>com.apple.dt.unit.cocoaUnitTest</string>
+			<key>fileName</key>
+			<string>Test-T-2026.12.24_18-50-06-+0000.xcresult</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>T project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>T</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Test T</string>
+			<key>timeStartedRecording</key>
+			<real>819831006.66852796</real>
+			<key>timeStoppedRecording</key>
+			<real>819831182.51135004</real>
+			<key>title</key>
+			<string>Test T</string>
+			<key>uniqueIdentifier</key>
+			<string>A1971D29-D6A3-4599-A637-0A42D3CC802D</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

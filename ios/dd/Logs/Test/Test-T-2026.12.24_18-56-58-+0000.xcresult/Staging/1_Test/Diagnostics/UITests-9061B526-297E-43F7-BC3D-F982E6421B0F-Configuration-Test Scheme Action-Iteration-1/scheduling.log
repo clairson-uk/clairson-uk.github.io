@@ -1,0 +1,5 @@
+2026-12-24 18:57:01 +0000: Received worker from worker provider: <XCTHTestRunner: 0x79a20c500, PID: 0, device: T (550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D)>
+2026-12-24 18:57:19 +0000: Worker <XCTHTestRunner: 0x79a20c500, PID: 20372, device: T (550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D)> finished bootstrapping
+2026-12-24 18:57:19 +0000: Parallelization disabled; test execution driven by the test process
+2026-12-24 18:57:33 +0000: Worker <XCTHTestRunner: 0x79a20c500, PID: 20372, device: T (550C1E56-4B0B-4F0A-8723-FAD5ED8DF28D)> finished successfully
+2026-12-24 18:57:33 +0000: Finished executing tests (cancelled: No)
