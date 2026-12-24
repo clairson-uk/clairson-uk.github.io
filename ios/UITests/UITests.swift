@@ -10,8 +10,8 @@ final class UITests: XCTestCase {
   func dump(_ a: XCUIApplication, _ t: String) { print("DUMP \(t) BEGIN\n\(a.debugDescription)\nDUMP \(t) END") }
   func testAdd() {
     sf.activate(); sleep(3)
-    if let e = any(sf, ["Continue", "Not Now", "Got It"], 1) { e.tap(); sleep(1) }
-    if any(sf, ["ShareButton", "Share"], 0.5) == nil { if let m = any(sf, ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"], 3) { m.tap(); sleep(1) } else { dump(sf, "noshare") } }
+    for _ in 0..<3 { if let e = any(sf, ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"], 1) { e.tap(); sleep(1) } else { break } }
+    if any(sf, ["ShareButton", "Share"], 0.5) == nil { let pop = sf.otherElements["PopoverDismissRegion"]; if pop.exists { sf.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); sleep(1) }; if let m = any(sf, ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"], 3) { m.tap(); sleep(1) } else { dump(sf, "noshare") } }
     if let s = any(sf, ["ShareButton", "Share", "Share…"], 4) { s.tap(); sleep(3) } else { dump(sf, "menu") }
     var add = any(sf, ["Add to Home Screen"], 3)
     if add == nil {
