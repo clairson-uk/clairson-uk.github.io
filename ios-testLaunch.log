@@ -1,0 +1,4 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=D5E3E03B-5135-42EE-A95F-58C6D22CE802 -derivedDataPath dd "-only-testing:UITests/UITests/testLaunch"
+2026-12-24 17:42:20.069 xcodebuild[35166:91862] Writing error result bundle to /var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/T/ResultBundle_2026-24-12_17-42-0020.xcresult
+xcodebuild: error: 'T.xcodeproj' does not exist.

@@ -1,0 +1,24 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 D5E3E03B-5135-42EE-A95F-58C6D22CE802
+RESULT iPhone, light, old page 1: white for 0 ms | mix 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, old page 2: white for 0 ms | mix 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, old page 3: white for 0 ms | mix 1593 | frames 3
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, SAME ICON, first opening after the fix: white for 0 ms | mix 5567 | frames 13
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, SAME ICON, after the fix 1: white for 0 ms | mix 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, SAME ICON, after the fix 2: white for 215 ms | mix 2012 > WHITE 215 > mix 9160 | frames 32
+   most white on screen in any one frame: 93%
+RESULT iPhone, light, SAME ICON, after the fix 3: white for 0 ms | mix 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, dark, SAME ICON, after the fix 1: white for 0 ms | mix 5108 | frames 21
+   most white on screen in any one frame: 0%
+RESULT iPhone, dark, SAME ICON, after the fix 2: white for 0 ms | mix 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, NEW ICON 1: white for 685 ms | dark 6703 > WHITE 685 > dark 3152 | frames 20
+   most white on screen in any one frame: 100%
+RESULT iPhone, light, NEW ICON 2: white for 1973 ms | WHITE 1973 | frames 2
+   most white on screen in any one frame: 100%
+/Users/runner/Library/Developer/CoreSimulator/Devices/D5E3E03B-5135-42EE-A95F-58C6D22CE802/data/Library/WebClips/*/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/D5E3E03B-5135-42EE-A95F-58C6D22CE802/data/Library/WebClips/*/Info.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/D5E3E03B-5135-42EE-A95F-58C6D22CE802/data/Library/WebClips/*/Info.plist, NSUnderlyingError=0x600000784870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})
