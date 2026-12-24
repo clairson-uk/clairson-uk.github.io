@@ -29,12 +29,24 @@ if __name__=='__main__':
     if c=='hush':
         for w in (['No thanks'],['Got it'],['Accept & continue'],['Use without an account'],['More','Skip']): tap(w,1,False)
     if c=='add':
-        for w in (['No thanks'],['Got it'],['Accept & continue'],['Use without an account'],['More','Skip']): tap(w,0,False)
-        tap(['More options','Customize and control Google Chrome*','Update available*','More options*'],8); time.sleep(1.5)
-        if not tap(['Add to Home screen','Install app','Add to home screen'],3,False):
-            sh('input','swipe','700','1700','700','700','300'); time.sleep(1); tap(['Add to Home screen','Install app','Add to home screen'],5)
-        time.sleep(2); tap(['Install','Add to Home screen'],3,False); time.sleep(1.5); tap(['Install','Add'],5); time.sleep(3)
-        tap(['Add to home screen','Add automatically','Add'],6,False); time.sleep(int(sys.argv[2]) if len(sys.argv)>2 else 5)
+        M=['Install app','Add to Home screen','Add to home screen']; menu=lambda x:'New Incognito tab' in x
+        for t in range(4):
+            if not menu(dump()): tap(['More options','Customize and control Google Chrome*','Update available*','More options*'],8); time.sleep(3)
+            x=dump()
+            if not find(M,x): sh('input','swipe','500','1700','500','800','400'); time.sleep(1.5); x=dump()
+            r=find(M,x)
+            if r and menu(x): sh('input','tap',str(r[0]),str(r[1])); print('menu:',r[2])
+            time.sleep(4)
+            if not menu(dump()): break
+        end=time.time()+75; last=''
+        while time.time()<end:
+            x=dump()
+            if 'Touch &amp; hold' in x: r=find(['Add to home screen','Add automatically'],x)
+            else: r=find(['Install','Add','Add to Home screen'],x) if not menu(x) else None
+            if r: sh('input','tap',str(r[0]),str(r[1])); print('dialog:',r[2]); time.sleep(4)
+            else: time.sleep(3)
+            if 'Touch &amp; hold' in x and r: break
+        time.sleep(4)
     if c=='icon':
         sh('input','keyevent','3'); time.sleep(1.5)
         for k in range(4):
