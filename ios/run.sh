@@ -12,7 +12,7 @@ KILL(){ ps ax | grep "$U\|CoreSimulator" | grep -iE "webapp|Web\.app|WebKit" | g
 L(){ KILL; xcrun simctl io $U recordVideo --codec h264 --force $R/v.mov >/dev/null 2>&1 & V=$!; sleep 2; T testLaunch; kill -INT $V; wait $V; python3 ../analyze.py $R/v.mov "$1" "$R/ios-$2.jpg" all | tee -a $R/ios.txt; }
 ADD(){ xcrun simctl openurl $U http://localhost:8820/pro/; sleep 12; T testAdd; xcrun simctl io $U screenshot $R/ios-added-$1.png >/dev/null 2>&1; }
 xcrun simctl ui $U appearance light
-echo old > $S/MODE; xcrun simctl openurl $U http://localhost:8820/pro/; sleep 25; ADD old
+echo old > $S/MODE; ADD old
 L "iPhone, light, old page 1" a1; L "iPhone, light, old page 2" a2; L "iPhone, light, old page 3" a3
 echo new-pic > $S/MODE; L "iPhone, light, SAME ICON, first opening after the fix" b0
 L "iPhone, light, SAME ICON, after the fix 1" b1; L "iPhone, light, SAME ICON, after the fix 2" b2; L "iPhone, light, SAME ICON, after the fix 3" b3

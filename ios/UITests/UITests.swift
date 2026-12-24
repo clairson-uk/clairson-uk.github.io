@@ -10,11 +10,14 @@ final class UITests: XCTestCase {
   func dump(_ a: XCUIApplication, _ t: String) { print("DUMP \(t) BEGIN\n\(a.debugDescription)\nDUMP \(t) END") }
   func testAdd() {
     sf.activate(); sleep(3)
-    for n in ["Continue", "Not Now", "Close", "Got It", "OK"] { if let e = any(sf, [n], 0.6) { e.tap(); sleep(1) } }
-    if any(sf, ["ShareButton", "Share"], 2) == nil { if let m = any(sf, ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"], 3) { m.tap(); sleep(1) } else { dump(sf, "noshare") } }
+    if let e = any(sf, ["Continue", "Not Now", "Got It"], 1) { e.tap(); sleep(1) }
+    if any(sf, ["ShareButton", "Share"], 0.5) == nil { if let m = any(sf, ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"], 3) { m.tap(); sleep(1) } else { dump(sf, "noshare") } }
     if let s = any(sf, ["ShareButton", "Share", "Share…"], 4) { s.tap(); sleep(3) } else { dump(sf, "menu") }
     var add = any(sf, ["Add to Home Screen"], 3)
-    if add == nil, let v = any(sf, ["View More", "More", "Show More"], 1) { v.tap(); sleep(2); add = any(sf, ["Add to Home Screen"], 2) }
+    if add == nil {
+      let m = sf.cells.matching(NSPredicate(format: "identifier == 'actionGroupCell' AND (label ==[c] 'More' OR label ==[c] 'View More')")).firstMatch
+      if m.waitForExistence(timeout: 4) { print("FOUND second More"); m.tap(); sleep(3); add = any(sf, ["Add to Home Screen"], 3) }
+    }
     for _ in 0..<4 where add == nil { sf.swipeUp(); sleep(1); add = any(sf, ["Add to Home Screen"], 2) }
     if add == nil { dump(sf, "sheet"); XCTFail("no add"); return }
     add!.tap(); sleep(3)
