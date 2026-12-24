@@ -1,12 +1,12 @@
 name: phone
-on: {push: {branches: [phone-ios9]}}
+on: {push: {branches: [phone-ios10]}}
 permissions: {contents: write}
-concurrency: {group: phone9, cancel-in-progress: true}
+concurrency: {group: phone10, cancel-in-progress: true}
 jobs:
   ios:
     strategy:
       fail-fast: false
-      matrix: {os: [macos-15-intel, macos-26-intel]}
+      matrix: {os: [macos-15, macos-26]}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     steps:
@@ -14,10 +14,10 @@ jobs:
       - run: which xcodegen || brew install xcodegen; python3 -m pip install --break-system-packages -q av pillow
       - run: |
           # what has happened so far, saved every 45 seconds
-          (while true; do sleep 45; rm -rf /tmp/w; git clone -q --depth 1 --no-checkout . /tmp/w 2>/dev/null; cd /tmp/w; git checkout -q --orphan r; git rm -rfq --cached . ; cp -r $GITHUB_WORKSPACE/out/* . 2>/dev/null; rm -f v.mov; tail -c 90000 $GITHUB_WORKSPACE/out-ios-run.log > ios-run.log; git config user.name phone; git config user.email phone@users.noreply.github.com; git add -A; git commit -qm live; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:phone-nine-${{ matrix.os }}; cd $GITHUB_WORKSPACE; done) >/dev/null 2>&1 &
+          (while true; do sleep 45; rm -rf /tmp/w; git clone -q --depth 1 --no-checkout . /tmp/w 2>/dev/null; cd /tmp/w; git checkout -q --orphan r; git rm -rfq --cached . ; cp -r $GITHUB_WORKSPACE/out/* . 2>/dev/null; rm -f v.mov; tail -c 90000 $GITHUB_WORKSPACE/out-ios-run.log > ios-run.log; git config user.name phone; git config user.email phone@users.noreply.github.com; git add -A; git commit -qm live; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:phone-ten-${{ matrix.os }}; cd $GITHUB_WORKSPACE; done) >/dev/null 2>&1 &
           bash ios/run.sh > out-ios-run.log 2>&1
       - if: always()
         run: |
           mkdir -p /tmp/o && cp -r out/* /tmp/o/ 2>/dev/null; tail -c 200000 out-ios-run.log > /tmp/o/ios-run.log
           git config user.name phone; git config user.email phone@users.noreply.github.com
-          git checkout -q --orphan r && git rm -rfq . && cp -r /tmp/o/* . && git add -A && git commit -qm "ios $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:phone-nine-${{ matrix.os }}
+          git checkout -q --orphan r && git rm -rfq . && cp -r /tmp/o/* . && git add -A && git commit -qm "ios $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:phone-ten-${{ matrix.os }}

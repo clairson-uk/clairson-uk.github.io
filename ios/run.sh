@@ -10,7 +10,7 @@ xcodegen generate -q && xcodebuild build-for-testing -project T.xcodeproj -schem
 T(){ xcodebuild test-without-building -project T.xcodeproj -scheme T -destination "id=$U" -derivedDataPath dd -only-testing:UITests/UITests/$1 2>&1 | grep -vE "^\s*(t =|Test|$)" > $R/ios-$1.log; grep -E "FOUND|ICON|error:|failed" $R/ios-$1.log | tail -12; }
 KILL(){ ps ax | grep "$U\|CoreSimulator" | grep -iE "webapp|Web\.app|WebKit" | grep -v grep | awk '{print $1}' | xargs kill -9 2>/dev/null; sleep 2; }
 L(){ KILL; xcrun simctl io $U recordVideo --codec h264 --force $R/v.mov >/dev/null 2>&1 & V=$!; sleep 2; T testLaunch; kill -INT $V; wait $V; python3 ../analyze.py $R/v.mov "$1" "$R/ios-$2.jpg" all | tee -a $R/ios.txt; }
-ADD(){ xcrun simctl openurl $U http://localhost:8820/pro/; sleep 12; T testAdd; xcrun simctl io $U screenshot $R/ios-added-$1.png >/dev/null 2>&1; }
+ADD(){ for k in 1 2 3; do xcrun simctl openurl $U http://localhost:8820/pro/; sleep 12; T testAdd | tee $R/add.txt; grep -q "ICON true" $R/add.txt && break; xcrun simctl terminate $U com.apple.mobilesafari; sleep 4; done; grep ICON $R/add.txt >> $R/ios.txt; xcrun simctl io $U screenshot $R/ios-added-$1.png >/dev/null 2>&1; }
 xcrun simctl ui $U appearance light
 echo old > $S/MODE; ADD old
 echo now > $S/MODE; L "settling in" x0; L "settling in" x1
