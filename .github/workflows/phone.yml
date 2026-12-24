@@ -1,10 +1,10 @@
 name: phone
-on: {push: {branches: [phone-test]}}
+on: {push: {branches: [phone-ios2]}}
 permissions: {contents: write}
-concurrency: {group: phone, cancel-in-progress: true}
+concurrency: {group: phone2, cancel-in-progress: true}
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: macos-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -14,4 +14,4 @@ jobs:
         run: |
           mkdir -p /tmp/o && cp -r out/* /tmp/o/ 2>/dev/null; tail -c 200000 out-ios-run.log > /tmp/o/ios-run.log
           git config user.name phone; git config user.email phone@users.noreply.github.com
-          git checkout -q --orphan r && git rm -rfq . && cp -r /tmp/o/* . && git add -A && git commit -qm "ios $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:phone-out-ios
+          git checkout -q --orphan r && git rm -rfq . && cp -r /tmp/o/* . && git add -A && git commit -qm "ios $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:phone-out-ios2
