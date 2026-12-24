@@ -1,0 +1,610 @@
++ PS4='+ $(date +%T) '
+++ 20:06:13 dirname ios/run.sh
++ 20:06:13 cd ios
++ 20:06:13 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 20:06:13 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out
++ 20:06:13 S=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site
++ 20:06:13 tail -8
++ 20:06:13 xcrun simctl list runtimes
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
++ 20:06:23 grep -i 'iphone 1[67]'
++ 20:06:23 xcrun simctl list devicetypes
++ 20:06:23 tail -6
+iPhone 17 (com.apple.CoreSimulator.SimDeviceType.iPhone-17)
+iPhone 16 Pro (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro)
+iPhone 16 Pro Max (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max)
+iPhone 16e (com.apple.CoreSimulator.SimDeviceType.iPhone-16e)
+iPhone 16 (com.apple.CoreSimulator.SimDeviceType.iPhone-16)
+iPhone 16 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus)
+++ 20:06:23 xcrun simctl list runtimes -j
+++ 20:06:23 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
++ 20:06:24 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-2
+++ 20:06:24 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-2
++ 20:06:25 U=7E6A5B72-C50D-441F-8543-77215C4DC121
++ 20:06:25 echo 'RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 7E6A5B72-C50D-441F-8543-77215C4DC121'
++ 20:06:25 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 7E6A5B72-C50D-441F-8543-77215C4DC121
++ 20:06:25 xcrun simctl boot 7E6A5B72-C50D-441F-8543-77215C4DC121
++ 20:06:32 xcrun simctl bootstatus 7E6A5B72-C50D-441F-8543-77215C4DC121 -b
++ 20:11:19 sleep 1
++ 20:11:22 python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../site/server.py 8820 0.12 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-server.log
++ 20:11:40 xcodegen generate -q
++ 20:11:47 tail -5
++ 20:11:48 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -quiet
++ 20:15:44 xcrun simctl ui 7E6A5B72-C50D-441F-8543-77215C4DC121 appearance light
++ 20:15:51 echo old
++ 20:15:51 ADD old
++ 20:15:51 xcrun simctl openurl 7E6A5B72-C50D-441F-8543-77215C4DC121 http://localhost:8820/pro/
++ 20:15:54 sleep 12
++ 20:16:09 T testAdd
++ 20:16:10 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testAdd
++ 20:16:10 grep -vE '^\s*(t =|Test|$)'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51170)
+Traceback (most recent call last):
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 502, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 468, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 20:23:39 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testAdd.log
++ 20:23:39 tail -12
+FOUND xmark.circle.fill
+NOT FOUND ["xmark.circle.fill", "Close", "Continue", "Not Now", "Got It"]
+NOT FOUND ["ShareButton", "Share"]
+FOUND More
+FOUND Share
+NOT FOUND ["Add to Home Screen"]
+FOUND second More
+FOUND Add to Home Screen
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:30: error: -[UITests.UITests testAdd] : Failed to resolve query: Application com.apple.AddToHomeScreen is not running
++ 20:23:39 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 screenshot /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-added-old.png
++ 20:23:50 echo now
++ 20:23:50 L 'settling in' x0
++ 20:23:50 KILL
++ 20:23:51 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:23:51 grep -iE 'webapp|Web\.app|WebKit'
++ 20:23:51 grep -v grep
++ 20:23:51 awk '{print $1}'
++ 20:23:51 xargs kill -9
++ 20:23:51 ps ax
++ 20:23:51 sleep 2
++ 20:23:53 V=36255
++ 20:23:53 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:23:54 sleep 2
++ 20:23:56 T testLaunch
++ 20:23:56 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:23:56 grep -vE '^\s*(t =|Test|$)'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53855)
+Traceback (most recent call last):
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 502, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 468, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
++ 20:27:56 tail -12
++ 20:27:56 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:27:56 kill -INT 36255
++ 20:27:56 wait 36255
++ 20:27:58 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-x0.jpg all
++ 20:27:58 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 64722 ms | WHITE 64722 > mix 154672 | frames 125
+   most white on screen in any one frame: 94%
++ 20:28:24 L 'settling in' x1
++ 20:28:24 KILL
++ 20:28:24 ps ax
++ 20:28:24 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:28:24 grep -iE 'webapp|Web\.app|WebKit'
++ 20:28:24 grep -v grep
++ 20:28:24 awk '{print $1}'
++ 20:28:24 xargs kill -9
++ 20:28:25 sleep 2
++ 20:28:27 V=46986
++ 20:28:27 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:28:27 sleep 2
++ 20:28:29 T testLaunch
++ 20:28:29 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:28:29 grep -vE '^\s*(t =|Test|$)'
++ 20:31:21 tail -12
++ 20:31:21 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:31:21 kill -INT 46986
++ 20:31:21 wait 46986
++ 20:31:22 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-x1.jpg all
++ 20:31:22 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 164223 | frames 46
+   most white on screen in any one frame: 13%
++ 20:31:30 for i in 1 2 3
++ 20:31:30 L 'OLD ICON, opening as it is live, 1' a1
++ 20:31:30 KILL
++ 20:31:30 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:31:30 ps ax
++ 20:31:30 grep -iE 'webapp|Web\.app|WebKit'
++ 20:31:30 grep -v grep
++ 20:31:30 awk '{print $1}'
++ 20:31:30 xargs kill -9
++ 20:31:32 sleep 2
++ 20:31:34 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:31:34 V=54902
++ 20:31:34 sleep 2
++ 20:31:36 T testLaunch
++ 20:31:36 grep -vE '^\s*(t =|Test|$)'
++ 20:31:36 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:34:07 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:34:07 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:34:07 kill -INT 54902
++ 20:34:07 wait 54902
++ 20:34:09 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening as it is live, 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a1.jpg all
++ 20:34:09 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening as it is live, 1: white for 0 ms | mix 146713 | frames 65
+   most white on screen in any one frame: 13%
++ 20:34:21 for i in 1 2 3
++ 20:34:21 L 'OLD ICON, opening as it is live, 2' a2
++ 20:34:21 KILL
++ 20:34:21 ps ax
++ 20:34:22 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:34:22 grep -iE 'webapp|Web\.app|WebKit'
++ 20:34:22 xargs kill -9
++ 20:34:22 awk '{print $1}'
++ 20:34:22 grep -v grep
++ 20:34:22 sleep 2
++ 20:34:24 V=62091
++ 20:34:24 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:34:24 sleep 2
++ 20:34:26 T testLaunch
++ 20:34:26 grep -vE '^\s*(t =|Test|$)'
++ 20:34:26 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:36:57 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:36:57 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:36:57 kill -INT 62091
++ 20:36:57 wait 62091
++ 20:36:59 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening as it is live, 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a2.jpg all
++ 20:36:59 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening as it is live, 2: white for 0 ms | mix 149042 | frames 75
+   most white on screen in any one frame: 13%
++ 20:37:20 for i in 1 2 3
++ 20:37:20 L 'OLD ICON, opening as it is live, 3' a3
++ 20:37:20 KILL
++ 20:37:20 ps ax
++ 20:37:20 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:37:20 grep -iE 'webapp|Web\.app|WebKit'
++ 20:37:20 grep -v grep
++ 20:37:20 awk '{print $1}'
++ 20:37:20 xargs kill -9
++ 20:37:20 sleep 2
++ 20:37:23 V=69287
++ 20:37:23 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:37:23 sleep 2
++ 20:37:25 T testLaunch
++ 20:37:25 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:37:25 grep -vE '^\s*(t =|Test|$)'
++ 20:39:15 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:39:15 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:39:15 kill -INT 69287
++ 20:39:15 wait 69287
++ 20:39:18 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening as it is live, 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a3.jpg all
++ 20:39:18 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening as it is live, 3: white for 0 ms | mix 107347 | frames 67
+   most white on screen in any one frame: 13%
++ 20:39:27 echo words
++ 20:39:27 L 'settling in' y0
++ 20:39:27 KILL
++ 20:39:27 ps ax
++ 20:39:27 grep -iE 'webapp|Web\.app|WebKit'
++ 20:39:27 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:39:27 awk '{print $1}'
++ 20:39:27 grep -v grep
++ 20:39:27 xargs kill -9
++ 20:39:27 sleep 2
++ 20:39:29 V=74922
++ 20:39:29 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:39:29 sleep 2
++ 20:39:31 T testLaunch
++ 20:39:31 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:39:31 grep -vE '^\s*(t =|Test|$)'
++ 20:41:55 tail -12
++ 20:41:55 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:41:55 kill -INT 74922
++ 20:41:56 wait 74922
++ 20:41:58 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-y0.jpg all
++ 20:41:58 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 143433 | frames 103
+   most white on screen in any one frame: 13%
++ 20:42:13 L 'settling in' y1
++ 20:42:13 KILL
++ 20:42:13 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:42:13 ps ax
++ 20:42:13 grep -iE 'webapp|Web\.app|WebKit'
++ 20:42:13 awk '{print $1}'
++ 20:42:13 grep -v grep
++ 20:42:13 xargs kill -9
++ 20:42:14 sleep 2
++ 20:42:16 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:42:16 V=81735
++ 20:42:16 sleep 2
++ 20:42:18 T testLaunch
++ 20:42:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:42:18 grep -vE '^\s*(t =|Test|$)'
++ 20:44:46 tail -12
++ 20:44:46 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:44:46 kill -INT 81735
++ 20:44:47 wait 81735
++ 20:44:56 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 20:44:56 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-y1.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 145182 | frames 70
+   most white on screen in any one frame: 13%
++ 20:45:07 for i in 1 2 3
++ 20:45:07 L 'OLD ICON, opening with 200 letters, 1' b1
++ 20:45:07 KILL
++ 20:45:07 ps ax
++ 20:45:07 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:45:07 grep -iE 'webapp|Web\.app|WebKit'
++ 20:45:07 grep -v grep
++ 20:45:07 awk '{print $1}'
++ 20:45:07 xargs kill -9
++ 20:45:07 sleep 2
++ 20:45:10 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:45:10 V=88876
++ 20:45:10 sleep 2
++ 20:45:12 T testLaunch
++ 20:45:12 grep -vE '^\s*(t =|Test|$)'
++ 20:45:12 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:47:15 tail -12
++ 20:47:15 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:47:15 kill -INT 88876
++ 20:47:15 wait 88876
++ 20:47:16 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening with 200 letters, 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b1.jpg all
++ 20:47:16 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening with 200 letters, 1: white for 0 ms | mix 120640 | frames 61
+   most white on screen in any one frame: 13%
++ 20:47:23 for i in 1 2 3
++ 20:47:23 L 'OLD ICON, opening with 200 letters, 2' b2
++ 20:47:23 KILL
++ 20:47:23 ps ax
++ 20:47:23 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:47:23 grep -iE 'webapp|Web\.app|WebKit'
++ 20:47:23 grep -v grep
++ 20:47:23 awk '{print $1}'
++ 20:47:23 xargs kill -9
++ 20:47:23 sleep 2
++ 20:47:25 V=94906
++ 20:47:25 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:47:25 sleep 2
++ 20:47:28 T testLaunch
++ 20:47:28 grep -vE '^\s*(t =|Test|$)'
++ 20:47:28 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:49:14 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:49:15 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:49:15 kill -INT 94906
++ 20:49:15 wait 94906
++ 20:49:15 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening with 200 letters, 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b2.jpg all
++ 20:49:15 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening with 200 letters, 2: white for 0 ms | mix 105958 | frames 78
+   most white on screen in any one frame: 13%
++ 20:49:22 for i in 1 2 3
++ 20:49:22 L 'OLD ICON, opening with 200 letters, 3' b3
++ 20:49:22 KILL
++ 20:49:22 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:49:22 grep -iE 'webapp|Web\.app|WebKit'
++ 20:49:22 ps ax
++ 20:49:22 awk '{print $1}'
++ 20:49:22 grep -v grep
++ 20:49:22 xargs kill -9
++ 20:49:22 sleep 2
++ 20:49:24 V=674
++ 20:49:24 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:49:24 sleep 2
++ 20:49:26 T testLaunch
++ 20:49:26 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:49:26 grep -vE '^\s*(t =|Test|$)'
++ 20:51:29 tail -12
++ 20:51:29 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
+2026-12-24 20:51:29.521 xcodebuild[716:267763] [MT] IDETesting: Result bundle saving failed with error: Error Domain=IDEFoundationErrorDomain Code=12 "The result bundle could not be saved due to multiple errors: failed to import activity log, underlying error: fileSystemFailure(reason: "mkstemp: No such file or directory"), The operation couldn’t be completed. (CASDB.FileBackedCASDatabase.Error error 0.)" UserInfo={NSLocalizedDescription=The result bundle could not be saved due to multiple errors: failed to import activity log, underlying error: fileSystemFailure(reason: "mkstemp: No such file or directory"), The operation couldn’t be completed. (CASDB.FileBackedCASDatabase.Error error 0.), NSUnderlyingError=0x600002681200 {Error Domain=IDEFoundation.ResultBundleError Code=2 "failed to import activity log, underlying error: fileSystemFailure(reason: "mkstemp: No such file or directory")"}}.
++ 20:51:29 kill -INT 674
++ 20:51:29 wait 674
++ 20:51:30 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening with 200 letters, 3' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-b3.jpg all
++ 20:51:30 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening with 200 letters, 3: white for 0 ms | mix 122393 | frames 54
+   most white on screen in any one frame: 13%
++ 20:51:35 echo floor
++ 20:51:35 L 'settling in' z0
++ 20:51:35 KILL
++ 20:51:35 ps ax
++ 20:51:35 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:51:35 grep -iE 'webapp|Web\.app|WebKit'
++ 20:51:35 grep -v grep
++ 20:51:35 awk '{print $1}'
++ 20:51:35 xargs kill -9
++ 20:51:35 sleep 2
++ 20:51:37 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:51:37 V=6208
++ 20:51:37 sleep 2
++ 20:51:39 T testLaunch
++ 20:51:39 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:51:39 grep -vE '^\s*(t =|Test|$)'
++ 20:53:39 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:53:39 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:53:39 kill -INT 6208
++ 20:53:39 wait 6208
++ 20:53:40 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-z0.jpg all
++ 20:53:40 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 118462 | frames 145
+   most white on screen in any one frame: 13%
++ 20:54:02 L 'settling in' z1
++ 20:54:02 KILL
++ 20:54:02 ps ax
++ 20:54:02 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:54:02 grep -iE 'webapp|Web\.app|WebKit'
++ 20:54:02 grep -v grep
++ 20:54:02 awk '{print $1}'
++ 20:54:02 xargs kill -9
++ 20:54:03 sleep 2
++ 20:54:05 V=12741
++ 20:54:05 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:54:05 sleep 2
++ 20:54:07 T testLaunch
++ 20:54:07 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:54:07 grep -vE '^\s*(t =|Test|$)'
++ 20:56:46 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 20:56:46 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 20:56:46 kill -INT 12741
++ 20:56:46 wait 12741
++ 20:56:47 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-z1.jpg all
++ 20:56:47 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 156318 | frames 65
+   most white on screen in any one frame: 13%
++ 20:57:06 for i in 1 2
++ 20:57:06 L 'OLD ICON, tiny page (the phone'\''s own time), 1' c1
++ 20:57:06 KILL
++ 20:57:06 ps ax
++ 20:57:06 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 20:57:06 grep -iE 'webapp|Web\.app|WebKit'
++ 20:57:06 grep -v grep
++ 20:57:06 xargs kill -9
++ 20:57:06 awk '{print $1}'
++ 20:57:11 sleep 2
++ 20:57:16 V=21001
++ 20:57:16 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 20:57:16 sleep 2
++ 20:57:18 T testLaunch
++ 20:57:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 20:57:18 grep -vE '^\s*(t =|Test|$)'
++ 21:00:12 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 21:00:12 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 21:00:12 kill -INT 21001
++ 21:00:12 wait 21001
++ 21:00:17 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, tiny page (the phone'\''s own time), 1' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-c1.jpg all
++ 21:00:17 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, tiny page (the phone's own time), 1: white for 0 ms | mix 169050 | frames 66
+   most white on screen in any one frame: 13%
++ 21:00:32 for i in 1 2
++ 21:00:32 L 'OLD ICON, tiny page (the phone'\''s own time), 2' c2
++ 21:00:32 KILL
++ 21:00:32 ps ax
++ 21:00:32 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 21:00:32 grep -iE 'webapp|Web\.app|WebKit'
++ 21:00:32 grep -v grep
++ 21:00:32 awk '{print $1}'
++ 21:00:32 xargs kill -9
++ 21:00:32 sleep 2
++ 21:00:34 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 21:00:34 V=29088
++ 21:00:35 sleep 2
++ 21:00:37 T testLaunch
++ 21:00:37 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 21:00:37 grep -vE '^\s*(t =|Test|$)'
++ 21:03:02 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 21:03:02 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 21:03:02 kill -INT 29088
++ 21:03:02 wait 29088
++ 21:03:02 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, tiny page (the phone'\''s own time), 2' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-c2.jpg all
++ 21:03:02 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, tiny page (the phone's own time), 2: white for 0 ms | mix 142397 | frames 70
+   most white on screen in any one frame: 13%
++ 21:03:17 echo now
++ 21:03:17 L 'settling in' q0
++ 21:03:17 KILL
++ 21:03:17 ps ax
++ 21:03:17 grep -iE 'webapp|Web\.app|WebKit'
++ 21:03:17 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 21:03:17 grep -v grep
++ 21:03:17 awk '{print $1}'
++ 21:03:17 xargs kill -9
++ 21:03:19 sleep 2
++ 21:03:21 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 21:03:21 V=36354
++ 21:03:21 sleep 2
++ 21:03:23 T testLaunch
++ 21:03:23 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 21:03:23 grep -vE '^\s*(t =|Test|$)'
++ 21:06:03 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 21:06:03 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 21:06:03 kill -INT 36354
++ 21:06:03 wait 36354
++ 21:06:04 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-q0.jpg all
++ 21:06:04 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 156185 | frames 58
+   most white on screen in any one frame: 13%
++ 21:06:13 L 'settling in' q1
++ 21:06:13 KILL
++ 21:06:13 ps ax
++ 21:06:13 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 21:06:13 grep -iE 'webapp|Web\.app|WebKit'
++ 21:06:13 grep -v grep
++ 21:06:13 awk '{print $1}'
++ 21:06:13 xargs kill -9
++ 21:06:14 sleep 2
++ 21:06:16 V=43644
++ 21:06:16 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 21:06:16 sleep 2
++ 21:06:18 T testLaunch
++ 21:06:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 21:06:18 grep -vE '^\s*(t =|Test|$)'
++ 21:08:48 tail -12
++ 21:08:48 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 21:08:48 kill -INT 43644
++ 21:08:48 wait 43644
++ 21:08:50 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'settling in' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-q1.jpg all
++ 21:08:50 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT settling in: white for 0 ms | mix 148670 | frames 62
+   most white on screen in any one frame: 13%
++ 21:09:09 L 'OLD ICON, opening as it is live, again' a4
++ 21:09:09 KILL
++ 21:09:09 ps ax
++ 21:09:09 grep '7E6A5B72-C50D-441F-8543-77215C4DC121\|CoreSimulator'
++ 21:09:09 grep -iE 'webapp|Web\.app|WebKit'
++ 21:09:09 grep -v grep
++ 21:09:09 awk '{print $1}'
++ 21:09:09 xargs kill -9
++ 21:09:10 sleep 2
++ 21:09:12 xcrun simctl io 7E6A5B72-C50D-441F-8543-77215C4DC121 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 21:09:12 V=51051
++ 21:09:12 sleep 2
++ 21:09:14 T testLaunch
++ 21:09:14 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=7E6A5B72-C50D-441F-8543-77215C4DC121 -derivedDataPath dd -only-testing:UITests/UITests/testLaunch
++ 21:09:14 grep -vE '^\s*(t =|Test|$)'
++ 21:11:35 grep -E 'FOUND|ICON|error:|failed' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-testLaunch.log
++ 21:11:35 tail -12
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/UITests/UITests.swift:46: error: -[UITests.UITests testLaunch] : failed - no icon
++ 21:11:35 kill -INT 51051
++ 21:11:35 wait 51051
++ 21:11:36 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
++ 21:11:36 python3 ../analyze.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov 'OLD ICON, opening as it is live, again' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios-a4.jpg all
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=fr.to_image(); w,h=im.size; s=im.resize((60,130)); g=s.convert('L').crop((6,20,54,110)); px=list(g.getdata()); white=sum(p>232 for p in px)/len(px); dark=sum(p<45 for p in px)/len(px); t=float(fr.pts*st.time_base)*1000
+/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../analyze.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  a=P[-1][2].convert('L').resize((30,60)); b=x[2].convert('L').resize((30,60)); d=sum(abs(m-n) for m,n in zip(a.getdata(),b.getdata()))/1800
+RESULT OLD ICON, opening as it is live, again: white for 0 ms | mix 137453 | frames 63
+   most white on screen in any one frame: 13%
++ 21:11:46 rm -f /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/v.mov
++ 21:11:46 head -30
++ 21:11:46 ls -R /Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips
++ 21:11:46 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+011D6D86DBD24F1699342A5B41D1E62C.webclip
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip:
+StagedCookies
+Storage
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip/StagedCookies:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip/Storage:
++ 21:11:46 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ios/../out/ios.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist, NSUnderlyingError=0x6000014d4870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})

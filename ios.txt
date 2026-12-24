@@ -1,0 +1,45 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-2 7E6A5B72-C50D-441F-8543-77215C4DC121
+RESULT settling in: white for 64722 ms | WHITE 64722 > mix 154672 | frames 125
+   most white on screen in any one frame: 94%
+RESULT settling in: white for 0 ms | mix 164223 | frames 46
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening as it is live, 1: white for 0 ms | mix 146713 | frames 65
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening as it is live, 2: white for 0 ms | mix 149042 | frames 75
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening as it is live, 3: white for 0 ms | mix 107347 | frames 67
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 143433 | frames 103
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 145182 | frames 70
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening with 200 letters, 1: white for 0 ms | mix 120640 | frames 61
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening with 200 letters, 2: white for 0 ms | mix 105958 | frames 78
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening with 200 letters, 3: white for 0 ms | mix 122393 | frames 54
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 118462 | frames 145
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 156318 | frames 65
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, tiny page (the phone's own time), 1: white for 0 ms | mix 169050 | frames 66
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, tiny page (the phone's own time), 2: white for 0 ms | mix 142397 | frames 70
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 156185 | frames 58
+   most white on screen in any one frame: 13%
+RESULT settling in: white for 0 ms | mix 148670 | frames 62
+   most white on screen in any one frame: 13%
+RESULT OLD ICON, opening as it is live, again: white for 0 ms | mix 137453 | frames 63
+   most white on screen in any one frame: 13%
+011D6D86DBD24F1699342A5B41D1E62C.webclip
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip:
+StagedCookies
+Storage
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip/StagedCookies:
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/011D6D86DBD24F1699342A5B41D1E62C.webclip/Storage:
+/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/7E6A5B72-C50D-441F-8543-77215C4DC121/data/Library/WebClips/*/Info.plist, NSUnderlyingError=0x6000014d4870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})
