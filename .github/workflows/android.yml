@@ -1,0 +1,28 @@
+name: android
+on: {push: {branches: [phone-android]}}
+permissions: {contents: write}
+concurrency: {group: android, cancel-in-progress: true}
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          python3 -m pip install --break-system-packages -q av pillow
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: {LIVE: "https://www.clairson.co.uk/pro/", LIVENAME: "Laura Studio"}
+        with:
+          api-level: 35
+          target: google_apis_playstore
+          arch: x86_64
+          profile: pixel_7
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash android/run.sh > out-android-run.log 2>&1 || true
+      - if: always()
+        run: |
+          mkdir -p /tmp/o && cp -r out/* /tmp/o/ 2>/dev/null; tail -c 200000 out-android-run.log > /tmp/o/android-run.log
+          git config user.name phone; git config user.email phone@users.noreply.github.com
+          git checkout -q --orphan r && git rm -rfq . && cp -r /tmp/o/* . && git add -A && git commit -qm "android $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:phone-out-android
