@@ -1,0 +1,23 @@
+RUNTIME com.apple.CoreSimulator.SimRuntime.iOS-26-5 AA51AEE2-9245-43FC-9D4A-5A37B2CB5021
+RESULT iPhone, light, old page 1: white for 0 ms | dark 265 | frames 4
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, old page 2: white for 0 ms | dark 2730 | frames 24
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, old page 3: white for 1462 ms | dark 4305 > WHITE 1462 > dark 21635 | frames 78
+   most white on screen in any one frame: 100%
+RESULT iPhone, light, SAME ICON, first opening after the fix: white for 2050 ms | dark 10603 > WHITE 2050 > dark 3525 | frames 46
+   most white on screen in any one frame: 100%
+RESULT iPhone, light, SAME ICON, after the fix 1: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, SAME ICON, after the fix 2: white for 0 ms | dark 6453 | frames 3
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, SAME ICON, after the fix 3: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, dark, SAME ICON, after the fix 1: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, dark, SAME ICON, after the fix 2: white for 0 ms | dark 67 | frames 1
+   most white on screen in any one frame: 0%
+RESULT iPhone, light, NEW ICON 1: white for 1115 ms | dark 538 > WHITE 1115 | frames 26
+   most white on screen in any one frame: 98%
+RESULT iPhone, light, NEW ICON 2: white for 2833 ms | WHITE 2833 > dark 2518 | frames 67
+   most white on screen in any one frame: 100%
