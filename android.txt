@@ -1,0 +1,27 @@
+15
+    versionName=124.0.6367.219
+tapped Customize and control Google Chrome*
+menu: Install app
+dialog: Install
+dialog: Add to home screen
+RESULT Android, light, old page 1: white for 0 ms | dark 11089 | frames 53
+   most white on screen in any one frame: 2%
+RESULT Android, light, old page 2: white for 0 ms | dark 8354 | frames 56
+   most white on screen in any one frame: 2%
+RESULT Android, light, SAME ICON, first opening after the fix: white for 0 ms | dark 9791 | frames 56
+   most white on screen in any one frame: 2%
+RESULT Android, light, SAME ICON, after the fix 1: white for 0 ms | dark 10252 | frames 45
+   most white on screen in any one frame: 2%
+RESULT Android, light, SAME ICON, after the fix 2: white for 0 ms | dark 9255 | frames 67
+   most white on screen in any one frame: 2%
+RESULT Android, dark, SAME ICON, after the fix: white for 0 ms | dark 10785 | frames 54
+   most white on screen in any one frame: 2%
+tapped Update available*
+menu: Add to Home screen
+menu: Add to Home screen
+menu: Add to Home screen
+menu: Add to Home screen
+installed as an app: no, a home screen icon
+NOT OPENED Android, light, live address 1: no icon
+NOT OPENED Android, light, live address 2: no icon
+NOT OPENED Android, light, live address 3: no icon

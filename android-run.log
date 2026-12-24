@@ -1,0 +1,241 @@
+++ dirname android/run.sh
++ cd android
++ R=/home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out
++ mkdir -p /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out
++ S=/home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../site
++ adb wait-for-device
++ adb shell getprop ro.build.version.release
++ tee /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+15
++ adb shell dumpsys package com.android.chrome
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
++ head -1
++ grep versionName
+    versionName=124.0.6367.219
++ adb shell 'echo "chrome --disable-fre --no-default-browser-check --no-first-run --disable-features=PrivacySandboxSettings4" > /data/local/tmp/chrome-command-line'
++ adb shell am set-debug-app --persistent com.android.chrome
++ adb shell settings put global window_animation_scale 1
++ adb root
++ adb wait-for-device
++ adb reverse tcp:8820 tcp:8820
+8820
++ sleep 1
++ python3 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../site/server.py 8820 0.12 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-server.log
++ adb shell cmd uimode night no
+Night mode: no
++ echo old
++ OPEN http://localhost:8820/pro/
++ adb shell am start -a android.intent.action.VIEW -d http://localhost:8820/pro/ com.android.chrome
+Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8820/... pkg=com.android.chrome }
++ sleep 20
++ python3 ui.py hush
+tapped No thanks
+NOT FOUND ['Got it']
+NOT FOUND ['Accept & continue']
+NOT FOUND ['Use without an account']
+NOT FOUND ['More', 'Skip']
++ OPEN http://localhost:8820/pro/
++ adb shell am start -a android.intent.action.VIEW -d http://localhost:8820/pro/ com.android.chrome
+Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8820/... pkg=com.android.chrome }
++ sleep 15
++ adb exec-out screencap -p
++ python3 ui.py add 5
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+tapped Customize and control Google Chrome*
+menu: Install app
+dialog: Install
+dialog: Add to home screen
++ adb shell input keyevent 3
++ sleep 2
++ adb exec-out screencap -p
++ L 'Android, light, old page 1' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-a1.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, light, old page 1' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-a1.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, light, old page 1: white for 0 ms | dark 11089 | frames 53
+   most white on screen in any one frame: 2%
++ L 'Android, light, old page 2' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-a2.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, light, old page 2' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-a2.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, light, old page 2: white for 0 ms | dark 8354 | frames 56
+   most white on screen in any one frame: 2%
++ echo new-pic
++ L 'Android, light, SAME ICON, first opening after the fix' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b0.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, light, SAME ICON, first opening after the fix' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b0.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, light, SAME ICON, first opening after the fix: white for 0 ms | dark 9791 | frames 56
+   most white on screen in any one frame: 2%
++ L 'Android, light, SAME ICON, after the fix 1' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b1.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, light, SAME ICON, after the fix 1' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b1.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, light, SAME ICON, after the fix 1: white for 0 ms | dark 10252 | frames 45
+   most white on screen in any one frame: 2%
++ L 'Android, light, SAME ICON, after the fix 2' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b2.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, light, SAME ICON, after the fix 2' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-b2.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, light, SAME ICON, after the fix 2: white for 0 ms | dark 9255 | frames 67
+   most white on screen in any one frame: 2%
++ adb shell cmd uimode night yes
+Night mode: yes
++ L 'Android, dark, SAME ICON, after the fix' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-c1.jpg 'Dark Test'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Dark Test'
++ XY='169 302'
++ '[' -z '169 302' ']'
++ sleep 1
++ adb shell screenrecord --time-limit 9 --bit-rate 16000000 --size 720x1600 /sdcard/v.mp4
++ adb shell input tap 169 302
++ sleep 9.5
++ wait %%
++ sleep 1
++ adb pull /sdcard/v.mp4 /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
++ python3 ../analyze.py /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4 'Android, dark, SAME ICON, after the fix' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android-c1.jpg all
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+RESULT Android, dark, SAME ICON, after the fix: white for 0 ms | dark 10785 | frames 54
+   most white on screen in any one frame: 2%
++ adb shell cmd uimode night no
+Night mode: no
++ adb shell am force-stop com.android.chrome
++ sleep 2
++ OPEN https://www.clairson.co.uk/pro/
++ adb shell am start -a android.intent.action.VIEW -d https://www.clairson.co.uk/pro/ com.android.chrome
+Starting: Intent { act=android.intent.action.VIEW dat=https://www.clairson.co.uk/... pkg=com.android.chrome }
++ sleep 30
++ adb exec-out screencap -p
++ python3 ui.py add 25
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+tapped Update available*
+menu: Add to Home screen
+menu: Add to Home screen
+menu: Add to Home screen
+menu: Add to Home screen
+++ adb shell pm list packages
+++ cut -d: -f2
+++ grep webapk
+++ head -1
+++ tr -d '\r'
++ P=
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
++ echo 'installed as an app: no, a home screen icon'
+installed as an app: no, a home screen icon
++ for i in 1 2 3
++ L 'Android, light, live address 1' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/live-1.jpg 'Laura Studio'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Laura Studio'
++ XY=
++ '[' -z '' ']'
++ echo 'NOT OPENED Android, light, live address 1: no icon'
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+NOT OPENED Android, light, live address 1: no icon
++ return
++ for i in 1 2 3
++ L 'Android, light, live address 2' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/live-2.jpg 'Laura Studio'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Laura Studio'
++ XY=
++ '[' -z '' ']'
++ echo 'NOT OPENED Android, light, live address 2: no icon'
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+NOT OPENED Android, light, live address 2: no icon
++ return
++ for i in 1 2 3
++ L 'Android, light, live address 3' /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/live-3.jpg 'Laura Studio'
++ adb shell input keyevent 3
++ sleep 1
++ adb shell am force-stop com.android.chrome
++ '[' -n '' ']'
++ sleep 2
+++ python3 ui.py where 'Laura Studio'
++ XY=
++ '[' -z '' ']'
++ echo 'NOT OPENED Android, light, live address 3: no icon'
++ tee -a /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/android.txt
+NOT OPENED Android, light, live address 3: no icon
++ return
++ rm -f /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/android/../out/v.mp4
