@@ -1,0 +1,111 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=9F851E13-A1BD-4E31-B35E-7982846725F9 -derivedDataPath ddt "-only-testing:UITests/UITests/testCalendar"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:9F851E13-A1BD-4E31-B35E-7982846725F9, OS:26.2, name:S }
+{ platform:iOS Simulator, arch:x86_64, id:9F851E13-A1BD-4E31-B35E-7982846725F9, OS:26.2, name:S }
+2026-12-25 06:53:25.317793+0000 UITests-Runner[24005:315473] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:53:26.690.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:53:26.692.
+Test Suite 'UITests' started at 2026-12-25 06:53:26.692.
+Test Case '-[UITests.UITests testCalendar]' started.
+    t =     0.00s Start Test at 2026-12-25 06:53:26.695
+    t =     0.15s Set Up
+    t =     0.15s Open test.phone.app
+    t =     0.15s     Launch test.phone.app
+    t =     0.15s         Terminate test.phone.app:14314
+    t =     2.42s         Setting up automation session
+    t =     2.68s         Wait for test.phone.app to idle
+    t =     5.29s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     6.33s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     6.34s         Checking existence of `"Phone Test page" StaticText`
+    t =     6.41s         Capturing element debug description
+    t =     7.36s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     7.36s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   ready for the calendar
+    t =     8.48s Waiting 8.0s for "Save calendar" Button to exist
+    t =     9.54s     Checking `Expect predicate `existsNoRetry == 1` for object "Save calendar" Button`
+    t =     9.54s         Checking existence of `"Save calendar" Button`
+    t =     9.59s Tap "Save calendar" Button
+    t =     9.59s     Wait for test.phone.app to idle
+    t =     9.59s     Find the "Save calendar" Button
+    t =     9.64s     Check for interrupting elements affecting "Save calendar" Button
+    t =     9.71s     Synthesize event
+    t =    10.04s     Wait for test.phone.app to idle
+    t =    10.04s Waiting 8.0s for Any (First Match) to exist
+    t =    11.10s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    11.11s         Checking existence of `Any (First Match)`
+    t =    11.20s Get all elements bound by index for: Descendants matching type StaticText
+    t =    11.22s Find the StaticText (Element at index 0)
+    t =    11.24s Find the StaticText (Element at index 1)
+    t =    11.26s Find the StaticText (Element at index 2)
+    t =    11.28s Find the StaticText (Element at index 3)
+    t =    11.30s Find the StaticText (Element at index 4)
+CHECK ok   the calendar: it asks first
+    t =    11.32s Checking existence of `"Add" Button`
+    t =    11.35s Tap "Add" Button
+    t =    11.35s     Wait for test.phone.app to idle
+    t =    11.36s     Find the "Add" Button
+    t =    11.39s     Check for interrupting elements affecting "Add" Button
+    t =    11.43s     Synthesize event
+    t =    11.72s     Wait for test.phone.app to idle
+    t =    12.81s Checking existence of `Button (First Match)`
+    t =    12.93s Checking existence of `Button (First Match)`
+    t =    13.01s Checking existence of `Button (First Match)`
+    t =    13.09s Find the Alert (First Match)
+    t =    13.11s Tap Button (First Match)
+    t =    13.11s     Wait for com.apple.springboard to idle
+    t =    13.12s     Find the Button (First Match)
+    t =    13.16s     Check for interrupting elements affecting "Allow" Button
+    t =    13.22s     Synthesize event
+    t =    13.54s     Wait for com.apple.springboard to idle
+ASKED “Phone Test” would like to add to your Calendar. > Allow
+    t =    13.78s Waiting 12.0s for Any (First Match) to exist
+    t =    14.82s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    14.82s         Checking existence of `Any (First Match)`
+    t =    14.88s Get all elements bound by index for: Descendants matching type StaticText
+    t =    14.91s Find the StaticText (Element at index 0)
+    t =    14.92s Find the StaticText (Element at index 1)
+    t =    14.95s Find the StaticText (Element at index 2)
+    t =    14.99s Find the StaticText (Element at index 3)
+    t =    15.02s Get all elements bound by index for: Descendants matching type Alert
+CHECK ok   then the dates are in the phone's calendar
+    t =    15.10s Open com.apple.mobilecal
+    t =    15.10s     Launch com.apple.mobilecal
+    t =    15.10s         Terminate com.apple.mobilecal:12091
+    t =    16.54s         Setting up automation session
+    t =    17.74s         Wait for com.apple.mobilecal to idle
+    t =    23.28s Checking existence of `"Continue" Button`
+    t =    23.48s Checking existence of `"Not Now" Button`
+    t =    23.64s Checking existence of `"Don’t Allow" Button`
+    t =    23.78s Checking existence of `"Allow While Using App" Button`
+    t =    23.94s Checking existence of `Button (First Match)`
+    t =    24.03s Find the Alert (First Match)
+    t =    24.06s Tap Button (First Match)
+    t =    24.06s     Wait for com.apple.springboard to idle
+    t =    24.06s     Find the Button (First Match)
+    t =    24.11s     Check for interrupting elements affecting "Don’t Allow" Button
+    t =    24.16s     Synthesize event
+    t =    24.60s     Wait for com.apple.springboard to idle
+    t =    25.00s Open test.phone.app
+    t =    25.00s     Activate test.phone.app
+    t =    25.72s         Wait for test.phone.app to idle
+    t =    25.73s Tear Down
+Test Case '-[UITests.UITests testCalendar]' passed (26.515 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:53:53.211.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.515 (26.519) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:53:53.213.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.515 (26.521) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:53:53.213.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.515 (26.523) seconds
+2026-12-25 06:53:54.666 xcodebuild[22492:311719] [MT] IDETestOperationsObserverDebug: 38.939 elapsed -- Testing started completed.
+2026-12-25 06:53:54.666 xcodebuild[22492:311719] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:53:54.670 xcodebuild[22492:311719] [MT] IDETestOperationsObserverDebug: 38.939 sec, +38.939 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-53-04-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,166 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testReader"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:30:20.870734+0000 UITests-Runner[57413:152432] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:30:22.708.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:30:22.709.
+Test Suite 'UITests' started at 2026-12-25 06:30:22.709.
+Test Case '-[UITests.UITests testReader]' started.
+    t =     0.00s Start Test at 2026-12-25 06:30:22.710
+    t =     0.11s Set Up
+    t =     0.11s Open test.phone.app
+    t =     0.11s     Launch test.phone.app
+    t =     0.11s         Terminate test.phone.app:55899
+    t =     2.29s         Setting up automation session
+    t =     2.64s         Wait for test.phone.app to idle
+    t =     5.21s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     6.27s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     6.27s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   ready for a page to read
+    t =     6.50s Waiting 8.0s for "Read a page" Button to exist
+    t =     7.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Read a page" Button`
+    t =     7.51s         Checking existence of `"Read a page" Button`
+    t =     7.55s Tap "Read a page" Button
+    t =     7.55s     Wait for test.phone.app to idle
+    t =     7.55s     Find the "Read a page" Button
+    t =     7.60s     Check for interrupting elements affecting "Read a page" Button
+    t =     7.62s         Wait for com.apple.springboard to idle
+    t =     7.70s     Found 1 interrupting element:
+    t =     7.70s         Find the "“Calendar” Would Like to Send You Notifications" Alert
+    t =     7.75s "“Calendar” Would Like to Send You Notifications" Alert from Application 'com.apple.springboard'
+    t =     7.75s     Invoking UI interruption monitors for "“Calendar” Would Like to Send You Notifications" Alert from Application 'com.apple.springboard'
+    t =     7.75s         Find the "“Calendar” Would Like to Send You Notifications" Alert
+    t =     7.80s         Checking existence of `Button (Elements matching predicate 'userTestingAttributes CONTAINS "cancel-button"')`
+    t =     7.86s         Get all elements bound by accessibility element for: Elements matching predicate 'userTestingAttributes CONTAINS "default-button"'
+    t =     7.90s         Checking existence of `"Allow" Button`
+    t =     7.95s Default interruption handler attempting to dismiss alert by tapping "Allow" Button.
+    t =     7.95s         Tap "Allow" Button
+    t =     7.95s             Wait for com.apple.springboard to idle
+    t =     7.96s             Find the "Allow" Button
+    t =     8.01s             Check for interrupting elements affecting "Allow" Button
+    t =     8.07s             Synthesize event
+    t =     8.41s             Wait for com.apple.springboard to idle
+    t =     8.70s         Waiting 1.0s for Alert to not exist
+    t =     9.71s             Checking `Expect predicate `existsNoRetry == 0` for object Alert`
+    t =     9.71s                 Checking existence of `Alert`
+    t =     9.74s             Checking existence of `Alert`
+    t =     9.78s         Verifying handling...
+    t =     9.82s Confirmed successful handling of interrupting element
+    t =     9.82s     Synthesize event
+    t =    10.12s     Wait for test.phone.app to idle
+    t =    10.12s Waiting 8.0s for Any (First Match) to exist
+    t =    11.17s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    11.18s         Checking existence of `Any (First Match)`
+    t =    11.30s Requesting snapshot of accessibility hierarchy for app with pid 57778
+    t =    12.69s Requesting snapshot of accessibility hierarchy for app with pid 57778
+CHECK ok   the page shows inside the app
+    t =    13.05s Waiting 8.0s for "Print it" Button to exist
+    t =    14.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Print it" Button`
+    t =    14.07s         Checking existence of `"Print it" Button`
+    t =    14.20s Tap "Print it" Button
+    t =    14.20s     Wait for test.phone.app to idle
+    t =    14.20s     Find the "Print it" Button
+    t =    14.33s     Check for interrupting elements affecting "Print it" Button
+    t =    14.40s     Synthesize event
+    t =    14.72s     Wait for test.phone.app to idle
+    t =    15.69s Waiting 25.0s for Any (First Match) to exist
+    t =    16.74s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.74s         Checking existence of `Any (First Match)`
+    t =    19.10s Requesting snapshot of accessibility hierarchy for app with pid 57778
+    t =    20.73s Requesting snapshot of accessibility hierarchy for app with pid 57778
+CHECK ok   it goes to the printer screen
+    t =    21.01s Checking existence of `"header.closeButton" Button`
+    t =    21.22s Checking existence of `"Close" Button`
+    t =    21.36s Find the "Close" Button
+    t =    21.55s Tap "Close" Button
+    t =    21.55s     Wait for test.phone.app to idle
+    t =    21.56s     Find the "Close" Button
+    t =    21.70s     Check for interrupting elements affecting "Close" Button
+    t =    21.81s     Synthesize event
+    t =    22.15s     Wait for test.phone.app to idle
+    t =    27.02s Waiting 8.0s for "Share" Button to exist
+    t =    28.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Share" Button`
+    t =    28.08s         Checking existence of `"Share" Button`
+    t =    28.20s Tap "Share" Button
+    t =    28.20s     Wait for test.phone.app to idle
+    t =    28.20s     Find the "Share" Button
+    t =    28.31s     Check for interrupting elements affecting "Share" Button
+    t =    28.37s     Synthesize event
+    t =    28.69s     Wait for test.phone.app to idle
+    t =    29.15s Checking existence of `"ActivityListView" Other`
+    t =    29.37s Checking existence of `"ActivityListView" CollectionView`
+    t =    29.78s Checking existence of `"UIActivityContentView" NavigationBar`
+    t =    33.35s Requesting snapshot of accessibility hierarchy for app with pid 57778
+    t =    34.77s Requesting snapshot of accessibility hierarchy for app with pid 57778
+CHECK ok   Share sends the page with the phone's share sheet
+    t =    34.99s Waiting 3.0s for Any (First Match) to exist
+    t =    36.01s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.01s         Checking existence of `Any (First Match)`
+SHARE says it is a PDF: true
+    t =    36.14s Checking existence of `"header.closeButton" Button`
+    t =    36.31s Checking existence of `"Close" Button`
+    t =    36.54s Checking existence of `"Cancel" Button`
+    t =    36.80s Checking existence of `"Done" Button`
+    t =    36.96s Tap Application 'test.phone.app'[0.50, 0.04]
+    t =    36.96s     Wait for test.phone.app to idle
+    t =    36.96s     Find the Application 'test.phone.app'
+    t =    37.06s     Check for interrupting elements affecting "Phone Test" Application
+    t =    37.17s     Synthesize event
+    t =    37.19s         Find the Application 'test.phone.app'
+    t =    37.27s         Find the Application 'test.phone.app'
+    t =    37.42s         Find the Application 'test.phone.app'
+    t =    37.83s     Wait for test.phone.app to idle
+    t =    39.85s Find the "Tell size" Button
+    t =    40.04s Swipe down Application 'test.phone.app'
+    t =    40.04s     Wait for test.phone.app to idle
+    t =    40.04s     Find the Application 'test.phone.app'
+    t =    40.12s     Check for interrupting elements affecting "Phone Test" Application
+    t =    40.22s     Synthesize event
+    t =    40.64s     Wait for test.phone.app to idle
+    t =    45.16s Waiting 8.0s for "← Back" Button to exist
+    t =    46.22s     Checking `Expect predicate `existsNoRetry == 1` for object "← Back" Button`
+    t =    46.22s         Checking existence of `"← Back" Button`
+    t =    46.34s Tap "← Back" Button
+    t =    46.34s     Wait for test.phone.app to idle
+    t =    46.35s     Find the "← Back" Button
+    t =    46.46s     Check for interrupting elements affecting "← Back" Button
+    t =    46.53s     Synthesize event
+    t =    46.83s     Wait for test.phone.app to idle
+    t =    47.84s Waiting 2.0s for Any (First Match) to exist
+    t =    48.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    48.87s         Checking existence of `Any (First Match)`
+    t =    48.92s         Capturing element debug description
+    t =    49.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    49.85s         Checking existence of `Any (First Match)`
+    t =    49.88s         Capturing element debug description
+    t =    49.88s     Checking existence of `Any (First Match)`
+    t =    49.92s Collecting debug information to assist test failure triage
+    t =    49.92s     Requesting snapshot of accessibility hierarchy for app with pid 57778
+    t =    49.97s Waiting 5.0s for Any (First Match) to exist
+    t =    50.99s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    50.99s         Checking existence of `Any (First Match)`
+    t =    51.03s Requesting snapshot of accessibility hierarchy for app with pid 57778
+    t =    51.38s Requesting snapshot of accessibility hierarchy for app with pid 57778
+CHECK ok   back closes it
+    t =    51.58s Tear Down
+Test Case '-[UITests.UITests testReader]' passed (51.873 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:31:14.583.
+	 Executed 1 test, with 0 failures (0 unexpected) in 51.873 (51.874) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:31:14.583.
+	 Executed 1 test, with 0 failures (0 unexpected) in 51.873 (51.874) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:31:14.583.
+	 Executed 1 test, with 0 failures (0 unexpected) in 51.873 (51.875) seconds
+2026-12-25 06:31:15.330 xcodebuild[56964:151226] [MT] IDETestOperationsObserverDebug: 59.799 elapsed -- Testing started completed.
+2026-12-25 06:31:15.330 xcodebuild[56964:151226] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:31:15.330 xcodebuild[56964:151226] [MT] IDETestOperationsObserverDebug: 59.799 sec, +59.799 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-30-11-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

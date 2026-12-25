@@ -1,0 +1,52 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testBigText"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:43:20.762822+0000 UITests-Runner[1745:257908] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:43:22.454.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:43:22.454.
+Test Suite 'UITests' started at 2026-12-25 06:43:22.455.
+Test Case '-[UITests.UITests testBigText]' started.
+    t =     0.00s Start Test at 2026-12-25 06:43:22.456
+    t =     0.09s Set Up
+    t =     0.09s Open test.phone.app
+    t =     0.09s     Launch test.phone.app
+    t =     0.09s         Terminate test.phone.app:98896
+    t =     2.13s         Setting up automation session
+    t =     2.77s         Wait for test.phone.app to idle
+    t =     4.97s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     6.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     6.03s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   opens with the phone's biggest text
+    t =     7.11s Waiting 8.0s for "Tell size" Button to exist
+    t =     8.14s     Checking `Expect predicate `existsNoRetry == 1` for object "Tell size" Button`
+    t =     8.14s         Checking existence of `"Tell size" Button`
+    t =     8.17s Tap "Tell size" Button
+    t =     8.17s     Wait for test.phone.app to idle
+    t =     8.18s     Find the "Tell size" Button
+    t =     8.21s     Check for interrupting elements affecting "Tell size" Button
+    t =     8.25s     Synthesize event
+    t =     8.56s     Wait for test.phone.app to idle
+    t =     9.56s Find the StaticText (First Match)
+BIG size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 402
+    t =     9.74s Tear Down
+Test Case '-[UITests.UITests testBigText]' passed (9.993 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:43:32.448.
+	 Executed 1 test, with 0 failures (0 unexpected) in 9.993 (9.994) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:43:32.449.
+	 Executed 1 test, with 0 failures (0 unexpected) in 9.993 (9.995) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:43:32.450.
+	 Executed 1 test, with 0 failures (0 unexpected) in 9.993 (9.996) seconds
+2026-12-25 06:43:33.085 xcodebuild[99950:254214] [MT] IDETestOperationsObserverDebug: 18.689 elapsed -- Testing started completed.
+2026-12-25 06:43:33.086 xcodebuild[99950:254214] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:43:33.086 xcodebuild[99950:254214] [MT] IDETestOperationsObserverDebug: 18.689 sec, +18.689 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-43-04-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

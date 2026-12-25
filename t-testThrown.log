@@ -1,0 +1,58 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testThrown"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:24:26.049593+0000 UITests-Runner[40288:110088] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:24:28.003.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:24:28.004.
+Test Suite 'UITests' started at 2026-12-25 06:24:28.004.
+Test Case '-[UITests.UITests testThrown]' started.
+    t =     0.00s Start Test at 2026-12-25 06:24:28.006
+    t =     0.11s Set Up
+    t =     0.11s Open test.phone.app
+    t =     0.11s     Launch test.phone.app
+    t =     1.75s         Setting up automation session
+    t =     2.43s         Wait for test.phone.app to idle
+    t =     5.29s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     6.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     6.38s         Checking existence of `"Phone Test page" StaticText`
+    t =     6.56s         Capturing element debug description
+    t =     7.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     7.30s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   open, ready to leave
+    t =     9.43s Pressing Home button
+    t =    12.91s Checking existence of `"Phone Test" Icon`
+    t =    13.05s Find the "Phone Test" Icon
+    t =    19.19s Tap "Phone Test" Icon
+    t =    19.19s     Wait for com.apple.springboard to idle
+    t =    19.20s     Find the "Phone Test" Icon
+    t =    19.28s     Check for interrupting elements affecting "Phone Test" Icon
+    t =    19.33s     Synthesize event
+    t =    20.23s     Wait for com.apple.springboard to idle
+    t =    22.38s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =    23.44s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =    23.45s         Checking existence of `"Phone Test page" StaticText`
+    t =    23.56s Requesting snapshot of accessibility hierarchy for app with pid 40641
+    t =    24.06s Requesting snapshot of accessibility hierarchy for app with pid 40641
+CHECK ok   the page was thrown away: it comes back by itself
+    t =    27.12s Tear Down
+Test Case '-[UITests.UITests testThrown]' passed (27.406 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:24:55.412.
+	 Executed 1 test, with 0 failures (0 unexpected) in 27.406 (27.408) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:24:55.412.
+	 Executed 1 test, with 0 failures (0 unexpected) in 27.406 (27.408) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:24:55.413.
+	 Executed 1 test, with 0 failures (0 unexpected) in 27.406 (27.410) seconds
+2026-12-25 06:24:56.451 xcodebuild[39135:107405] [MT] IDETestOperationsObserverDebug: 38.957 elapsed -- Testing started completed.
+2026-12-25 06:24:56.452 xcodebuild[39135:107405] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:24:56.452 xcodebuild[39135:107405] [MT] IDETestOperationsObserverDebug: 38.957 sec, +38.957 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-24-12-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

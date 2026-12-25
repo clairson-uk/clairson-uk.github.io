@@ -1,0 +1,50 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testOpen"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:44:13.542966+0000 UITests-Runner[4405:264564] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:44:16.174.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:44:16.175.
+Test Suite 'UITests' started at 2026-12-25 06:44:16.175.
+Test Case '-[UITests.UITests testOpen]' started.
+    t =     0.00s Start Test at 2026-12-25 06:44:16.177
+    t =     0.13s Set Up
+    t =     0.14s Pressing Home button
+    t =     1.64s Checking existence of `"Phone Test" Icon`
+    t =     2.41s Find the "Phone Test" Icon
+    t =     2.64s Swipe left Application 'com.apple.springboard'
+    t =     2.64s     Wait for com.apple.springboard to idle
+    t =     2.65s     Find the Application 'com.apple.springboard'
+    t =     2.78s     Check for interrupting elements affecting " " Application
+    t =     2.91s     Synthesize event
+    t =     3.35s     Wait for com.apple.springboard to idle
+    t =     5.89s Checking existence of `"Phone Test" Icon`
+    t =     6.02s Find the "Phone Test" Icon
+    t =     6.11s Checking existence of `"Phone Test" Icon`
+    t =     7.20s Tap "Phone Test" Icon
+    t =     7.20s     Wait for com.apple.springboard to idle
+    t =     7.20s     Find the "Phone Test" Icon
+    t =     7.29s     Check for interrupting elements affecting "Phone Test" Icon
+    t =     7.35s     Synthesize event
+    t =     7.94s     Wait for com.apple.springboard to idle
+    t =    18.65s Tear Down
+Test Case '-[UITests.UITests testOpen]' passed (18.701 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:44:34.878.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.701 (18.703) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:44:34.879.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.701 (18.704) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:44:34.880.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.701 (18.705) seconds
+2026-12-25 06:44:35.722 xcodebuild[3151:261563] [MT] IDETestOperationsObserverDebug: 33.225 elapsed -- Testing started completed.
+2026-12-25 06:44:35.722 xcodebuild[3151:261563] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:44:35.722 xcodebuild[3151:261563] [MT] IDETestOperationsObserverDebug: 33.225 sec, +33.225 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-43-55-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

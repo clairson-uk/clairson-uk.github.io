@@ -1,0 +1,38 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testBackOnline"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:45:32.402666+0000 UITests-Runner[8741:274744] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:45:33.370.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:45:33.371.
+Test Suite 'UITests' started at 2026-12-25 06:45:33.371.
+Test Case '-[UITests.UITests testBackOnline]' started.
+    t =     0.00s Start Test at 2026-12-25 06:45:33.372
+    t =     0.07s Set Up
+    t =     0.08s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     1.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     1.08s         Checking existence of `"Phone Test page" StaticText`
+    t =     1.15s Requesting snapshot of accessibility hierarchy for app with pid 4808
+    t =     1.52s Requesting snapshot of accessibility hierarchy for app with pid 4808
+CHECK ok   it opens by itself when the internet is back
+    t =     1.71s Tear Down
+Test Case '-[UITests.UITests testBackOnline]' passed (1.733 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:45:35.105.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.733 (1.734) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:45:35.106.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.733 (1.735) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:45:35.106.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.733 (1.737) seconds
+2026-12-25 06:45:35.637 xcodebuild[8495:274004] [MT] IDETestOperationsObserverDebug: 6.726 elapsed -- Testing started completed.
+2026-12-25 06:45:35.637 xcodebuild[8495:274004] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:45:35.637 xcodebuild[8495:274004] [MT] IDETestOperationsObserverDebug: 6.726 sec, +6.726 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-45-25-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,66 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testAgain"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:23:12.734213+0000 UITests-Runner[36447:100686] [Default] Running tests...
+2026-12-25 06:23:12.916284+0000 UITests-Runner[36447:101426] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 06:23:13.021571+0000 UITests-Runner[36447:101426] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:23:14.266.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:23:14.268.
+Test Suite 'UITests' started at 2026-12-25 06:23:14.269.
+Test Case '-[UITests.UITests testAgain]' started.
+    t =     0.00s Start Test at 2026-12-25 06:23:14.272
+    t =     0.11s Set Up
+    t =     0.11s Open test.phone.app
+    t =     0.12s     Launch test.phone.app
+    t =     1.48s         Setting up automation session
+    t =     2.25s         Wait for test.phone.app to idle
+    t =     5.49s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     6.58s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     6.58s         Checking existence of `"Phone Test page" StaticText`
+    t =     6.68s         Capturing element debug description
+    t =     7.51s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     7.51s         Checking existence of `"Phone Test page" StaticText`
+    t =     7.54s         Capturing element debug description
+    t =     8.51s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     8.51s         Checking existence of `"Phone Test page" StaticText`
+    t =     8.54s         Capturing element debug description
+    t =     9.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     9.50s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   open, ready to leave
+    t =    11.63s Pressing Home button
+    t =    15.11s Checking existence of `"Phone Test" Icon`
+    t =    15.24s Find the "Phone Test" Icon
+    t =    15.40s Tap "Phone Test" Icon
+    t =    15.40s     Wait for com.apple.springboard to idle
+    t =    15.40s     Find the "Phone Test" Icon
+    t =    15.50s     Check for interrupting elements affecting "Phone Test" Icon
+    t =    15.57s     Synthesize event
+    t =    16.01s     Wait for com.apple.springboard to idle
+    t =    18.60s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =    19.63s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =    19.64s         Checking existence of `"Phone Test page" StaticText`
+    t =    19.70s Requesting snapshot of accessibility hierarchy for app with pid 36852
+    t =    20.00s Requesting snapshot of accessibility hierarchy for app with pid 36852
+CHECK ok   back where they were
+    t =    23.05s Tear Down
+Test Case '-[UITests.UITests testAgain]' passed (23.359 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:23:37.630.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.359 (23.362) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:23:37.631.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.359 (23.363) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:23:37.631.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.359 (23.366) seconds
+2026-12-25 06:23:38.469 xcodebuild[35468:97994] [MT] IDETestOperationsObserverDebug: 42.341 elapsed -- Testing started completed.
+2026-12-25 06:23:38.469 xcodebuild[35468:97994] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:23:38.469 xcodebuild[35468:97994] [MT] IDETestOperationsObserverDebug: 42.342 sec, +42.342 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-22-46-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

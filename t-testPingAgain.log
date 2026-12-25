@@ -1,0 +1,100 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt "-only-testing:UITests/UITests/testPingAgain"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+2026-12-25 06:34:36.187509+0000 UITests-Runner[70396:185068] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 06:34:38.520.
+Test Suite 'UITests.xctest' started at 2026-12-25 06:34:38.521.
+Test Suite 'UITests' started at 2026-12-25 06:34:38.521.
+Test Case '-[UITests.UITests testPingAgain]' started.
+    t =     0.01s Start Test at 2026-12-25 06:34:38.533
+    t =     0.13s Set Up
+    t =     0.13s Open test.phone.app
+    t =     0.13s     Launch test.phone.app
+    t =     0.13s         Terminate test.phone.app:68672
+    t =     2.93s         Setting up automation session
+    t =     3.26s         Wait for test.phone.app to idle
+    t =     6.04s Waiting 25.0s for "Phone Test page" StaticText to exist
+    t =     7.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     7.06s         Checking existence of `"Phone Test page" StaticText`
+    t =     7.12s         Capturing element debug description
+    t =     8.09s     Checking `Expect predicate `existsNoRetry == 1` for object "Phone Test page" StaticText`
+    t =     8.09s         Checking existence of `"Phone Test page" StaticText`
+CHECK ok   ready for another job
+    t =     8.18s Waiting 8.0s for "Start job" Button to exist
+    t =     9.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Start job" Button`
+    t =     9.23s         Checking existence of `"Start job" Button`
+    t =     9.30s Tap "Start job" Button
+    t =     9.30s     Wait for test.phone.app to idle
+    t =     9.31s     Find the "Start job" Button
+    t =     9.35s     Check for interrupting elements affecting "Start job" Button
+    t =     9.46s     Synthesize event
+    t =     9.80s     Wait for test.phone.app to idle
+    t =    10.82s Pressing Home button
+    t =    11.29s Waiting 28.0s for Any (First Match) to exist
+    t =    12.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    12.34s         Checking existence of `Any (First Match)`
+    t =    12.56s         Capturing element debug description
+    t =    13.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    13.31s         Checking existence of `Any (First Match)`
+    t =    13.50s         Capturing element debug description
+    t =    14.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    14.34s         Checking existence of `Any (First Match)`
+    t =    14.49s         Capturing element debug description
+    t =    15.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    15.34s         Checking existence of `Any (First Match)`
+    t =    15.50s         Capturing element debug description
+    t =    16.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.31s         Checking existence of `Any (First Match)`
+    t =    16.44s         Capturing element debug description
+    t =    17.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.30s         Checking existence of `Any (First Match)`
+    t =    17.45s         Capturing element debug description
+    t =    18.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.30s         Checking existence of `Any (First Match)`
+    t =    18.46s         Capturing element debug description
+    t =    19.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    19.30s         Checking existence of `Any (First Match)`
+    t =    19.42s         Capturing element debug description
+    t =    20.36s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    20.36s         Checking existence of `Any (First Match)`
+    t =    20.51s         Capturing element debug description
+    t =    21.36s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    21.36s         Checking existence of `Any (First Match)`
+    t =    21.54s         Capturing element debug description
+    t =    22.29s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    22.30s         Checking existence of `Any (First Match)`
+    t =    22.48s         Capturing element debug description
+    t =    23.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    23.31s         Checking existence of `Any (First Match)`
+    t =    23.44s         Capturing element debug description
+    t =    24.39s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    24.39s         Checking existence of `Any (First Match)`
+PING 13 seconds after leaving
+    t =    24.56s Requesting snapshot of accessibility hierarchy for app with pid 5154
+    t =    25.77s Requesting snapshot of accessibility hierarchy for app with pid 5154
+CHECK ok   app closed, once more: the ping comes when it's done
+    t =    25.92s Open test.phone.app
+    t =    25.92s     Activate test.phone.app
+    t =    26.66s         Wait for test.phone.app to idle
+    t =    27.69s Tear Down
+Test Case '-[UITests.UITests testPingAgain]' passed (28.048 seconds).
+Test Suite 'UITests' passed at 2026-12-25 06:35:06.580.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.048 (28.059) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-25 06:35:06.581.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.048 (28.060) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 06:35:06.581.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.048 (28.061) seconds
+2026-12-25 06:35:07.267 xcodebuild[69875:183707] [MT] IDETestOperationsObserverDebug: 37.983 elapsed -- Testing started completed.
+2026-12-25 06:35:07.267 xcodebuild[69875:183707] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 06:35:07.267 xcodebuild[69875:183707] [MT] IDETestOperationsObserverDebug: 37.983 sec, +37.983 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/ddt/Logs/Test/Test-T-2026.12.25_06-34-25-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

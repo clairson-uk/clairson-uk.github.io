@@ -1,0 +1,163 @@
+PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-2 15.8.3 arm64
+RESULT warming up: 244 frames, the home screen is 10.3% white, the whitest frame of all 26.2%, whitest once the app is up 0.2%, our logo after 0 ms
+ok   warming up: never white
+RESULT light, first: 165 frames, the home screen is 11.4% white, the whitest frame of all 19.3%, whitest once the app is up 0.3%, our logo after 0 ms
+ok   light, first: never white
+RESULT light, again: 143 frames, the home screen is 11.4% white, the whitest frame of all 19.3%, whitest once the app is up 0.2%, our logo after 0 ms
+ok   light, again: never white
+RESULT dark: 316 frames, the home screen is 2.2% white, the whitest frame of all 11.0%, whitest once the app is up 0.2%, our logo after 0 ms
+ok   dark: never white
+ok   open, ready to leave
+ok   back where they were
+RESULT dark, coming back: 280 frames, 41 after the tap, the home screen is 2.2% white, the page they come back to 0.3%, the whitest frame between 2.2% at 0 ms
+ok   dark, coming back: never white
+page thrown away: 143
+page thrown away: 0
+ok   open, ready to leave
+ok   the page was thrown away: it comes back by itself
+RESULT dark, coming back after the phone threw the page away: 232 frames, 65 after the tap, the home screen is 2.2% white, the page they come back to 0.2%, the whitest frame between 2.2% at 0 ms
+ok   dark, coming back after the phone threw the page away: never white
+ok   open, ready to leave
+ok   back where they were
+RESULT light, coming back: 125 frames, 45 after the tap, the home screen is 11.4% white, the page they come back to 0.3%, the whitest frame between 11.4% at 0 ms
+ok   light, coming back: never white
+page thrown away: 0
+page thrown away: 143
+ok   open, ready to leave
+ok   the page was thrown away: it comes back by itself
+RESULT light, coming back after the phone threw the page away: 258 frames, 63 after the tap, the home screen is 11.4% white, the page they come back to 0.2%, the whitest frame between 11.4% at 0 ms
+ok   light, coming back after the phone threw the page away: never white
+ok   the page opens in the app
+SIZE size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 402
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+SHARE closed before a tap at 0.3
+ok   a tap beside it closes the share sheet
+ok   the next tap counts
+ok   the printer screen opens
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   the last message has gone
+ok   a buying link in a new window is stopped
+ok   and it says so
+ok   the last message has gone
+ok   a buying link our script can't see is stopped
+ok   and it says so
+ok   leaving a plan opens in the browser
+AWAY back button in the corner: true Return to Phone Test
+ok   and one tap brings them back to where they were
+ok   no email app: it says what to do
+ok   a yes or no question works
+ok   copying works
+CAMERA  |  | ["camera on"]
+ok   typing works and the box stays in view
+ok   choosing a photo offers the photo library
+SIDEWAYS size 874x402 of 402x874 top 0px bottom 20px app true font 17px wide 874
+ok   another page of the site opens in the browser
+ok   and the app is where they left it
+ok   a new-window link opens in the browser
+ok   still alive at the end
+ok   ready for the calendar
+ok   the calendar: it asks first
+ASKED “Phone Test” would like to add to your Calendar. > Allow
+ok   then the dates are in the phone's calendar
+ok   ready for a page to read
+ok   the page shows inside the app
+ok   it goes to the printer screen
+ok   Share sends the page with the phone's share sheet
+SHARE says it is a PDF: true
+ok   back closes it
+PDF made by the phone: 36885 bytes
+ok   ready for a job
+ok   it offers a ping in the app's own words
+ok   then the phone asks
+ok   no ping while they are looking
+AWAY
+ok   app closed: the ping comes when it's done
+ok   back in the app, the answer is there
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
+ok   ready for a long job
+LONG 114 seconds
+ok   a job longer than the phone allows still gets a ping
+ok   and the app is still there
+ok   ready for two people
+ok   Ann signs in
+ok   Ann signs out with a long job still running
+ok   no ping ever comes for her job
+ok   closed and opened again: nobody
+LEAVE the app closed at once after signing out, without our fix: nobody is signed in
+LEAVE the app closed at once after signing out, with it: nobody is signed in
+ok   closed at once after signing out: still nobody
+ok   and once more
+ok   Bob signs in on the same phone
+ok   and he stays signed in
+ok   Ann can come back, and stays
+ok   her files have gone from the app
+ok   opens with the phone's biggest text
+BIG size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 402
+RESULT no internet, very first opening: 265 frames, the home screen is 11.4% white, the whitest frame of all 19.4%, whitest once the app is up 0.0%, our logo after 0 ms
+ok   no internet, very first opening: never white
+ok   no internet: our own screen
+ok   it opens by itself when the internet is back
+A LITTLE IPHONE
+ok   the page opens in the app
+SIZE size 375x667 of 375x667 top 20px bottom 0px app true font 17px wide 375
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+SHARE closed before a tap at 0.2
+ok   a tap beside it closes the share sheet
+ok   the next tap counts
+ok   the printer screen opens
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   the last message has gone
+ok   a buying link in a new window is stopped
+ok   and it says so
+ok   the last message has gone
+ok   a buying link our script can't see is stopped
+ok   and it says so
+ok   leaving a plan opens in the browser
+AWAY back button in the corner: true Return to Phone Test
+ok   and one tap brings them back to where they were
+ok   no email app: it says what to do
+ok   a yes or no question works
+ok   copying works
+CAMERA  |  | ["camera on"]
+ok   typing works and the box stays in view
+ok   choosing a photo offers the photo library
+SIDEWAYS size 667x375 of 375x667 top 0px bottom 0px app true font 17px wide 667
+ok   another page of the site opens in the browser
+ok   and the app is where they left it
+ok   a new-window link opens in the browser
+ok   still alive at the end
+ok   ready for the calendar
+ok   the calendar: it asks first
+ASKED “Phone Test” would like to add to your Calendar. > Allow
+ok   then the dates are in the phone's calendar
+-rw-rw-r--@ 1 runner  staff  1896240 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0001.JPG
+-rw-rw-r--@ 1 runner  staff  2604768 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0002.JPG
+-rw-rw-r--@ 1 runner  staff  2505426 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0003.JPG
+-rw-rw-r--@ 1 runner  staff  1268382 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0004.JPG
+-rw-rw-r--@ 1 runner  staff  1852262 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0005.JPG
+-rw-rw-r--@ 1 runner  staff  2808983 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0006.HEIC
+-rw-r--r--@ 1 runner  staff    22833 Dec 25 06:26 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0007.PNG
+-rw-r--r--@ 1 runner  staff    12839 Dec 25 06:26 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0008.MP4
+crash reports of the app: 0

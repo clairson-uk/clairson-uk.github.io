@@ -1,0 +1,1994 @@
++ PS4='+ $(date +%T) '
+++ 06:08:13 dirname run.sh
++ 06:08:13 cd .
++ 06:08:13 W=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io
++ 06:08:13 R=/Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out
++ 06:08:13 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out /tmp/shots /tmp/cert
++ 06:08:13 chmod 777 /tmp/shots
+++ 06:08:13 ls -d /Applications/Xcode_26.0.1.app /Applications/Xcode_26.0.app /Applications/Xcode_26.1.1.app /Applications/Xcode_26.1.app /Applications/Xcode_26.2.0.app /Applications/Xcode_26.2.app /Applications/Xcode_26.3.0.app /Applications/Xcode_26.3.app
+++ 06:08:13 sort -V
+++ 06:08:13 tail -1
++ 06:08:13 sudo xcode-select -s /Applications/Xcode_26.3.0.app
++ 06:08:13 xcodebuild -version
+Xcode 26.3
+Build version 17C529
++ 06:08:15 cat
++ 06:08:16 ls /tmp/cert
+ca.crt
+ca.key
+ca.srl
+s.crt
+s.csr
+s.key
+x.cnf
++ 06:08:16 echo '127.0.0.1 www.phonetest.test phonetest.test'
++ 06:08:16 sudo tee -a /etc/hosts
+127.0.0.1 www.phonetest.test phonetest.test
++ 06:08:16 touch /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 06:08:16 chmod 666 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 06:08:16 UPS
+++ 06:08:16 which python3
++ 06:08:16 sudo -b nohup /opt/homebrew/bin/python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/site/server.py /tmp/cert /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 06:08:16 sleep 2
++ 06:08:18 head -c 80
++ 06:08:18 curl -sk https://www.phonetest.test/pro/
+<!DOCTYPE html><html lang="en" style="background:#060813"><head><meta charset="u+ 06:08:18 tail -2
++ 06:08:18 npm ci
+
+found 0 vulnerabilities
++ 06:08:21 tail -12
++ 06:08:21 npm run sync
+
+✔ Copying web assets from www to ios/App/App/public in 3.12ms
+✔ Creating capacitor.config.json in ios/App/App in 512.17μs
+✔ copy ios in 10.22ms
+✔ Updating iOS plugins in 287.71μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 2 Capacitor plugins for ios:
+       @capacitor/filesystem@9.0.0
+       @capacitor/share@9.0.3
+✔ update ios in 18.61ms
+[info] Sync finished in 0.043s
++ 06:08:21 D='generic/platform=iOS Simulator'
++ 06:08:21 xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=NO build
++ 06:09:39 B=0
++ 06:09:39 sort -u
++ 06:09:39 grep -E 'error:|warning: .*App/|BUILD' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 06:09:39 tee /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
++ 06:09:39 head -40
+** BUILD SUCCEEDED **
++ 06:09:39 '[' 0 = 0 ']'
++ 06:09:39 xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination generic/platform=iOS -derivedDataPath ddr CODE_SIGNING_ALLOWED=NO build
++ 06:10:20 sed 's/^/release for a real phone: /'
++ 06:10:20 grep -E 'error:|BUILD' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
++ 06:10:20 sort -u
++ 06:10:20 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
+release for a real phone: ** BUILD SUCCEEDED **
+++ 06:10:20 find dd/Build/Products -name '*.app' -maxdepth 2
+++ 06:10:20 head -1
++ 06:10:20 A=dd/Build/Products/Debug-iphonesimulator/App.app
++ 06:10:20 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.txt
++ 06:10:20 du -sh dd/Build/Products/Debug-iphonesimulator/App.app ddr/Build/Products/Release-iphoneos/App.app
+6.1M	dd/Build/Products/Debug-iphonesimulator/App.app
+2.1M	ddr/Build/Products/Release-iphoneos/App.app
++ 06:10:20 grep -E 'Device|Orient|Minimum|XcodeBuild'
++ 06:10:20 plutil -p dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist
+  "DTXcodeBuild" => "17C529"
+  "MinimumOSVersion" => "16.0"
+  "UIDeviceFamily" => [
+  "UIRequiredDeviceCapabilities" => [
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
++ 06:10:20 head -30
++ 06:10:20 ls dd/Build/Products/Debug-iphonesimulator/App.app
+__preview.dylib
+App
+App.debug.dylib
+AppIcon60x60@2x.png
+AppIcon76x76@2x~ipad.png
+Assets.car
+Capacitor_Capacitor.bundle
+capacitor.config.json
+config.xml
+Info.plist
+PkgInfo
+PrivacyInfo.xcprivacy
+public
++ 06:10:20 tail -5
++ 06:10:20 xcrun simctl list runtimes
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+++ 06:10:22 xcrun simctl list runtimes -j
+++ 06:10:22 python3 -c 'import json,sys;r=[x for x in json.load(sys.stdin)['\''runtimes'\''] if x['\''isAvailable'\''] and x['\''platform'\'']=='\''iOS'\''];r.sort(key=lambda x:[int(n) for n in x['\''version'\''].split('\''.'\'')]);print(r[-1]['\''identifier'\''])'
++ 06:10:22 RT=com.apple.CoreSimulator.SimRuntime.iOS-26-2
+++ 06:10:22 xcrun simctl create T 'iPhone 17' com.apple.CoreSimulator.SimRuntime.iOS-26-2
++ 06:10:22 U=56B97C95-98F7-46DC-8CD3-FB899035D2F0
++ 06:10:22 tee /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+++ 06:10:22 sw_vers -productVersion
+++ 06:10:22 uname -m
++ 06:10:22 echo 'PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-2 15.8.3 arm64'
+PHONE com.apple.CoreSimulator.SimRuntime.iOS-26-2 15.8.3 arm64
++ 06:10:22 xcrun simctl boot 56B97C95-98F7-46DC-8CD3-FB899035D2F0
++ 06:10:26 xcrun simctl bootstatus 56B97C95-98F7-46DC-8CD3-FB899035D2F0 -b
++ 06:11:38 xcrun simctl keychain 56B97C95-98F7-46DC-8CD3-FB899035D2F0 add-root-cert /tmp/cert/ca.crt
++ 06:11:49 xcrun simctl install 56B97C95-98F7-46DC-8CD3-FB899035D2F0 dd/Build/Products/Debug-iphonesimulator/App.app
++ 06:12:07 xcodegen generate -q
++ 06:12:13 xcodebuild build-for-testing -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -quiet
++ 06:12:13 tail -5
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
+{ platform:iOS Simulator, arch:x86_64, id:56B97C95-98F7-46DC-8CD3-FB899035D2F0, OS:26.2, name:T }
++ 06:13:36 cat
++ 06:13:36 xcrun simctl ui 56B97C95-98F7-46DC-8CD3-FB899035D2F0 appearance light
++ 06:13:37 FILM 'warming up' w0
++ 06:13:37 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:13:37 sleep 1
++ 06:13:39 V=9179
++ 06:13:39 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:13:39 sleep 3
++ 06:13:42 T testOpen
++ 06:13:42 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 06:14:38 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:14:38 sed 's/^CHECK //'
++ 06:14:38 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:14:38 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:14:38 kill -INT 9179
++ 06:14:38 wait 9179
++ 06:14:45 python3 /tmp/verdict.py
++ 06:14:45 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'warming up' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-w0.jpg
++ 06:14:45 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:14:45 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   warming up: never white
++ 06:15:12 FILM 'light, first' light1
++ 06:15:12 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:15:14 sleep 1
++ 06:15:15 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:15:15 V=13403
++ 06:15:15 sleep 3
++ 06:15:19 T testOpen
++ 06:15:19 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 06:16:13 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:16:13 sed 's/^CHECK //'
++ 06:16:13 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:16:13 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:16:13 kill -INT 13403
++ 06:16:13 wait 13403
++ 06:16:18 python3 /tmp/verdict.py
++ 06:16:18 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, first' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-light1.jpg
++ 06:16:18 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:16:18 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   light, first: never white
++ 06:16:34 FILM 'light, again' light2
++ 06:16:34 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:16:36 sleep 1
++ 06:16:37 V=17208
++ 06:16:37 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:16:37 sleep 3
++ 06:16:40 T testOpen
++ 06:16:40 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 06:17:22 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:17:22 sed 's/^CHECK //'
++ 06:17:22 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:17:22 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:17:22 kill -INT 17208
++ 06:17:22 wait 17208
++ 06:17:26 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, again' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-light2.jpg
++ 06:17:26 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:17:26 python3 /tmp/verdict.py
++ 06:17:26 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   light, again: never white
++ 06:17:42 xcrun simctl ui 56B97C95-98F7-46DC-8CD3-FB899035D2F0 appearance dark
++ 06:17:45 FILM dark dark
++ 06:17:45 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:17:49 sleep 1
++ 06:17:50 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:17:50 V=20707
++ 06:17:50 sleep 3
++ 06:17:53 T testOpen
++ 06:17:53 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 06:18:42 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:18:42 sed 's/^CHECK //'
++ 06:18:42 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:18:42 cp /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:18:42 kill -INT 20707
++ 06:18:42 wait 20707
++ 06:18:42 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov dark /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-dark.jpg
++ 06:18:42 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:18:42 python3 /tmp/verdict.py
++ 06:18:42 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   dark: never white
++ 06:19:22 BACK testAgain 'dark, coming back' back-dark
++ 06:19:22 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:19:24 sleep 1
++ 06:19:25 rm -f /tmp/shots/throw
++ 06:19:25 V=25522
++ 06:19:25 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
+++ 06:19:26 seq 200
++ 06:19:26 sleep 3
++ 06:19:26 for n in '$(seq 200)'
++ 06:19:26 '[' -f /tmp/shots/throw ']'
++ 06:19:26 sleep .5
++ 06:19:26 for n in '$(seq 200)'
++ 06:19:26 '[' -f /tmp/shots/throw ']'
++ 06:19:26 sleep .5
++ 06:19:27 for n in '$(seq 200)'
++ 06:19:27 '[' -f /tmp/shots/throw ']'
++ 06:19:27 sleep .5
++ 06:19:27 for n in '$(seq 200)'
++ 06:19:27 '[' -f /tmp/shots/throw ']'
++ 06:19:27 sleep .5
++ 06:19:28 for n in '$(seq 200)'
++ 06:19:28 '[' -f /tmp/shots/throw ']'
++ 06:19:28 sleep .5
++ 06:19:29 for n in '$(seq 200)'
++ 06:19:29 '[' -f /tmp/shots/throw ']'
++ 06:19:29 sleep .5
++ 06:19:29 T testAgain
++ 06:19:29 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testAgain
++ 06:19:29 for n in '$(seq 200)'
++ 06:19:29 '[' -f /tmp/shots/throw ']'
++ 06:19:29 sleep .5
++ 06:19:30 for n in '$(seq 200)'
++ 06:19:30 '[' -f /tmp/shots/throw ']'
++ 06:19:30 sleep .5
++ 06:19:30 for n in '$(seq 200)'
++ 06:19:30 '[' -f /tmp/shots/throw ']'
++ 06:19:31 sleep .5
++ 06:19:31 for n in '$(seq 200)'
++ 06:19:31 '[' -f /tmp/shots/throw ']'
++ 06:19:31 sleep .5
++ 06:19:32 for n in '$(seq 200)'
++ 06:19:32 '[' -f /tmp/shots/throw ']'
++ 06:19:32 sleep .5
++ 06:19:33 for n in '$(seq 200)'
++ 06:19:33 '[' -f /tmp/shots/throw ']'
++ 06:19:33 sleep .5
++ 06:19:33 for n in '$(seq 200)'
++ 06:19:33 '[' -f /tmp/shots/throw ']'
++ 06:19:33 sleep .5
++ 06:19:34 for n in '$(seq 200)'
++ 06:19:34 '[' -f /tmp/shots/throw ']'
++ 06:19:34 sleep .5
++ 06:19:35 for n in '$(seq 200)'
++ 06:19:35 '[' -f /tmp/shots/throw ']'
++ 06:19:35 sleep .5
++ 06:19:35 for n in '$(seq 200)'
++ 06:19:35 '[' -f /tmp/shots/throw ']'
++ 06:19:35 sleep .5
++ 06:19:36 for n in '$(seq 200)'
++ 06:19:36 '[' -f /tmp/shots/throw ']'
++ 06:19:36 sleep .5
++ 06:19:37 for n in '$(seq 200)'
++ 06:19:37 '[' -f /tmp/shots/throw ']'
++ 06:19:37 sleep .5
++ 06:19:37 for n in '$(seq 200)'
++ 06:19:37 '[' -f /tmp/shots/throw ']'
++ 06:19:37 sleep .5
++ 06:19:38 for n in '$(seq 200)'
++ 06:19:38 '[' -f /tmp/shots/throw ']'
++ 06:19:38 sleep .5
++ 06:19:38 for n in '$(seq 200)'
++ 06:19:38 '[' -f /tmp/shots/throw ']'
++ 06:19:38 sleep .5
++ 06:19:39 for n in '$(seq 200)'
++ 06:19:39 '[' -f /tmp/shots/throw ']'
++ 06:19:39 sleep .5
++ 06:19:40 for n in '$(seq 200)'
++ 06:19:40 '[' -f /tmp/shots/throw ']'
++ 06:19:40 sleep .5
++ 06:19:40 for n in '$(seq 200)'
++ 06:19:40 '[' -f /tmp/shots/throw ']'
++ 06:19:40 sleep .5
++ 06:19:41 for n in '$(seq 200)'
++ 06:19:41 '[' -f /tmp/shots/throw ']'
++ 06:19:41 sleep .5
++ 06:19:41 for n in '$(seq 200)'
++ 06:19:41 '[' -f /tmp/shots/throw ']'
++ 06:19:41 sleep .5
++ 06:19:42 for n in '$(seq 200)'
++ 06:19:42 '[' -f /tmp/shots/throw ']'
++ 06:19:42 sleep .5
++ 06:19:43 for n in '$(seq 200)'
++ 06:19:43 '[' -f /tmp/shots/throw ']'
++ 06:19:43 sleep .5
++ 06:19:43 for n in '$(seq 200)'
++ 06:19:43 '[' -f /tmp/shots/throw ']'
++ 06:19:43 sleep .5
++ 06:19:44 for n in '$(seq 200)'
++ 06:19:44 '[' -f /tmp/shots/throw ']'
++ 06:19:44 sleep .5
++ 06:19:45 for n in '$(seq 200)'
++ 06:19:45 '[' -f /tmp/shots/throw ']'
++ 06:19:45 sleep .5
++ 06:19:45 for n in '$(seq 200)'
++ 06:19:45 '[' -f /tmp/shots/throw ']'
++ 06:19:45 sleep .5
++ 06:19:46 for n in '$(seq 200)'
++ 06:19:46 '[' -f /tmp/shots/throw ']'
++ 06:19:46 sleep .5
++ 06:19:47 for n in '$(seq 200)'
++ 06:19:47 '[' -f /tmp/shots/throw ']'
++ 06:19:47 sleep .5
++ 06:19:47 for n in '$(seq 200)'
++ 06:19:47 '[' -f /tmp/shots/throw ']'
++ 06:19:47 sleep .5
++ 06:19:48 for n in '$(seq 200)'
++ 06:19:48 '[' -f /tmp/shots/throw ']'
++ 06:19:48 sleep .5
++ 06:19:50 for n in '$(seq 200)'
++ 06:19:51 '[' -f /tmp/shots/throw ']'
++ 06:19:51 sleep .5
++ 06:19:51 for n in '$(seq 200)'
++ 06:19:51 '[' -f /tmp/shots/throw ']'
++ 06:19:51 sleep .5
++ 06:19:52 for n in '$(seq 200)'
++ 06:19:52 '[' -f /tmp/shots/throw ']'
++ 06:19:52 sleep .5
++ 06:19:53 for n in '$(seq 200)'
++ 06:19:53 '[' -f /tmp/shots/throw ']'
++ 06:19:53 sleep .5
++ 06:19:53 for n in '$(seq 200)'
++ 06:19:53 '[' -f /tmp/shots/throw ']'
++ 06:19:53 sleep .5
++ 06:19:54 for n in '$(seq 200)'
++ 06:19:54 '[' -f /tmp/shots/throw ']'
++ 06:19:54 sleep .5
++ 06:19:55 for n in '$(seq 200)'
++ 06:19:55 '[' -f /tmp/shots/throw ']'
++ 06:19:55 sleep .5
++ 06:19:55 for n in '$(seq 200)'
++ 06:19:55 '[' -f /tmp/shots/throw ']'
++ 06:19:56 sleep .5
++ 06:19:56 for n in '$(seq 200)'
++ 06:19:56 '[' -f /tmp/shots/throw ']'
++ 06:19:56 sleep .5
++ 06:19:57 for n in '$(seq 200)'
++ 06:19:57 '[' -f /tmp/shots/throw ']'
++ 06:19:57 sleep .5
++ 06:20:00 for n in '$(seq 200)'
++ 06:20:01 '[' -f /tmp/shots/throw ']'
++ 06:20:03 sleep .5
++ 06:20:04 for n in '$(seq 200)'
++ 06:20:04 '[' -f /tmp/shots/throw ']'
++ 06:20:04 sleep .5
++ 06:20:04 for n in '$(seq 200)'
++ 06:20:04 '[' -f /tmp/shots/throw ']'
++ 06:20:04 sleep .5
++ 06:20:05 for n in '$(seq 200)'
++ 06:20:05 '[' -f /tmp/shots/throw ']'
++ 06:20:05 sleep .5
++ 06:20:06 for n in '$(seq 200)'
++ 06:20:06 '[' -f /tmp/shots/throw ']'
++ 06:20:06 sleep .5
++ 06:20:06 for n in '$(seq 200)'
++ 06:20:06 '[' -f /tmp/shots/throw ']'
++ 06:20:06 sleep .5
++ 06:20:07 for n in '$(seq 200)'
++ 06:20:07 '[' -f /tmp/shots/throw ']'
++ 06:20:07 sleep .5
++ 06:20:08 for n in '$(seq 200)'
++ 06:20:08 '[' -f /tmp/shots/throw ']'
++ 06:20:08 sleep .5
++ 06:20:09 for n in '$(seq 200)'
++ 06:20:09 '[' -f /tmp/shots/throw ']'
++ 06:20:09 sleep .5
++ 06:20:10 for n in '$(seq 200)'
++ 06:20:10 '[' -f /tmp/shots/throw ']'
++ 06:20:10 sleep .5
++ 06:20:11 for n in '$(seq 200)'
++ 06:20:11 '[' -f /tmp/shots/throw ']'
++ 06:20:11 sleep .5
++ 06:20:12 for n in '$(seq 200)'
++ 06:20:12 '[' -f /tmp/shots/throw ']'
++ 06:20:12 sleep .5
++ 06:20:13 for n in '$(seq 200)'
++ 06:20:13 '[' -f /tmp/shots/throw ']'
++ 06:20:13 sleep .5
++ 06:20:14 for n in '$(seq 200)'
++ 06:20:14 '[' -f /tmp/shots/throw ']'
++ 06:20:14 sleep .5
++ 06:20:15 for n in '$(seq 200)'
++ 06:20:15 '[' -f /tmp/shots/throw ']'
++ 06:20:15 sleep .5
++ 06:20:15 for n in '$(seq 200)'
++ 06:20:15 '[' -f /tmp/shots/throw ']'
++ 06:20:15 sleep .5
++ 06:20:16 for n in '$(seq 200)'
++ 06:20:16 '[' -f /tmp/shots/throw ']'
++ 06:20:17 sleep .5
++ 06:20:17 for n in '$(seq 200)'
++ 06:20:17 '[' -f /tmp/shots/throw ']'
++ 06:20:17 sleep .5
++ 06:20:18 for n in '$(seq 200)'
++ 06:20:18 '[' -f /tmp/shots/throw ']'
++ 06:20:18 sleep .5
++ 06:20:19 for n in '$(seq 200)'
++ 06:20:19 '[' -f /tmp/shots/throw ']'
++ 06:20:19 sleep .5
++ 06:20:19 for n in '$(seq 200)'
++ 06:20:19 '[' -f /tmp/shots/throw ']'
++ 06:20:19 sleep .5
++ 06:20:20 for n in '$(seq 200)'
++ 06:20:20 '[' -f /tmp/shots/throw ']'
++ 06:20:20 sleep .5
++ 06:20:21 for n in '$(seq 200)'
++ 06:20:21 '[' -f /tmp/shots/throw ']'
++ 06:20:21 sleep .5
++ 06:20:21 for n in '$(seq 200)'
++ 06:20:21 '[' -f /tmp/shots/throw ']'
++ 06:20:21 sleep .5
++ 06:20:22 for n in '$(seq 200)'
++ 06:20:22 '[' -f /tmp/shots/throw ']'
++ 06:20:22 sleep .5
++ 06:20:23 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testAgain.log
++ 06:20:23 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:20:23 sed 's/^CHECK //'
++ 06:20:23 for n in '$(seq 200)'
+ok   open, ready to leave
+ok   back where they were
++ 06:20:23 '[' -f /tmp/shots/throw ']'
++ 06:20:23 cp /tmp/shots/again.png /tmp/shots/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:20:23 sleep .5
++ 06:20:23 kill -INT 25522
++ 06:20:23 wait 25522
++ 06:20:24 for n in '$(seq 200)'
++ 06:20:24 '[' -f /tmp/shots/throw ']'
++ 06:20:24 sleep .5
++ 06:20:24 for n in '$(seq 200)'
++ 06:20:25 '[' -f /tmp/shots/throw ']'
++ 06:20:25 sleep .5
++ 06:20:25 for n in '$(seq 200)'
++ 06:20:25 '[' -f /tmp/shots/throw ']'
++ 06:20:25 sleep .5
++ 06:20:26 for n in '$(seq 200)'
++ 06:20:26 '[' -f /tmp/shots/throw ']'
++ 06:20:26 sleep .5
++ 06:20:27 for n in '$(seq 200)'
++ 06:20:27 '[' -f /tmp/shots/throw ']'
++ 06:20:27 sleep .5
++ 06:20:27 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'dark, coming back' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-back-dark.jpg back
++ 06:20:27 python3 /tmp/verdict.py
++ 06:20:27 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:20:27 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:20:27 for n in '$(seq 200)'
++ 06:20:27 '[' -f /tmp/shots/throw ']'
++ 06:20:27 sleep .5
++ 06:20:28 for n in '$(seq 200)'
++ 06:20:28 '[' -f /tmp/shots/throw ']'
++ 06:20:28 sleep .5
++ 06:20:29 for n in '$(seq 200)'
++ 06:20:29 '[' -f /tmp/shots/throw ']'
++ 06:20:29 sleep .5
++ 06:20:29 for n in '$(seq 200)'
++ 06:20:29 '[' -f /tmp/shots/throw ']'
++ 06:20:29 sleep .5
++ 06:20:30 for n in '$(seq 200)'
++ 06:20:30 '[' -f /tmp/shots/throw ']'
++ 06:20:30 sleep .5
++ 06:20:31 for n in '$(seq 200)'
++ 06:20:31 '[' -f /tmp/shots/throw ']'
++ 06:20:31 sleep .5
++ 06:20:32 for n in '$(seq 200)'
++ 06:20:32 '[' -f /tmp/shots/throw ']'
++ 06:20:32 sleep .5
++ 06:20:32 for n in '$(seq 200)'
++ 06:20:32 '[' -f /tmp/shots/throw ']'
++ 06:20:32 sleep .5
++ 06:20:33 for n in '$(seq 200)'
++ 06:20:33 '[' -f /tmp/shots/throw ']'
++ 06:20:33 sleep .5
++ 06:20:34 for n in '$(seq 200)'
++ 06:20:34 '[' -f /tmp/shots/throw ']'
++ 06:20:34 sleep .5
++ 06:20:34 for n in '$(seq 200)'
++ 06:20:34 '[' -f /tmp/shots/throw ']'
++ 06:20:34 sleep .5
++ 06:20:35 for n in '$(seq 200)'
++ 06:20:35 '[' -f /tmp/shots/throw ']'
++ 06:20:35 sleep .5
++ 06:20:36 for n in '$(seq 200)'
++ 06:20:36 '[' -f /tmp/shots/throw ']'
++ 06:20:36 sleep .5
++ 06:20:37 for n in '$(seq 200)'
++ 06:20:37 '[' -f /tmp/shots/throw ']'
++ 06:20:37 sleep .5
++ 06:20:37 for n in '$(seq 200)'
++ 06:20:37 '[' -f /tmp/shots/throw ']'
++ 06:20:37 sleep .5
++ 06:20:38 for n in '$(seq 200)'
++ 06:20:38 '[' -f /tmp/shots/throw ']'
++ 06:20:38 sleep .5
++ 06:20:38 for n in '$(seq 200)'
++ 06:20:38 '[' -f /tmp/shots/throw ']'
++ 06:20:39 sleep .5
++ 06:20:39 for n in '$(seq 200)'
++ 06:20:39 '[' -f /tmp/shots/throw ']'
++ 06:20:39 sleep .5
++ 06:20:40 for n in '$(seq 200)'
++ 06:20:40 '[' -f /tmp/shots/throw ']'
++ 06:20:40 sleep .5
++ 06:20:40 for n in '$(seq 200)'
++ 06:20:40 '[' -f /tmp/shots/throw ']'
++ 06:20:40 sleep .5
++ 06:20:41 for n in '$(seq 200)'
++ 06:20:41 '[' -f /tmp/shots/throw ']'
++ 06:20:41 sleep .5
++ 06:20:42 for n in '$(seq 200)'
++ 06:20:42 '[' -f /tmp/shots/throw ']'
++ 06:20:42 sleep .5
++ 06:20:42 for n in '$(seq 200)'
++ 06:20:42 '[' -f /tmp/shots/throw ']'
++ 06:20:42 sleep .5
++ 06:20:43 for n in '$(seq 200)'
++ 06:20:43 '[' -f /tmp/shots/throw ']'
++ 06:20:43 sleep .5
++ 06:20:44 for n in '$(seq 200)'
++ 06:20:44 '[' -f /tmp/shots/throw ']'
++ 06:20:44 sleep .5
++ 06:20:44 for n in '$(seq 200)'
++ 06:20:44 '[' -f /tmp/shots/throw ']'
++ 06:20:44 sleep .5
++ 06:20:45 for n in '$(seq 200)'
++ 06:20:45 '[' -f /tmp/shots/throw ']'
++ 06:20:45 sleep .5
++ 06:20:45 for n in '$(seq 200)'
++ 06:20:45 '[' -f /tmp/shots/throw ']'
++ 06:20:45 sleep .5
++ 06:20:46 for n in '$(seq 200)'
++ 06:20:46 '[' -f /tmp/shots/throw ']'
++ 06:20:46 sleep .5
++ 06:20:47 for n in '$(seq 200)'
++ 06:20:47 '[' -f /tmp/shots/throw ']'
++ 06:20:47 sleep .5
++ 06:20:47 for n in '$(seq 200)'
++ 06:20:47 '[' -f /tmp/shots/throw ']'
++ 06:20:47 sleep .5
++ 06:20:48 for n in '$(seq 200)'
++ 06:20:48 '[' -f /tmp/shots/throw ']'
++ 06:20:48 sleep .5
++ 06:20:49 for n in '$(seq 200)'
++ 06:20:49 '[' -f /tmp/shots/throw ']'
++ 06:20:49 sleep .5
++ 06:20:49 for n in '$(seq 200)'
++ 06:20:49 '[' -f /tmp/shots/throw ']'
++ 06:20:49 sleep .5
++ 06:20:50 for n in '$(seq 200)'
++ 06:20:50 '[' -f /tmp/shots/throw ']'
++ 06:20:50 sleep .5
++ 06:20:50 for n in '$(seq 200)'
++ 06:20:50 '[' -f /tmp/shots/throw ']'
++ 06:20:50 sleep .5
++ 06:20:51 for n in '$(seq 200)'
++ 06:20:51 '[' -f /tmp/shots/throw ']'
++ 06:20:51 sleep .5
++ 06:20:52 for n in '$(seq 200)'
++ 06:20:52 '[' -f /tmp/shots/throw ']'
++ 06:20:52 sleep .5
++ 06:20:52 for n in '$(seq 200)'
++ 06:20:52 '[' -f /tmp/shots/throw ']'
++ 06:20:52 sleep .5
++ 06:20:53 for n in '$(seq 200)'
++ 06:20:53 '[' -f /tmp/shots/throw ']'
++ 06:20:53 sleep .5
+ok   dark, coming back: never white
++ 06:20:54 BACK testThrown 'dark, coming back after the phone threw the page away' thrown-dark
++ 06:20:54 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:20:54 for n in '$(seq 200)'
++ 06:20:54 '[' -f /tmp/shots/throw ']'
++ 06:20:54 sleep .5
++ 06:20:54 for n in '$(seq 200)'
++ 06:20:54 '[' -f /tmp/shots/throw ']'
++ 06:20:54 sleep .5
++ 06:20:55 for n in '$(seq 200)'
++ 06:20:55 '[' -f /tmp/shots/throw ']'
++ 06:20:55 sleep .5
++ 06:20:56 for n in '$(seq 200)'
++ 06:20:56 sleep 1
++ 06:20:56 '[' -f /tmp/shots/throw ']'
++ 06:20:56 sleep .5
++ 06:20:56 for n in '$(seq 200)'
++ 06:20:56 '[' -f /tmp/shots/throw ']'
++ 06:20:56 sleep .5
++ 06:20:57 rm -f /tmp/shots/throw
++ 06:20:57 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:20:57 V=30633
+++ 06:20:57 seq 200
++ 06:20:57 sleep 3
++ 06:20:57 for n in '$(seq 200)'
++ 06:20:57 '[' -f /tmp/shots/throw ']'
++ 06:20:57 sleep .5
++ 06:20:57 for n in '$(seq 200)'
++ 06:20:57 '[' -f /tmp/shots/throw ']'
++ 06:20:57 sleep .5
++ 06:20:58 for n in '$(seq 200)'
++ 06:20:58 '[' -f /tmp/shots/throw ']'
++ 06:20:58 sleep .5
++ 06:20:58 for n in '$(seq 200)'
++ 06:20:58 '[' -f /tmp/shots/throw ']'
++ 06:20:58 sleep .5
++ 06:20:58 for n in '$(seq 200)'
++ 06:20:58 '[' -f /tmp/shots/throw ']'
++ 06:20:58 sleep .5
++ 06:20:58 for n in '$(seq 200)'
++ 06:20:58 '[' -f /tmp/shots/throw ']'
++ 06:20:58 sleep .5
++ 06:20:59 for n in '$(seq 200)'
++ 06:20:59 for n in '$(seq 200)'
++ 06:20:59 '[' -f /tmp/shots/throw ']'
++ 06:20:59 '[' -f /tmp/shots/throw ']'
++ 06:20:59 sleep .5
++ 06:20:59 sleep .5
++ 06:21:00 for n in '$(seq 200)'
++ 06:21:00 '[' -f /tmp/shots/throw ']'
++ 06:21:00 for n in '$(seq 200)'
++ 06:21:00 sleep .5
++ 06:21:00 '[' -f /tmp/shots/throw ']'
++ 06:21:00 sleep .5
++ 06:21:00 T testThrown
++ 06:21:00 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testThrown
++ 06:21:00 for n in '$(seq 200)'
++ 06:21:00 '[' -f /tmp/shots/throw ']'
++ 06:21:00 sleep .5
++ 06:21:00 for n in '$(seq 200)'
++ 06:21:00 '[' -f /tmp/shots/throw ']'
++ 06:21:00 sleep .5
++ 06:21:01 for n in '$(seq 200)'
++ 06:21:01 '[' -f /tmp/shots/throw ']'
++ 06:21:01 sleep .5
++ 06:21:01 for n in '$(seq 200)'
++ 06:21:01 '[' -f /tmp/shots/throw ']'
++ 06:21:01 sleep .5
++ 06:21:01 for n in '$(seq 200)'
++ 06:21:02 '[' -f /tmp/shots/throw ']'
++ 06:21:02 sleep .5
++ 06:21:02 for n in '$(seq 200)'
++ 06:21:02 '[' -f /tmp/shots/throw ']'
++ 06:21:02 sleep .5
++ 06:21:02 for n in '$(seq 200)'
++ 06:21:02 '[' -f /tmp/shots/throw ']'
++ 06:21:02 sleep .5
++ 06:21:02 for n in '$(seq 200)'
++ 06:21:02 '[' -f /tmp/shots/throw ']'
++ 06:21:02 sleep .5
++ 06:21:03 for n in '$(seq 200)'
++ 06:21:03 '[' -f /tmp/shots/throw ']'
++ 06:21:03 sleep .5
++ 06:21:03 for n in '$(seq 200)'
++ 06:21:03 '[' -f /tmp/shots/throw ']'
++ 06:21:03 sleep .5
++ 06:21:03 for n in '$(seq 200)'
++ 06:21:03 '[' -f /tmp/shots/throw ']'
++ 06:21:03 sleep .5
++ 06:21:04 for n in '$(seq 200)'
++ 06:21:04 '[' -f /tmp/shots/throw ']'
++ 06:21:04 sleep .5
++ 06:21:04 for n in '$(seq 200)'
++ 06:21:04 '[' -f /tmp/shots/throw ']'
++ 06:21:04 sleep .5
++ 06:21:04 for n in '$(seq 200)'
++ 06:21:04 '[' -f /tmp/shots/throw ']'
++ 06:21:04 sleep .5
++ 06:21:05 for n in '$(seq 200)'
++ 06:21:05 '[' -f /tmp/shots/throw ']'
++ 06:21:05 sleep .5
++ 06:21:05 for n in '$(seq 200)'
++ 06:21:05 '[' -f /tmp/shots/throw ']'
++ 06:21:05 sleep .5
++ 06:21:05 for n in '$(seq 200)'
++ 06:21:05 '[' -f /tmp/shots/throw ']'
++ 06:21:06 sleep .5
++ 06:21:06 for n in '$(seq 200)'
++ 06:21:06 '[' -f /tmp/shots/throw ']'
++ 06:21:06 sleep .5
++ 06:21:06 for n in '$(seq 200)'
++ 06:21:06 '[' -f /tmp/shots/throw ']'
++ 06:21:06 sleep .5
++ 06:21:06 for n in '$(seq 200)'
++ 06:21:06 '[' -f /tmp/shots/throw ']'
++ 06:21:06 sleep .5
++ 06:21:07 for n in '$(seq 200)'
++ 06:21:07 '[' -f /tmp/shots/throw ']'
++ 06:21:07 sleep .5
++ 06:21:07 for n in '$(seq 200)'
++ 06:21:07 '[' -f /tmp/shots/throw ']'
++ 06:21:07 sleep .5
++ 06:21:07 for n in '$(seq 200)'
++ 06:21:07 '[' -f /tmp/shots/throw ']'
++ 06:21:07 sleep .5
++ 06:21:08 for n in '$(seq 200)'
++ 06:21:08 '[' -f /tmp/shots/throw ']'
++ 06:21:08 sleep .5
++ 06:21:08 for n in '$(seq 200)'
++ 06:21:08 '[' -f /tmp/shots/throw ']'
++ 06:21:08 sleep .5
++ 06:21:08 for n in '$(seq 200)'
++ 06:21:08 '[' -f /tmp/shots/throw ']'
++ 06:21:08 sleep .5
++ 06:21:09 for n in '$(seq 200)'
++ 06:21:09 for n in '$(seq 200)'
++ 06:21:09 '[' -f /tmp/shots/throw ']'
++ 06:21:09 '[' -f /tmp/shots/throw ']'
++ 06:21:09 sleep .5
++ 06:21:09 sleep .5
++ 06:21:09 for n in '$(seq 200)'
++ 06:21:09 '[' -f /tmp/shots/throw ']'
++ 06:21:09 sleep .5
++ 06:21:10 for n in '$(seq 200)'
++ 06:21:10 '[' -f /tmp/shots/throw ']'
++ 06:21:10 sleep .5
++ 06:21:10 for n in '$(seq 200)'
++ 06:21:10 '[' -f /tmp/shots/throw ']'
++ 06:21:10 sleep .5
++ 06:21:10 for n in '$(seq 200)'
++ 06:21:10 '[' -f /tmp/shots/throw ']'
++ 06:21:10 sleep .5
++ 06:21:11 for n in '$(seq 200)'
++ 06:21:11 '[' -f /tmp/shots/throw ']'
++ 06:21:11 sleep .5
++ 06:21:11 for n in '$(seq 200)'
++ 06:21:11 '[' -f /tmp/shots/throw ']'
++ 06:21:11 sleep .5
++ 06:21:11 for n in '$(seq 200)'
++ 06:21:11 '[' -f /tmp/shots/throw ']'
++ 06:21:11 sleep .5
++ 06:21:12 for n in '$(seq 200)'
++ 06:21:12 '[' -f /tmp/shots/throw ']'
++ 06:21:12 sleep .5
++ 06:21:12 for n in '$(seq 200)'
++ 06:21:12 '[' -f /tmp/shots/throw ']'
++ 06:21:12 sleep .5
++ 06:21:12 for n in '$(seq 200)'
++ 06:21:12 '[' -f /tmp/shots/throw ']'
++ 06:21:12 sleep .5
++ 06:21:13 for n in '$(seq 200)'
++ 06:21:13 '[' -f /tmp/shots/throw ']'
++ 06:21:13 sleep .5
++ 06:21:13 for n in '$(seq 200)'
++ 06:21:13 '[' -f /tmp/shots/throw ']'
++ 06:21:13 sleep .5
++ 06:21:13 for n in '$(seq 200)'
++ 06:21:13 for n in '$(seq 200)'
++ 06:21:13 '[' -f /tmp/shots/throw ']'
++ 06:21:13 '[' -f /tmp/shots/throw ']'
++ 06:21:13 sleep .5
++ 06:21:13 sleep .5
++ 06:21:14 for n in '$(seq 200)'
++ 06:21:14 for n in '$(seq 200)'
++ 06:21:14 '[' -f /tmp/shots/throw ']'
++ 06:21:14 '[' -f /tmp/shots/throw ']'
++ 06:21:14 sleep .5
++ 06:21:14 sleep .5
++ 06:21:15 for n in '$(seq 200)'
++ 06:21:15 for n in '$(seq 200)'
++ 06:21:15 '[' -f /tmp/shots/throw ']'
++ 06:21:15 '[' -f /tmp/shots/throw ']'
++ 06:21:15 sleep .5
++ 06:21:15 sleep .5
++ 06:21:15 for n in '$(seq 200)'
++ 06:21:15 for n in '$(seq 200)'
++ 06:21:15 '[' -f /tmp/shots/throw ']'
++ 06:21:15 '[' -f /tmp/shots/throw ']'
++ 06:21:15 sleep .5
++ 06:21:15 sleep .5
++ 06:21:16 for n in '$(seq 200)'
++ 06:21:16 '[' -f /tmp/shots/throw ']'
++ 06:21:16 sleep .5
++ 06:21:16 for n in '$(seq 200)'
++ 06:21:16 '[' -f /tmp/shots/throw ']'
++ 06:21:16 sleep .5
++ 06:21:17 for n in '$(seq 200)'
++ 06:21:17 '[' -f /tmp/shots/throw ']'
++ 06:21:17 sleep .5
++ 06:21:17 for n in '$(seq 200)'
++ 06:21:17 '[' -f /tmp/shots/throw ']'
++ 06:21:17 sleep .5
++ 06:21:17 for n in '$(seq 200)'
++ 06:21:17 '[' -f /tmp/shots/throw ']'
++ 06:21:17 sleep .5
++ 06:21:17 for n in '$(seq 200)'
++ 06:21:17 '[' -f /tmp/shots/throw ']'
++ 06:21:17 sleep .5
++ 06:21:18 for n in '$(seq 200)'
++ 06:21:18 '[' -f /tmp/shots/throw ']'
++ 06:21:18 sleep .5
++ 06:21:18 for n in '$(seq 200)'
++ 06:21:18 '[' -f /tmp/shots/throw ']'
++ 06:21:18 sleep .5
++ 06:21:23 for n in '$(seq 200)'
++ 06:21:23 for n in '$(seq 200)'
++ 06:21:23 '[' -f /tmp/shots/throw ']'
++ 06:21:23 '[' -f /tmp/shots/throw ']'
++ 06:21:23 sleep .5
++ 06:21:23 sleep .5
++ 06:21:24 for n in '$(seq 200)'
++ 06:21:24 for n in '$(seq 200)'
++ 06:21:24 '[' -f /tmp/shots/throw ']'
++ 06:21:24 '[' -f /tmp/shots/throw ']'
++ 06:21:24 sleep .5
++ 06:21:24 sleep .5
++ 06:21:25 for n in '$(seq 200)'
++ 06:21:25 '[' -f /tmp/shots/throw ']'
++ 06:21:25 sleep .5
++ 06:21:25 for n in '$(seq 200)'
++ 06:21:25 '[' -f /tmp/shots/throw ']'
++ 06:21:25 sleep .5
++ 06:21:25 for n in '$(seq 200)'
++ 06:21:25 '[' -f /tmp/shots/throw ']'
++ 06:21:25 sleep .5
++ 06:21:25 for n in '$(seq 200)'
++ 06:21:25 '[' -f /tmp/shots/throw ']'
++ 06:21:25 sleep .5
++ 06:21:26 for n in '$(seq 200)'
++ 06:21:26 '[' -f /tmp/shots/throw ']'
++ 06:21:26 sleep .5
++ 06:21:26 for n in '$(seq 200)'
++ 06:21:26 '[' -f /tmp/shots/throw ']'
++ 06:21:26 sleep .5
++ 06:21:26 for n in '$(seq 200)'
++ 06:21:26 '[' -f /tmp/shots/throw ']'
++ 06:21:26 sleep .5
++ 06:21:27 for n in '$(seq 200)'
++ 06:21:27 '[' -f /tmp/shots/throw ']'
++ 06:21:27 sleep .5
++ 06:21:27 for n in '$(seq 200)'
++ 06:21:27 '[' -f /tmp/shots/throw ']'
++ 06:21:27 sleep .5
++ 06:21:27 for n in '$(seq 200)'
++ 06:21:27 '[' -f /tmp/shots/throw ']'
++ 06:21:27 sleep .5
++ 06:21:28 for n in '$(seq 200)'
++ 06:21:28 '[' -f /tmp/shots/throw ']'
++ 06:21:28 sleep .5
++ 06:21:28 for n in '$(seq 200)'
++ 06:21:28 '[' -f /tmp/shots/throw ']'
++ 06:21:28 sleep .5
++ 06:21:28 for n in '$(seq 200)'
++ 06:21:28 '[' -f /tmp/shots/throw ']'
++ 06:21:28 sleep .5
++ 06:21:29 for n in '$(seq 200)'
++ 06:21:29 '[' -f /tmp/shots/throw ']'
++ 06:21:29 sleep .5
++ 06:21:29 for n in '$(seq 200)'
++ 06:21:29 '[' -f /tmp/shots/throw ']'
++ 06:21:29 sleep .5
++ 06:21:31 for n in '$(seq 200)'
++ 06:21:31 for n in '$(seq 200)'
++ 06:21:32 '[' -f /tmp/shots/throw ']'
++ 06:21:32 '[' -f /tmp/shots/throw ']'
++ 06:21:32 sleep .5
++ 06:21:32 sleep .5
++ 06:21:34 for n in '$(seq 200)'
++ 06:21:34 for n in '$(seq 200)'
++ 06:21:34 '[' -f /tmp/shots/throw ']'
++ 06:21:34 '[' -f /tmp/shots/throw ']'
++ 06:21:34 sleep .5
++ 06:21:34 sleep .5
++ 06:21:35 for n in '$(seq 200)'
++ 06:21:36 for n in '$(seq 200)'
++ 06:21:36 '[' -f /tmp/shots/throw ']'
++ 06:21:36 '[' -f /tmp/shots/throw ']'
++ 06:21:36 sleep .5
++ 06:21:36 sleep .5
++ 06:21:36 for n in '$(seq 200)'
++ 06:21:36 '[' -f /tmp/shots/throw ']'
++ 06:21:36 sleep .5
++ 06:21:36 for n in '$(seq 200)'
++ 06:21:36 '[' -f /tmp/shots/throw ']'
++ 06:21:36 sleep .5
++ 06:21:37 for n in '$(seq 200)'
++ 06:21:37 '[' -f /tmp/shots/throw ']'
++ 06:21:37 sleep .5
++ 06:21:37 for n in '$(seq 200)'
++ 06:21:37 '[' -f /tmp/shots/throw ']'
++ 06:21:37 sleep .5
++ 06:21:38 for n in '$(seq 200)'
++ 06:21:38 '[' -f /tmp/shots/throw ']'
++ 06:21:38 sleep .5
++ 06:21:38 for n in '$(seq 200)'
++ 06:21:38 '[' -f /tmp/shots/throw ']'
++ 06:21:38 sleep .5
++ 06:21:38 for n in '$(seq 200)'
++ 06:21:38 '[' -f /tmp/shots/throw ']'
++ 06:21:38 sleep .5
++ 06:21:39 for n in '$(seq 200)'
++ 06:21:39 '[' -f /tmp/shots/throw ']'
++ 06:21:39 sleep .5
++ 06:21:39 for n in '$(seq 200)'
++ 06:21:39 '[' -f /tmp/shots/throw ']'
++ 06:21:39 sleep .5
++ 06:21:39 for n in '$(seq 200)'
++ 06:21:39 '[' -f /tmp/shots/throw ']'
++ 06:21:39 sleep .5
++ 06:21:40 for n in '$(seq 200)'
++ 06:21:40 '[' -f /tmp/shots/throw ']'
++ 06:21:40 sleep .5
++ 06:21:40 for n in '$(seq 200)'
++ 06:21:40 '[' -f /tmp/shots/throw ']'
++ 06:21:40 sleep .5
++ 06:21:40 for n in '$(seq 200)'
++ 06:21:40 '[' -f /tmp/shots/throw ']'
++ 06:21:40 sleep .5
++ 06:21:40 for n in '$(seq 200)'
++ 06:21:40 '[' -f /tmp/shots/throw ']'
++ 06:21:40 sleep .5
++ 06:21:41 for n in '$(seq 200)'
++ 06:21:41 '[' -f /tmp/shots/throw ']'
++ 06:21:41 sleep .5
++ 06:21:42 for n in '$(seq 200)'
++ 06:21:42 '[' -f /tmp/shots/throw ']'
++ 06:21:42 sleep .5
++ 06:21:42 for n in '$(seq 200)'
++ 06:21:42 '[' -f /tmp/shots/throw ']'
++ 06:21:42 sleep .5
++ 06:21:42 for n in '$(seq 200)'
++ 06:21:42 '[' -f /tmp/shots/throw ']'
++ 06:21:42 sleep .5
++ 06:21:43 for n in '$(seq 200)'
++ 06:21:43 '[' -f /tmp/shots/throw ']'
++ 06:21:43 for n in '$(seq 200)'
++ 06:21:43 sleep .5
++ 06:21:43 '[' -f /tmp/shots/throw ']'
++ 06:21:43 sleep .5
++ 06:21:44 for n in '$(seq 200)'
++ 06:21:44 for n in '$(seq 200)'
++ 06:21:44 '[' -f /tmp/shots/throw ']'
++ 06:21:44 '[' -f /tmp/shots/throw ']'
++ 06:21:44 pkill -f WebKit.WebContent
++ 06:21:44 pkill -f WebKit.WebContent
+run.sh: line 27: 32722 Terminated: 15          pkill -f WebKit.WebContent
++ 06:21:44 echo 'page thrown away: 143'
++ 06:21:44 echo 'page thrown away: 0'
++ 06:21:44 rm -f /tmp/shots/throw
++ 06:21:44 rm -f /tmp/shots/throw
++ 06:21:44 break
++ 06:21:44 break
++ 06:22:01 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testThrown.log
++ 06:22:01 sed 's/^CHECK //'
++ 06:22:01 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   open, ready to leave
+ok   the page was thrown away: it comes back by itself
++ 06:22:01 cp /tmp/shots/again.png /tmp/shots/opened.png /tmp/shots/thrown.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:22:01 kill -INT 30633
++ 06:22:01 wait 30633
++ 06:22:01 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'dark, coming back after the phone threw the page away' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-thrown-dark.jpg back
++ 06:22:01 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:22:01 python3 /tmp/verdict.py
++ 06:22:01 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   dark, coming back after the phone threw the page away: never white
++ 06:22:23 xcrun simctl ui 56B97C95-98F7-46DC-8CD3-FB899035D2F0 appearance light
++ 06:22:25 BACK testAgain 'light, coming back' back-light
++ 06:22:25 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:22:29 sleep 1
++ 06:22:30 rm -f /tmp/shots/throw
++ 06:22:30 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:22:30 V=35294
+++ 06:22:30 seq 200
++ 06:22:30 sleep 3
++ 06:22:30 for n in '$(seq 200)'
++ 06:22:30 '[' -f /tmp/shots/throw ']'
++ 06:22:30 sleep .5
++ 06:22:30 for n in '$(seq 200)'
++ 06:22:30 '[' -f /tmp/shots/throw ']'
++ 06:22:30 sleep .5
++ 06:22:31 for n in '$(seq 200)'
++ 06:22:31 '[' -f /tmp/shots/throw ']'
++ 06:22:31 sleep .5
++ 06:22:32 for n in '$(seq 200)'
++ 06:22:32 '[' -f /tmp/shots/throw ']'
++ 06:22:32 sleep .5
++ 06:22:32 for n in '$(seq 200)'
++ 06:22:32 '[' -f /tmp/shots/throw ']'
++ 06:22:32 sleep .5
++ 06:22:33 T testAgain
++ 06:22:33 for n in '$(seq 200)'
++ 06:22:33 '[' -f /tmp/shots/throw ']'
++ 06:22:33 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testAgain
++ 06:22:33 sleep .5
++ 06:22:33 for n in '$(seq 200)'
++ 06:22:33 '[' -f /tmp/shots/throw ']'
++ 06:22:33 sleep .5
++ 06:22:34 for n in '$(seq 200)'
++ 06:22:34 '[' -f /tmp/shots/throw ']'
++ 06:22:34 sleep .5
++ 06:22:35 for n in '$(seq 200)'
++ 06:22:35 '[' -f /tmp/shots/throw ']'
++ 06:22:35 sleep .5
++ 06:22:35 for n in '$(seq 200)'
++ 06:22:35 '[' -f /tmp/shots/throw ']'
++ 06:22:35 sleep .5
++ 06:22:36 for n in '$(seq 200)'
++ 06:22:36 '[' -f /tmp/shots/throw ']'
++ 06:22:36 sleep .5
++ 06:22:37 for n in '$(seq 200)'
++ 06:22:37 '[' -f /tmp/shots/throw ']'
++ 06:22:37 sleep .5
++ 06:22:37 for n in '$(seq 200)'
++ 06:22:37 '[' -f /tmp/shots/throw ']'
++ 06:22:37 sleep .5
++ 06:22:38 for n in '$(seq 200)'
++ 06:22:38 '[' -f /tmp/shots/throw ']'
++ 06:22:38 sleep .5
++ 06:22:39 for n in '$(seq 200)'
++ 06:22:39 '[' -f /tmp/shots/throw ']'
++ 06:22:39 sleep .5
++ 06:22:40 for n in '$(seq 200)'
++ 06:22:40 '[' -f /tmp/shots/throw ']'
++ 06:22:40 sleep .5
++ 06:22:41 for n in '$(seq 200)'
++ 06:22:41 '[' -f /tmp/shots/throw ']'
++ 06:22:41 sleep .5
++ 06:22:41 for n in '$(seq 200)'
++ 06:22:41 '[' -f /tmp/shots/throw ']'
++ 06:22:42 sleep .5
++ 06:22:42 for n in '$(seq 200)'
++ 06:22:42 '[' -f /tmp/shots/throw ']'
++ 06:22:42 sleep .5
++ 06:22:43 for n in '$(seq 200)'
++ 06:22:43 '[' -f /tmp/shots/throw ']'
++ 06:22:43 sleep .5
++ 06:22:44 for n in '$(seq 200)'
++ 06:22:44 '[' -f /tmp/shots/throw ']'
++ 06:22:44 sleep .5
++ 06:22:44 for n in '$(seq 200)'
++ 06:22:44 '[' -f /tmp/shots/throw ']'
++ 06:22:44 sleep .5
++ 06:22:45 for n in '$(seq 200)'
++ 06:22:45 '[' -f /tmp/shots/throw ']'
++ 06:22:45 sleep .5
++ 06:22:45 for n in '$(seq 200)'
++ 06:22:45 '[' -f /tmp/shots/throw ']'
++ 06:22:45 sleep .5
++ 06:22:46 for n in '$(seq 200)'
++ 06:22:46 '[' -f /tmp/shots/throw ']'
++ 06:22:46 sleep .5
++ 06:22:47 for n in '$(seq 200)'
++ 06:22:47 '[' -f /tmp/shots/throw ']'
++ 06:22:47 sleep .5
++ 06:22:47 for n in '$(seq 200)'
++ 06:22:47 '[' -f /tmp/shots/throw ']'
++ 06:22:47 sleep .5
++ 06:22:48 for n in '$(seq 200)'
++ 06:22:48 '[' -f /tmp/shots/throw ']'
++ 06:22:48 sleep .5
++ 06:22:49 for n in '$(seq 200)'
++ 06:22:49 '[' -f /tmp/shots/throw ']'
++ 06:22:49 sleep .5
++ 06:22:49 for n in '$(seq 200)'
++ 06:22:50 '[' -f /tmp/shots/throw ']'
++ 06:22:50 sleep .5
++ 06:22:50 for n in '$(seq 200)'
++ 06:22:50 '[' -f /tmp/shots/throw ']'
++ 06:22:50 sleep .5
++ 06:22:51 for n in '$(seq 200)'
++ 06:22:51 '[' -f /tmp/shots/throw ']'
++ 06:22:51 sleep .5
++ 06:22:52 for n in '$(seq 200)'
++ 06:22:52 '[' -f /tmp/shots/throw ']'
++ 06:22:52 sleep .5
++ 06:22:53 for n in '$(seq 200)'
++ 06:22:53 '[' -f /tmp/shots/throw ']'
++ 06:22:53 sleep .5
++ 06:22:53 for n in '$(seq 200)'
++ 06:22:53 '[' -f /tmp/shots/throw ']'
++ 06:22:53 sleep .5
++ 06:22:54 for n in '$(seq 200)'
++ 06:22:54 '[' -f /tmp/shots/throw ']'
++ 06:22:54 sleep .5
++ 06:22:55 for n in '$(seq 200)'
++ 06:22:55 '[' -f /tmp/shots/throw ']'
++ 06:22:55 sleep .5
++ 06:22:55 for n in '$(seq 200)'
++ 06:22:55 '[' -f /tmp/shots/throw ']'
++ 06:22:55 sleep .5
++ 06:22:56 for n in '$(seq 200)'
++ 06:22:56 '[' -f /tmp/shots/throw ']'
++ 06:22:56 sleep .5
++ 06:22:57 for n in '$(seq 200)'
++ 06:22:57 '[' -f /tmp/shots/throw ']'
++ 06:22:57 sleep .5
++ 06:22:57 for n in '$(seq 200)'
++ 06:22:57 '[' -f /tmp/shots/throw ']'
++ 06:22:57 sleep .5
++ 06:22:58 for n in '$(seq 200)'
++ 06:22:58 '[' -f /tmp/shots/throw ']'
++ 06:22:58 sleep .5
++ 06:22:59 for n in '$(seq 200)'
++ 06:23:00 '[' -f /tmp/shots/throw ']'
++ 06:23:00 sleep .5
++ 06:23:01 for n in '$(seq 200)'
++ 06:23:01 '[' -f /tmp/shots/throw ']'
++ 06:23:01 sleep .5
++ 06:23:01 for n in '$(seq 200)'
++ 06:23:01 '[' -f /tmp/shots/throw ']'
++ 06:23:01 sleep .5
++ 06:23:02 for n in '$(seq 200)'
++ 06:23:02 '[' -f /tmp/shots/throw ']'
++ 06:23:02 sleep .5
++ 06:23:05 for n in '$(seq 200)'
++ 06:23:07 '[' -f /tmp/shots/throw ']'
++ 06:23:08 sleep .5
++ 06:23:09 for n in '$(seq 200)'
++ 06:23:09 '[' -f /tmp/shots/throw ']'
++ 06:23:09 sleep .5
++ 06:23:10 for n in '$(seq 200)'
++ 06:23:10 '[' -f /tmp/shots/throw ']'
++ 06:23:10 sleep .5
++ 06:23:10 for n in '$(seq 200)'
++ 06:23:10 '[' -f /tmp/shots/throw ']'
++ 06:23:10 sleep .5
++ 06:23:11 for n in '$(seq 200)'
++ 06:23:11 '[' -f /tmp/shots/throw ']'
++ 06:23:11 sleep .5
++ 06:23:12 for n in '$(seq 200)'
++ 06:23:12 '[' -f /tmp/shots/throw ']'
++ 06:23:12 sleep .5
++ 06:23:13 for n in '$(seq 200)'
++ 06:23:13 '[' -f /tmp/shots/throw ']'
++ 06:23:13 sleep .5
++ 06:23:16 for n in '$(seq 200)'
++ 06:23:19 '[' -f /tmp/shots/throw ']'
++ 06:23:21 sleep .5
++ 06:23:22 for n in '$(seq 200)'
++ 06:23:22 '[' -f /tmp/shots/throw ']'
++ 06:23:22 sleep .5
++ 06:23:23 for n in '$(seq 200)'
++ 06:23:23 '[' -f /tmp/shots/throw ']'
++ 06:23:23 sleep .5
++ 06:23:24 for n in '$(seq 200)'
++ 06:23:24 '[' -f /tmp/shots/throw ']'
++ 06:23:24 sleep .5
++ 06:23:24 for n in '$(seq 200)'
++ 06:23:24 '[' -f /tmp/shots/throw ']'
++ 06:23:24 sleep .5
++ 06:23:25 for n in '$(seq 200)'
++ 06:23:25 '[' -f /tmp/shots/throw ']'
++ 06:23:25 sleep .5
++ 06:23:26 for n in '$(seq 200)'
++ 06:23:26 '[' -f /tmp/shots/throw ']'
++ 06:23:26 sleep .5
++ 06:23:28 for n in '$(seq 200)'
++ 06:23:28 '[' -f /tmp/shots/throw ']'
++ 06:23:28 sleep .5
++ 06:23:28 for n in '$(seq 200)'
++ 06:23:29 '[' -f /tmp/shots/throw ']'
++ 06:23:29 sleep .5
++ 06:23:29 for n in '$(seq 200)'
++ 06:23:30 '[' -f /tmp/shots/throw ']'
++ 06:23:30 sleep .5
++ 06:23:31 for n in '$(seq 200)'
++ 06:23:31 '[' -f /tmp/shots/throw ']'
++ 06:23:31 sleep .5
++ 06:23:32 for n in '$(seq 200)'
++ 06:23:32 '[' -f /tmp/shots/throw ']'
++ 06:23:32 sleep .5
++ 06:23:32 for n in '$(seq 200)'
++ 06:23:32 '[' -f /tmp/shots/throw ']'
++ 06:23:32 sleep .5
++ 06:23:33 for n in '$(seq 200)'
++ 06:23:33 '[' -f /tmp/shots/throw ']'
++ 06:23:33 sleep .5
++ 06:23:34 for n in '$(seq 200)'
++ 06:23:34 '[' -f /tmp/shots/throw ']'
++ 06:23:34 sleep .5
++ 06:23:34 for n in '$(seq 200)'
++ 06:23:34 '[' -f /tmp/shots/throw ']'
++ 06:23:34 sleep .5
++ 06:23:35 for n in '$(seq 200)'
++ 06:23:35 '[' -f /tmp/shots/throw ']'
++ 06:23:35 sleep .5
++ 06:23:36 for n in '$(seq 200)'
++ 06:23:36 '[' -f /tmp/shots/throw ']'
++ 06:23:36 sleep .5
++ 06:23:37 for n in '$(seq 200)'
++ 06:23:37 '[' -f /tmp/shots/throw ']'
++ 06:23:37 sleep .5
++ 06:23:37 for n in '$(seq 200)'
++ 06:23:37 '[' -f /tmp/shots/throw ']'
++ 06:23:37 sleep .5
++ 06:23:38 for n in '$(seq 200)'
++ 06:23:38 '[' -f /tmp/shots/throw ']'
++ 06:23:38 sleep .5
++ 06:23:39 sed 's/^CHECK //'
++ 06:23:39 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:23:39 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testAgain.log
+ok   open, ready to leave
+ok   back where they were
++ 06:23:39 cp /tmp/shots/again.png /tmp/shots/opened.png /tmp/shots/thrown.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:23:39 kill -INT 35294
++ 06:23:39 wait 35294
++ 06:23:39 for n in '$(seq 200)'
++ 06:23:39 '[' -f /tmp/shots/throw ']'
++ 06:23:39 sleep .5
++ 06:23:39 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, coming back' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-back-light.jpg back
++ 06:23:39 python3 /tmp/verdict.py
++ 06:23:39 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:23:39 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:23:39 for n in '$(seq 200)'
++ 06:23:39 '[' -f /tmp/shots/throw ']'
++ 06:23:39 sleep .5
++ 06:23:40 for n in '$(seq 200)'
++ 06:23:40 '[' -f /tmp/shots/throw ']'
++ 06:23:40 sleep .5
++ 06:23:41 for n in '$(seq 200)'
++ 06:23:41 '[' -f /tmp/shots/throw ']'
++ 06:23:41 sleep .5
++ 06:23:42 for n in '$(seq 200)'
++ 06:23:42 '[' -f /tmp/shots/throw ']'
++ 06:23:42 sleep .5
++ 06:23:42 for n in '$(seq 200)'
++ 06:23:42 '[' -f /tmp/shots/throw ']'
++ 06:23:42 sleep .5
++ 06:23:43 for n in '$(seq 200)'
++ 06:23:43 '[' -f /tmp/shots/throw ']'
++ 06:23:43 sleep .5
++ 06:23:44 for n in '$(seq 200)'
++ 06:23:44 '[' -f /tmp/shots/throw ']'
++ 06:23:44 sleep .5
++ 06:23:44 for n in '$(seq 200)'
++ 06:23:44 '[' -f /tmp/shots/throw ']'
++ 06:23:44 sleep .5
++ 06:23:45 for n in '$(seq 200)'
++ 06:23:45 '[' -f /tmp/shots/throw ']'
++ 06:23:45 sleep .5
++ 06:23:45 for n in '$(seq 200)'
++ 06:23:46 '[' -f /tmp/shots/throw ']'
++ 06:23:46 sleep .5
++ 06:23:46 for n in '$(seq 200)'
++ 06:23:46 '[' -f /tmp/shots/throw ']'
++ 06:23:46 sleep .5
++ 06:23:47 for n in '$(seq 200)'
++ 06:23:47 '[' -f /tmp/shots/throw ']'
++ 06:23:47 sleep .5
++ 06:23:47 for n in '$(seq 200)'
++ 06:23:47 '[' -f /tmp/shots/throw ']'
++ 06:23:47 sleep .5
++ 06:23:48 for n in '$(seq 200)'
++ 06:23:48 '[' -f /tmp/shots/throw ']'
++ 06:23:48 sleep .5
++ 06:23:49 for n in '$(seq 200)'
++ 06:23:49 '[' -f /tmp/shots/throw ']'
++ 06:23:49 sleep .5
++ 06:23:50 for n in '$(seq 200)'
++ 06:23:50 '[' -f /tmp/shots/throw ']'
++ 06:23:50 sleep .5
++ 06:23:50 for n in '$(seq 200)'
++ 06:23:50 '[' -f /tmp/shots/throw ']'
++ 06:23:50 sleep .5
++ 06:23:51 for n in '$(seq 200)'
++ 06:23:51 '[' -f /tmp/shots/throw ']'
++ 06:23:51 sleep .5
++ 06:23:52 for n in '$(seq 200)'
++ 06:23:52 '[' -f /tmp/shots/throw ']'
++ 06:23:52 sleep .5
++ 06:23:52 for n in '$(seq 200)'
++ 06:23:52 '[' -f /tmp/shots/throw ']'
++ 06:23:52 sleep .5
++ 06:23:53 for n in '$(seq 200)'
++ 06:23:53 '[' -f /tmp/shots/throw ']'
++ 06:23:53 sleep .5
++ 06:23:53 for n in '$(seq 200)'
++ 06:23:53 '[' -f /tmp/shots/throw ']'
++ 06:23:53 sleep .5
++ 06:23:54 for n in '$(seq 200)'
++ 06:23:54 '[' -f /tmp/shots/throw ']'
++ 06:23:54 sleep .5
++ 06:23:55 for n in '$(seq 200)'
++ 06:23:55 '[' -f /tmp/shots/throw ']'
++ 06:23:55 sleep .5
++ 06:23:55 for n in '$(seq 200)'
++ 06:23:55 '[' -f /tmp/shots/throw ']'
++ 06:23:55 sleep .5
+ok   light, coming back: never white
++ 06:23:56 BACK testThrown 'light, coming back after the phone threw the page away' thrown-light
++ 06:23:56 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:23:56 for n in '$(seq 200)'
++ 06:23:56 '[' -f /tmp/shots/throw ']'
++ 06:23:56 sleep .5
++ 06:23:57 for n in '$(seq 200)'
++ 06:23:57 '[' -f /tmp/shots/throw ']'
++ 06:23:57 sleep .5
++ 06:23:57 for n in '$(seq 200)'
++ 06:23:57 '[' -f /tmp/shots/throw ']'
++ 06:23:57 sleep .5
++ 06:23:58 sleep 1
++ 06:23:58 for n in '$(seq 200)'
++ 06:23:58 '[' -f /tmp/shots/throw ']'
++ 06:23:58 sleep .5
++ 06:23:59 for n in '$(seq 200)'
++ 06:23:59 '[' -f /tmp/shots/throw ']'
++ 06:23:59 sleep .5
++ 06:23:59 rm -f /tmp/shots/throw
++ 06:23:59 V=38860
++ 06:23:59 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
+++ 06:23:59 seq 200
++ 06:23:59 sleep 3
++ 06:23:59 for n in '$(seq 200)'
++ 06:23:59 '[' -f /tmp/shots/throw ']'
++ 06:23:59 sleep .5
++ 06:24:00 for n in '$(seq 200)'
++ 06:24:00 '[' -f /tmp/shots/throw ']'
++ 06:24:00 sleep .5
++ 06:24:00 for n in '$(seq 200)'
++ 06:24:00 '[' -f /tmp/shots/throw ']'
++ 06:24:00 sleep .5
++ 06:24:00 for n in '$(seq 200)'
++ 06:24:00 '[' -f /tmp/shots/throw ']'
++ 06:24:00 sleep .5
++ 06:24:00 for n in '$(seq 200)'
++ 06:24:01 '[' -f /tmp/shots/throw ']'
++ 06:24:01 sleep .5
++ 06:24:01 for n in '$(seq 200)'
++ 06:24:01 for n in '$(seq 200)'
++ 06:24:01 '[' -f /tmp/shots/throw ']'
++ 06:24:01 '[' -f /tmp/shots/throw ']'
++ 06:24:01 sleep .5
++ 06:24:01 sleep .5
++ 06:24:02 for n in '$(seq 200)'
++ 06:24:02 '[' -f /tmp/shots/throw ']'
++ 06:24:02 sleep .5
++ 06:24:02 for n in '$(seq 200)'
++ 06:24:02 '[' -f /tmp/shots/throw ']'
++ 06:24:02 sleep .5
++ 06:24:02 for n in '$(seq 200)'
++ 06:24:02 for n in '$(seq 200)'
++ 06:24:02 '[' -f /tmp/shots/throw ']'
++ 06:24:02 '[' -f /tmp/shots/throw ']'
++ 06:24:02 sleep .5
++ 06:24:02 sleep .5
++ 06:24:02 T testThrown
++ 06:24:02 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testThrown
++ 06:24:03 for n in '$(seq 200)'
++ 06:24:03 for n in '$(seq 200)'
++ 06:24:03 '[' -f /tmp/shots/throw ']'
++ 06:24:03 '[' -f /tmp/shots/throw ']'
++ 06:24:03 sleep .5
++ 06:24:03 sleep .5
++ 06:24:03 for n in '$(seq 200)'
++ 06:24:03 '[' -f /tmp/shots/throw ']'
++ 06:24:03 sleep .5
++ 06:24:04 for n in '$(seq 200)'
++ 06:24:04 '[' -f /tmp/shots/throw ']'
++ 06:24:04 sleep .5
++ 06:24:04 for n in '$(seq 200)'
++ 06:24:04 for n in '$(seq 200)'
++ 06:24:04 '[' -f /tmp/shots/throw ']'
++ 06:24:04 '[' -f /tmp/shots/throw ']'
++ 06:24:04 sleep .5
++ 06:24:04 sleep .5
++ 06:24:05 for n in '$(seq 200)'
++ 06:24:05 for n in '$(seq 200)'
++ 06:24:05 '[' -f /tmp/shots/throw ']'
++ 06:24:05 '[' -f /tmp/shots/throw ']'
++ 06:24:05 sleep .5
++ 06:24:05 sleep .5
++ 06:24:06 for n in '$(seq 200)'
++ 06:24:06 '[' -f /tmp/shots/throw ']'
++ 06:24:06 sleep .5
++ 06:24:06 for n in '$(seq 200)'
++ 06:24:06 '[' -f /tmp/shots/throw ']'
++ 06:24:06 sleep .5
++ 06:24:06 for n in '$(seq 200)'
++ 06:24:06 for n in '$(seq 200)'
++ 06:24:06 '[' -f /tmp/shots/throw ']'
++ 06:24:06 '[' -f /tmp/shots/throw ']'
++ 06:24:06 sleep .5
++ 06:24:06 sleep .5
++ 06:24:07 for n in '$(seq 200)'
++ 06:24:07 for n in '$(seq 200)'
++ 06:24:07 '[' -f /tmp/shots/throw ']'
++ 06:24:07 '[' -f /tmp/shots/throw ']'
++ 06:24:07 sleep .5
++ 06:24:07 sleep .5
++ 06:24:07 for n in '$(seq 200)'
++ 06:24:07 '[' -f /tmp/shots/throw ']'
++ 06:24:07 sleep .5
++ 06:24:07 for n in '$(seq 200)'
++ 06:24:07 '[' -f /tmp/shots/throw ']'
++ 06:24:08 sleep .5
++ 06:24:08 for n in '$(seq 200)'
++ 06:24:08 '[' -f /tmp/shots/throw ']'
++ 06:24:08 sleep .5
++ 06:24:08 for n in '$(seq 200)'
++ 06:24:08 '[' -f /tmp/shots/throw ']'
++ 06:24:08 sleep .5
++ 06:24:09 for n in '$(seq 200)'
++ 06:24:09 '[' -f /tmp/shots/throw ']'
++ 06:24:09 sleep .5
++ 06:24:09 for n in '$(seq 200)'
++ 06:24:09 '[' -f /tmp/shots/throw ']'
++ 06:24:09 sleep .5
++ 06:24:09 for n in '$(seq 200)'
++ 06:24:09 '[' -f /tmp/shots/throw ']'
++ 06:24:09 sleep .5
++ 06:24:09 for n in '$(seq 200)'
++ 06:24:09 '[' -f /tmp/shots/throw ']'
++ 06:24:09 sleep .5
++ 06:24:10 for n in '$(seq 200)'
++ 06:24:10 '[' -f /tmp/shots/throw ']'
++ 06:24:10 sleep .5
++ 06:24:10 for n in '$(seq 200)'
++ 06:24:10 '[' -f /tmp/shots/throw ']'
++ 06:24:10 sleep .5
++ 06:24:10 for n in '$(seq 200)'
++ 06:24:10 '[' -f /tmp/shots/throw ']'
++ 06:24:10 sleep .5
++ 06:24:10 for n in '$(seq 200)'
++ 06:24:11 '[' -f /tmp/shots/throw ']'
++ 06:24:11 sleep .5
++ 06:24:11 for n in '$(seq 200)'
++ 06:24:11 '[' -f /tmp/shots/throw ']'
++ 06:24:11 sleep .5
++ 06:24:11 for n in '$(seq 200)'
++ 06:24:11 '[' -f /tmp/shots/throw ']'
++ 06:24:11 sleep .5
++ 06:24:12 for n in '$(seq 200)'
++ 06:24:12 '[' -f /tmp/shots/throw ']'
++ 06:24:12 sleep .5
++ 06:24:12 for n in '$(seq 200)'
++ 06:24:12 '[' -f /tmp/shots/throw ']'
++ 06:24:12 sleep .5
++ 06:24:12 for n in '$(seq 200)'
++ 06:24:12 '[' -f /tmp/shots/throw ']'
++ 06:24:12 for n in '$(seq 200)'
++ 06:24:12 sleep .5
++ 06:24:12 '[' -f /tmp/shots/throw ']'
++ 06:24:13 sleep .5
++ 06:24:13 for n in '$(seq 200)'
++ 06:24:13 '[' -f /tmp/shots/throw ']'
++ 06:24:13 sleep .5
++ 06:24:13 for n in '$(seq 200)'
++ 06:24:13 '[' -f /tmp/shots/throw ']'
++ 06:24:13 sleep .5
++ 06:24:14 for n in '$(seq 200)'
++ 06:24:14 '[' -f /tmp/shots/throw ']'
++ 06:24:14 sleep .5
++ 06:24:14 for n in '$(seq 200)'
++ 06:24:14 '[' -f /tmp/shots/throw ']'
++ 06:24:14 sleep .5
++ 06:24:14 for n in '$(seq 200)'
++ 06:24:14 for n in '$(seq 200)'
++ 06:24:14 '[' -f /tmp/shots/throw ']'
++ 06:24:14 '[' -f /tmp/shots/throw ']'
++ 06:24:14 sleep .5
++ 06:24:14 sleep .5
++ 06:24:15 for n in '$(seq 200)'
++ 06:24:15 '[' -f /tmp/shots/throw ']'
++ 06:24:15 for n in '$(seq 200)'
++ 06:24:15 sleep .5
++ 06:24:15 '[' -f /tmp/shots/throw ']'
++ 06:24:15 sleep .5
++ 06:24:16 for n in '$(seq 200)'
++ 06:24:16 '[' -f /tmp/shots/throw ']'
++ 06:24:16 for n in '$(seq 200)'
++ 06:24:16 sleep .5
++ 06:24:16 '[' -f /tmp/shots/throw ']'
++ 06:24:16 sleep .5
++ 06:24:16 for n in '$(seq 200)'
++ 06:24:16 '[' -f /tmp/shots/throw ']'
++ 06:24:16 sleep .5
++ 06:24:16 for n in '$(seq 200)'
++ 06:24:16 '[' -f /tmp/shots/throw ']'
++ 06:24:16 sleep .5
++ 06:24:17 for n in '$(seq 200)'
++ 06:24:17 '[' -f /tmp/shots/throw ']'
++ 06:24:17 sleep .5
++ 06:24:17 for n in '$(seq 200)'
++ 06:24:17 '[' -f /tmp/shots/throw ']'
++ 06:24:17 sleep .5
++ 06:24:17 for n in '$(seq 200)'
++ 06:24:17 '[' -f /tmp/shots/throw ']'
++ 06:24:18 for n in '$(seq 200)'
++ 06:24:18 sleep .5
++ 06:24:18 '[' -f /tmp/shots/throw ']'
++ 06:24:18 sleep .5
++ 06:24:18 for n in '$(seq 200)'
++ 06:24:18 '[' -f /tmp/shots/throw ']'
++ 06:24:18 sleep .5
++ 06:24:18 for n in '$(seq 200)'
++ 06:24:18 '[' -f /tmp/shots/throw ']'
++ 06:24:18 sleep .5
++ 06:24:19 for n in '$(seq 200)'
++ 06:24:19 '[' -f /tmp/shots/throw ']'
++ 06:24:19 sleep .5
++ 06:24:19 for n in '$(seq 200)'
++ 06:24:19 '[' -f /tmp/shots/throw ']'
++ 06:24:19 sleep .5
++ 06:24:19 for n in '$(seq 200)'
++ 06:24:19 '[' -f /tmp/shots/throw ']'
++ 06:24:19 sleep .5
++ 06:24:19 for n in '$(seq 200)'
++ 06:24:19 '[' -f /tmp/shots/throw ']'
++ 06:24:19 sleep .5
++ 06:24:20 for n in '$(seq 200)'
++ 06:24:20 '[' -f /tmp/shots/throw ']'
++ 06:24:20 sleep .5
++ 06:24:20 for n in '$(seq 200)'
++ 06:24:20 '[' -f /tmp/shots/throw ']'
++ 06:24:20 sleep .5
++ 06:24:22 for n in '$(seq 200)'
++ 06:24:21 for n in '$(seq 200)'
++ 06:24:23 '[' -f /tmp/shots/throw ']'
++ 06:24:23 '[' -f /tmp/shots/throw ']'
++ 06:24:23 sleep .5
++ 06:24:23 sleep .5
++ 06:24:24 for n in '$(seq 200)'
++ 06:24:24 for n in '$(seq 200)'
++ 06:24:24 '[' -f /tmp/shots/throw ']'
++ 06:24:24 '[' -f /tmp/shots/throw ']'
++ 06:24:24 sleep .5
++ 06:24:24 sleep .5
++ 06:24:25 for n in '$(seq 200)'
++ 06:24:25 '[' -f /tmp/shots/throw ']'
++ 06:24:25 sleep .5
++ 06:24:25 for n in '$(seq 200)'
++ 06:24:25 '[' -f /tmp/shots/throw ']'
++ 06:24:25 sleep .5
++ 06:24:25 for n in '$(seq 200)'
++ 06:24:25 for n in '$(seq 200)'
++ 06:24:25 '[' -f /tmp/shots/throw ']'
++ 06:24:25 '[' -f /tmp/shots/throw ']'
++ 06:24:25 sleep .5
++ 06:24:25 sleep .5
++ 06:24:26 for n in '$(seq 200)'
++ 06:24:26 for n in '$(seq 200)'
++ 06:24:26 '[' -f /tmp/shots/throw ']'
++ 06:24:26 '[' -f /tmp/shots/throw ']'
++ 06:24:26 sleep .5
++ 06:24:26 sleep .5
++ 06:24:26 for n in '$(seq 200)'
++ 06:24:26 for n in '$(seq 200)'
++ 06:24:26 '[' -f /tmp/shots/throw ']'
++ 06:24:27 sleep .5
++ 06:24:27 '[' -f /tmp/shots/throw ']'
++ 06:24:27 sleep .5
++ 06:24:27 for n in '$(seq 200)'
++ 06:24:27 for n in '$(seq 200)'
++ 06:24:27 '[' -f /tmp/shots/throw ']'
++ 06:24:27 '[' -f /tmp/shots/throw ']'
++ 06:24:27 sleep .5
++ 06:24:27 sleep .5
++ 06:24:29 for n in '$(seq 200)'
++ 06:24:29 for n in '$(seq 200)'
++ 06:24:29 '[' -f /tmp/shots/throw ']'
++ 06:24:29 '[' -f /tmp/shots/throw ']'
++ 06:24:29 sleep .5
++ 06:24:29 sleep .5
++ 06:24:30 for n in '$(seq 200)'
++ 06:24:30 for n in '$(seq 200)'
++ 06:24:30 '[' -f /tmp/shots/throw ']'
++ 06:24:30 '[' -f /tmp/shots/throw ']'
++ 06:24:30 sleep .5
++ 06:24:30 sleep .5
++ 06:24:32 for n in '$(seq 200)'
++ 06:24:32 for n in '$(seq 200)'
++ 06:24:32 '[' -f /tmp/shots/throw ']'
++ 06:24:32 '[' -f /tmp/shots/throw ']'
++ 06:24:32 sleep .5
++ 06:24:32 sleep .5
++ 06:24:33 for n in '$(seq 200)'
++ 06:24:33 '[' -f /tmp/shots/throw ']'
++ 06:24:33 sleep .5
++ 06:24:33 for n in '$(seq 200)'
++ 06:24:33 '[' -f /tmp/shots/throw ']'
++ 06:24:33 sleep .5
++ 06:24:34 for n in '$(seq 200)'
++ 06:24:34 for n in '$(seq 200)'
++ 06:24:34 '[' -f /tmp/shots/throw ']'
++ 06:24:34 '[' -f /tmp/shots/throw ']'
++ 06:24:34 sleep .5
++ 06:24:34 sleep .5
++ 06:24:34 for n in '$(seq 200)'
++ 06:24:34 for n in '$(seq 200)'
++ 06:24:34 '[' -f /tmp/shots/throw ']'
++ 06:24:34 '[' -f /tmp/shots/throw ']'
++ 06:24:34 sleep .5
++ 06:24:34 sleep .5
++ 06:24:35 for n in '$(seq 200)'
++ 06:24:35 for n in '$(seq 200)'
++ 06:24:35 '[' -f /tmp/shots/throw ']'
++ 06:24:35 '[' -f /tmp/shots/throw ']'
++ 06:24:35 sleep .5
++ 06:24:35 sleep .5
++ 06:24:36 for n in '$(seq 200)'
++ 06:24:36 for n in '$(seq 200)'
++ 06:24:36 '[' -f /tmp/shots/throw ']'
++ 06:24:36 '[' -f /tmp/shots/throw ']'
++ 06:24:36 sleep .5
++ 06:24:36 sleep .5
++ 06:24:36 for n in '$(seq 200)'
++ 06:24:36 for n in '$(seq 200)'
++ 06:24:36 '[' -f /tmp/shots/throw ']'
++ 06:24:36 '[' -f /tmp/shots/throw ']'
++ 06:24:36 sleep .5
++ 06:24:36 sleep .5
++ 06:24:37 for n in '$(seq 200)'
++ 06:24:37 '[' -f /tmp/shots/throw ']'
++ 06:24:37 sleep .5
++ 06:24:37 for n in '$(seq 200)'
++ 06:24:37 '[' -f /tmp/shots/throw ']'
++ 06:24:37 sleep .5
++ 06:24:37 for n in '$(seq 200)'
++ 06:24:37 '[' -f /tmp/shots/throw ']'
++ 06:24:37 sleep .5
++ 06:24:37 for n in '$(seq 200)'
++ 06:24:38 '[' -f /tmp/shots/throw ']'
++ 06:24:38 sleep .5
++ 06:24:39 for n in '$(seq 200)'
++ 06:24:39 for n in '$(seq 200)'
++ 06:24:39 '[' -f /tmp/shots/throw ']'
++ 06:24:39 '[' -f /tmp/shots/throw ']'
++ 06:24:39 sleep .5
++ 06:24:39 sleep .5
++ 06:24:40 for n in '$(seq 200)'
++ 06:24:40 for n in '$(seq 200)'
++ 06:24:40 '[' -f /tmp/shots/throw ']'
++ 06:24:40 '[' -f /tmp/shots/throw ']'
++ 06:24:40 sleep .5
++ 06:24:40 sleep .5
++ 06:24:41 for n in '$(seq 200)'
++ 06:24:41 for n in '$(seq 200)'
++ 06:24:41 '[' -f /tmp/shots/throw ']'
++ 06:24:41 '[' -f /tmp/shots/throw ']'
++ 06:24:41 pkill -f WebKit.WebContent
++ 06:24:41 pkill -f WebKit.WebContent
+run.sh: line 27: 41054 Terminated: 15          pkill -f WebKit.WebContent
++ 06:24:41 echo 'page thrown away: 0'
++ 06:24:41 echo 'page thrown away: 143'
++ 06:24:41 rm -f /tmp/shots/throw
++ 06:24:41 rm -f /tmp/shots/throw
++ 06:24:41 break
++ 06:24:41 break
++ 06:24:57 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testThrown.log
++ 06:24:57 sed 's/^CHECK //'
++ 06:24:57 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   open, ready to leave
+ok   the page was thrown away: it comes back by itself
++ 06:24:57 cp /tmp/shots/again.png /tmp/shots/opened.png /tmp/shots/thrown.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:24:57 kill -INT 38860
++ 06:24:57 wait 38860
++ 06:24:57 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'light, coming back after the phone threw the page away' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-thrown-light.jpg back
++ 06:24:57 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:24:57 python3 /tmp/verdict.py
++ 06:24:57 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   light, coming back after the phone threw the page away: never white
++ 06:25:22 tail -40
++ 06:25:22 grep -iE 'phone.app|error|fail'
++ 06:25:22 xcrun simctl spawn 56B97C95-98F7-46DC-8CD3-FB899035D2F0 log show --style compact --last 12m --predicate 'process == "splashboardd" OR (process == "SpringBoard" AND eventMessage CONTAINS[c] "launch image") OR eventMessage CONTAINS[c] "UILaunchScreen"'
++ 06:25:45 T testInside
++ 06:25:45 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testInside
++ 06:29:04 sed 's/^CHECK //'
++ 06:29:04 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:29:04 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
+ok   the page opens in the app
+SIZE size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 402
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+SHARE closed before a tap at 0.3
+ok   a tap beside it closes the share sheet
+ok   the next tap counts
+ok   the printer screen opens
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   the last message has gone
+ok   a buying link in a new window is stopped
+ok   and it says so
+ok   the last message has gone
+ok   a buying link our script can't see is stopped
+ok   and it says so
+ok   leaving a plan opens in the browser
+AWAY back button in the corner: true Return to Phone Test
+ok   and one tap brings them back to where they were
+ok   no email app: it says what to do
+ok   a yes or no question works
+ok   copying works
+CAMERA  |  | ["camera on"]
+ok   typing works and the box stays in view
+ok   choosing a photo offers the photo library
+SIDEWAYS size 874x402 of 402x874 top 0px bottom 20px app true font 17px wide 874
+ok   another page of the site opens in the browser
+ok   and the app is where they left it
+ok   a new-window link opens in the browser
+ok   still alive at the end
++ 06:29:05 cp /tmp/shots/again.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:29:05 T testCalendar
++ 06:29:05 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testCalendar
++ 06:30:04 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:30:04 sed 's/^CHECK //'
++ 06:30:04 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testCalendar.log
+ok   ready for the calendar
+ok   the calendar: it asks first
+ASKED “Phone Test” would like to add to your Calendar. > Allow
+ok   then the dates are in the phone's calendar
++ 06:30:04 cp /tmp/shots/again.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:30:04 T testReader
++ 06:30:04 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testReader
++ 06:31:15 sed 's/^CHECK //'
++ 06:31:15 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testReader.log
++ 06:31:15 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for a page to read
+ok   the page shows inside the app
+ok   it goes to the printer screen
+ok   Share sends the page with the phone's share sheet
+SHARE says it is a PDF: true
+ok   back closes it
++ 06:31:15 cp /tmp/shots/again.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
+++ 06:31:16 xcrun simctl get_app_container 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app data
++ 06:31:17 C=/Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Containers/Data/Application/CBCDD86B-FFE1-4E64-9B3B-A6F6E852B895/Library/Caches/out
++ 06:31:17 awk '{print "PDF made by the phone:",$5,"bytes"}'
++ 06:31:17 ls -la /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Containers/Data/Application/CBCDD86B-FFE1-4E64-9B3B-A6F6E852B895/Library/Caches/out/A-page-to-read.pdf
++ 06:31:17 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+PDF made by the phone: 36885 bytes
++ 06:31:17 cp /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Containers/Data/Application/CBCDD86B-FFE1-4E64-9B3B-A6F6E852B895/Library/Caches/out/A-page-to-read.pdf /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:31:17 T testPing
++ 06:31:17 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testPing
++ 06:32:37 sed 's/^CHECK //'
++ 06:32:37 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 06:32:37 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for a job
+ok   it offers a ping in the app's own words
+ok   then the phone asks
+ok   no ping while they are looking
+AWAY
+ok   app closed: the ping comes when it's done
+ok   back in the app, the answer is there
++ 06:32:37 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:32:38 T testPingAgain
++ 06:32:38 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testPingAgain
++ 06:33:29 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPingAgain.log
++ 06:33:29 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:33:29 sed 's/^CHECK //'
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
++ 06:33:29 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:33:29 T testPingAgain
++ 06:33:29 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testPingAgain
++ 06:34:18 sed 's/^CHECK //'
++ 06:34:18 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPingAgain.log
++ 06:34:18 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
++ 06:34:18 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:34:18 T testPingAgain
++ 06:34:18 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testPingAgain
++ 06:35:07 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPingAgain.log
++ 06:35:07 sed 's/^CHECK //'
++ 06:35:07 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for another job
+PING 13 seconds after leaving
+ok   app closed, once more: the ping comes when it's done
++ 06:35:07 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:35:08 T testLong
++ 06:35:08 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testLong
++ 06:37:47 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:37:47 sed 's/^CHECK //'
++ 06:37:47 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLong.log
+ok   ready for a long job
+LONG 114 seconds
+ok   a job longer than the phone allows still gets a ping
+ok   and the app is still there
++ 06:37:47 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:37:47 T testLeave
++ 06:37:47 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testLeave
++ 06:42:47 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLeave.log
++ 06:42:47 sed 's/^CHECK //'
++ 06:42:47 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for two people
+ok   Ann signs in
+ok   Ann signs out with a long job still running
+ok   no ping ever comes for her job
+ok   closed and opened again: nobody
+LEAVE the app closed at once after signing out, without our fix: nobody is signed in
+LEAVE the app closed at once after signing out, with it: nobody is signed in
+ok   closed at once after signing out: still nobody
+ok   and once more
+ok   Bob signs in on the same phone
+ok   and he stays signed in
+ok   Ann can come back, and stays
++ 06:42:47 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
+++ 06:42:47 ls /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Containers/Data/Application/CBCDD86B-FFE1-4E64-9B3B-A6F6E852B895/Library/Caches/out
+++ 06:42:47 wc -l
+++ 06:42:47 tr -d ' '
++ 06:42:47 N=0
++ 06:42:47 '[' 0 = 0 ']'
++ 06:42:47 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:42:47 echo 'ok   her files have gone from the app'
+ok   her files have gone from the app
++ 06:42:47 xcrun simctl ui 56B97C95-98F7-46DC-8CD3-FB899035D2F0 content_size accessibility-extra-extra-extra-large
++ 06:42:50 T testBigText
++ 06:42:50 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testBigText
++ 06:43:33 sed 's/^CHECK //'
++ 06:43:33 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:43:33 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
+ok   opens with the phone's biggest text
+BIG size 402x874 of 402x874 top 62px bottom 34px app true font 17px wide 402
++ 06:43:33 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:43:33 xcrun simctl ui 56B97C95-98F7-46DC-8CD3-FB899035D2F0 content_size large
++ 06:43:35 DOWN
++ 06:43:35 sudo pkill -f site/server.py
++ 06:43:35 sleep 1
++ 06:43:36 xcrun simctl uninstall 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:43:39 xcrun simctl install 56B97C95-98F7-46DC-8CD3-FB899035D2F0 dd/Build/Products/Debug-iphonesimulator/App.app
++ 06:43:41 FILM 'no internet, very first opening' offline
++ 06:43:41 xcrun simctl terminate 56B97C95-98F7-46DC-8CD3-FB899035D2F0 test.phone.app
++ 06:43:42 sleep 1
++ 06:43:43 V=2791
++ 06:43:43 xcrun simctl io 56B97C95-98F7-46DC-8CD3-FB899035D2F0 recordVideo --codec h264 --force /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:43:43 sleep 3
++ 06:43:46 T testOpen
++ 06:43:46 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOpen
++ 06:44:36 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:44:36 sed 's/^CHECK //'
++ 06:44:36 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:44:36 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:44:36 kill -INT 2791
++ 06:44:36 wait 2791
++ 06:44:36 python3 white.py /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov 'no internet, very first opening' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/open-offline.jpg
++ 06:44:36 python3 /tmp/verdict.py
++ 06:44:36 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:44:36 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   no internet, very first opening: never white
++ 06:44:55 T testOffline
++ 06:44:55 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testOffline
++ 06:45:17 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:45:17 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
++ 06:45:17 sed 's/^CHECK //'
+ok   no internet: our own screen
++ 06:45:17 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/offline.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:45:17 UPS
+++ 06:45:17 which python3
++ 06:45:17 sudo -b nohup /opt/homebrew/bin/python3 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/site/server.py /tmp/cert /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/server.log
++ 06:45:17 sleep 2
++ 06:45:19 T testBackOnline
++ 06:45:19 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=56B97C95-98F7-46DC-8CD3-FB899035D2F0 -derivedDataPath ddt -only-testing:UITests/UITests/testBackOnline
++ 06:45:35 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
++ 06:45:35 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:45:35 sed 's/^CHECK //'
+ok   it opens by itself when the internet is back
++ 06:45:35 cp /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/offline.png /tmp/shots/online.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:45:36 mkdir -p /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/first
++ 06:45:36 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/again.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/back.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/bigtext.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/buy-frame.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/buy.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/calendar-app.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/calendar-ask.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/calendar-in.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/calendar.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/camera.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/file.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/keyboard.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/leave.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/left.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/long.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/mail.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/offline.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/online.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/opened.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/other.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/page.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/pay.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ping-ask.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ping.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/pinged.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/print.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/reader-back.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/reader-print.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/reader-share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/reader.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/saved.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/share.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/sideways.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/thrown.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/first/
++ 06:45:36 rm -f /tmp/shots/again.png /tmp/shots/back.png /tmp/shots/bigtext.png /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/left.png /tmp/shots/long.png /tmp/shots/mail.png /tmp/shots/offline.png /tmp/shots/online.png /tmp/shots/opened.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/ping-ask.png /tmp/shots/ping.png /tmp/shots/pinged.png /tmp/shots/print.png /tmp/shots/reader-back.png /tmp/shots/reader-print.png /tmp/shots/reader-share.png /tmp/shots/reader.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/thrown.png /tmp/shots/upright.png
++ 06:45:36 xcrun simctl shutdown 56B97C95-98F7-46DC-8CD3-FB899035D2F0
++ 06:45:39 U0=56B97C95-98F7-46DC-8CD3-FB899035D2F0
+++ 06:45:39 xcrun simctl create S 'iPhone SE (3rd generation)' com.apple.CoreSimulator.SimRuntime.iOS-26-2
++ 06:45:40 U=9F851E13-A1BD-4E31-B35E-7982846725F9
++ 06:45:40 xcrun simctl boot 9F851E13-A1BD-4E31-B35E-7982846725F9
++ 06:45:41 xcrun simctl bootstatus 9F851E13-A1BD-4E31-B35E-7982846725F9 -b
++ 06:47:00 xcrun simctl keychain 9F851E13-A1BD-4E31-B35E-7982846725F9 add-root-cert /tmp/cert/ca.crt
++ 06:47:11 xcrun simctl install 9F851E13-A1BD-4E31-B35E-7982846725F9 dd/Build/Products/Debug-iphonesimulator/App.app
++ 06:47:34 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:47:34 echo 'A LITTLE IPHONE'
+A LITTLE IPHONE
++ 06:47:35 sleep 20
++ 06:47:56 T testInside
++ 06:47:57 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=9F851E13-A1BD-4E31-B35E-7982846725F9 -derivedDataPath ddt -only-testing:UITests/UITests/testInside
++ 06:52:51 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:52:51 sed 's/^CHECK //'
++ 06:52:51 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
+ok   the page opens in the app
+SIZE size 375x667 of 375x667 top 20px bottom 0px app true font 17px wide 375
+ok   it knows it is in an app
+ok   it fills the screen, corners and notch known
+ASKED “Phone Test” would like to add to your Photos. > Allow
+ok   a picture saves to photos
+ok   a video saves to photos
+ok   the share sheet opens
+SHARE closed before a tap at 0.2
+ok   a tap beside it closes the share sheet
+ok   the next tap counts
+ok   the printer screen opens
+ok   back on the page after all that
+ok   a paying page is stopped, and it says so
+ok   and we are still here
+ok   the last message has gone
+ok   a buying link in a new window is stopped
+ok   and it says so
+ok   the last message has gone
+ok   a buying link our script can't see is stopped
+ok   and it says so
+ok   leaving a plan opens in the browser
+AWAY back button in the corner: true Return to Phone Test
+ok   and one tap brings them back to where they were
+ok   no email app: it says what to do
+ok   a yes or no question works
+ok   copying works
+CAMERA  |  | ["camera on"]
+ok   typing works and the box stays in view
+ok   choosing a photo offers the photo library
+SIDEWAYS size 667x375 of 375x667 top 0px bottom 0px app true font 17px wide 667
+ok   another page of the site opens in the browser
+ok   and the app is where they left it
+ok   a new-window link opens in the browser
+ok   still alive at the end
++ 06:52:51 cp /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:52:51 T testCalendar
++ 06:52:51 xcodebuild test-without-building -project T.xcodeproj -scheme T -destination id=9F851E13-A1BD-4E31-B35E-7982846725F9 -derivedDataPath ddt -only-testing:UITests/UITests/testCalendar
++ 06:53:55 grep -E '^(CHECK|PING|SHARE|SIZE|SIDEWAYS|LONG|BIG|ASKED|CAMERA|AWAY|LEAVE)|error:|crash' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testCalendar.log
++ 06:53:55 sed 's/^CHECK //'
++ 06:53:55 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+ok   ready for the calendar
+ok   the calendar: it asks first
+ASKED “Phone Test” would like to add to your Calendar. > Allow
+ok   then the dates are in the phone's calendar
++ 06:53:55 cp /tmp/shots/buy-frame.png /tmp/shots/buy.png /tmp/shots/calendar-app.png /tmp/shots/calendar-ask.png /tmp/shots/calendar-in.png /tmp/shots/calendar.png /tmp/shots/camera.png /tmp/shots/file.png /tmp/shots/keyboard.png /tmp/shots/leave.png /tmp/shots/mail.png /tmp/shots/other.png /tmp/shots/page.png /tmp/shots/pay.png /tmp/shots/print.png /tmp/shots/saved.png /tmp/shots/share.png /tmp/shots/sideways.png /tmp/shots/upright.png /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/
++ 06:53:55 U=56B97C95-98F7-46DC-8CD3-FB899035D2F0
++ 06:53:55 P=/Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data
++ 06:53:56 find /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM -type f
++ 06:53:56 xargs ls -la
++ 06:53:56 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+-rw-rw-r--@ 1 runner  staff  1896240 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0001.JPG
+-rw-rw-r--@ 1 runner  staff  2604768 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0002.JPG
+-rw-rw-r--@ 1 runner  staff  2505426 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0003.JPG
+-rw-rw-r--@ 1 runner  staff  1268382 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0004.JPG
+-rw-rw-r--@ 1 runner  staff  1852262 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0005.JPG
+-rw-rw-r--@ 1 runner  staff  2808983 Dec  6  2025 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0006.HEIC
+-rw-r--r--@ 1 runner  staff    22833 Dec 25 06:26 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0007.PNG
+-rw-r--r--@ 1 runner  staff    12839 Dec 25 06:26 /Users/runner/Library/Developer/CoreSimulator/Devices/56B97C95-98F7-46DC-8CD3-FB899035D2F0/data/Media/DCIM/100APPLE/IMG_0008.MP4
++ 06:53:56 ls /Users/runner/Library/Logs/DiagnosticReports
++ 06:53:56 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
++ 06:53:56 grep -iE '^App'
++ 06:53:56 tee -a /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+++ 06:53:56 ls /Users/runner/Library/Logs/DiagnosticReports
+++ 06:53:56 grep -ciE '^App'
++ 06:53:56 echo 'crash reports of the app: 0'
+crash reports of the app: 0
++ 06:53:56 rm -f /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/v.mov
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/build.log
++ 06:53:56 tail -c 20000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/release.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testAgain.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testAgain.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBackOnline.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testBigText.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testCalendar.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testCalendar.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testInside.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLeave.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLeave.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLong.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testLong.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
++ 06:53:56 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOffline.log
++ 06:53:56 for f in '$R/t-*.log'
++ 06:53:56 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:53:57 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testOpen.log
++ 06:53:57 for f in '$R/t-*.log'
++ 06:53:57 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 06:53:57 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPing.log
++ 06:53:57 for f in '$R/t-*.log'
++ 06:53:57 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPingAgain.log
++ 06:53:57 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testPingAgain.log
++ 06:53:57 for f in '$R/t-*.log'
++ 06:53:57 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testReader.log
++ 06:53:57 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testReader.log
++ 06:53:57 for f in '$R/t-*.log'
++ 06:53:57 tail -c 60000 /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testThrown.log
++ 06:53:57 mv /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/b /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/t-testThrown.log
++ 06:53:57 grep -c '^ok' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
+115
++ 06:53:57 grep '^FAIL' /Users/runner/work/clairson-uk.github.io/clairson-uk.github.io/out/ios.txt
