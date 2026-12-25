@@ -1,0 +1,33 @@
+Android 12 (31), web view Current WebView package (name, version): (com.google.android.webview, 91.0.4472.114), glass Physical size: 1080x2280
+
+Opening and coming back, filmed  (0 min in)
+RESULT warming up: 39 frames, the home screen is 4.9% white, the whitest frame of all 4.9%, whitest once the app is up 0.1%, our logo after -1 ms
+  ok   warming up: never white
+RESULT light phone, from cold: 33 frames, the home screen is 4.9% white, the whitest frame of all 4.9%, whitest once the app is up 0.1%, our logo after -1 ms
+  ok   light phone, from cold: never white
+RESULT light phone, from cold again: 33 frames, the home screen is 4.9% white, the whitest frame of all 4.9%, whitest once the app is up 0.1%, our logo after -1 ms
+  ok   light phone, from cold again: never white
+RESULT dark phone, from cold: 33 frames, the home screen is 0.2% white, the whitest frame of all 0.2%, whitest once the app is up 0.1%, our logo after -1 ms
+  ok   dark phone, from cold: never white
+RESULT dark phone, coming back: 17 frames, 15 after the tap, the home screen is 0.2% white, the page they come back to 0.1%, the whitest frame between 0.2% at 0 ms
+  ok   dark phone, coming back: never white
+RESULT dark phone, coming back after the phone closed it to save memory: 32 frames, 29 after the tap, the home screen is 0.2% white, the page they come back to 0.1%, the whitest frame between 0.2% at 0 ms
+  ok   dark phone, coming back after the phone closed it to save memory: never white
+  page process: 7420 com.google.android.webview:sandboxed_process0:org.chromium.content.app.Sandbo
+RESULT dark phone, coming back after the page was thrown away: 29 frames, 28 after the tap, the home screen is 0.2% white, the page they come back to 0.1%, the whitest frame between 0.2% at 0 ms
+  ok   dark phone, coming back after the page was thrown away: never white
+  ok   the page thrown away: it comes back by itself
+RESULT light phone, coming back: 20 frames, 17 after the tap, the home screen is 4.9% white, the page they come back to 0.1%, the whitest frame between 4.9% at 0 ms
+  ok   light phone, coming back: never white
+  page process: 7565 com.google.android.webview:sandboxed_process0:org.chromium.content.app.Sandbo
+RESULT light phone, coming back after the page was thrown away: 22 frames, 20 after the tap, the home screen is 4.9% white, the page they come back to 0.1%, the whitest frame between 4.9% at 0 ms
+  ok   light phone, coming back after the page was thrown away: never white
+  ok   and again on a light phone
+
+A web viewer from years ago (91)  (3 min in)
+  Your phone needs one update first / Open the Play Store, update "Android System WebView", then open Phone Test again. It's free, and your work is safe. / Open the Play Store
+  ok   it says which update to get, instead of half working
+  ok   its button opens the store or the browser
+  ok   nothing crashed
+
+14 passed, 0 failed
