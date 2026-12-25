@@ -1,0 +1,17 @@
+{
+  "appId": "test.phone.app",
+  "appName": "Phone Test",
+  "webDir": "www",
+  "backgroundColor": "#060813",
+  "loggingBehavior": "debug",
+  "zoomEnabled": false,
+  "android": { "minWebViewVersion": 111 },
+  "server": {
+    "url": "https://www.phonetest.test",
+    "appStartPath": "/pro/",
+    "errorPath": "offline.html"
+  },
+  "plugins": {
+    "SystemBars": { "style": "DARK", "initialViewportFitValueHint": "cover" }
+  }
+}

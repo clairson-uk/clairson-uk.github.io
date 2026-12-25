@@ -1,0 +1,20 @@
+name: generic app
+on: {push: {branches: [generic-app1]}}
+permissions: {contents: write}
+concurrency: {group: generic-app, cancel-in-progress: true}
+jobs:
+  ios:
+    strategy: {fail-fast: false, matrix: {os: [macos-15]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - run: which xcodegen || brew install xcodegen; python3 -m pip install --break-system-packages -q av pillow
+      - run: bash run.sh > /tmp/run.log 2>&1
+      - if: always()
+        run: |
+          mkdir -p /tmp/o && cp -r out/* /tmp/o/ 2>/dev/null; tail -c 200000 /tmp/run.log > /tmp/o/run.log
+          git config user.name phone; git config user.email phone@users.noreply.github.com
+          git checkout -q --orphan r && git rm -rfq . ; git clean -fdxq -e out >/dev/null 2>&1; cp -r /tmp/o/* . && git add -A . ':!out' && git commit -qm "app $GITHUB_RUN_NUMBER" && git push -qf origin HEAD:generic-out-${{ matrix.os }}
