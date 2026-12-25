@@ -1,0 +1,130 @@
+Android 15 (35), web view Current WebView package (name, version): (com.google.android.webview, 124.0.6367.219), glass Physical size: 720x1280
+
+Opening and coming back, filmed  (0 min in)
+RESULT warming up: 66 frames, the home screen is 19.7% white, the whitest frame of all 19.7%, whitest once the app is up 3.0%, our logo after -1 ms
+  ok   warming up: never white
+RESULT light phone, from cold: 77 frames, the home screen is 16.8% white, the whitest frame of all 16.9%, whitest once the app is up 0.9%, our logo after -1 ms
+  ok   light phone, from cold: never white
+RESULT light phone, from cold again: 74 frames, the home screen is 16.8% white, the whitest frame of all 16.9%, whitest once the app is up 0.9%, our logo after -1 ms
+  ok   light phone, from cold again: never white
+RESULT dark phone, from cold: 75 frames, the home screen is 10.9% white, the whitest frame of all 10.9%, whitest once the app is up 0.9%, our logo after -1 ms
+  ok   dark phone, from cold: never white
+RESULT dark phone, coming back: 61 frames, 33 after the tap, the home screen is 9.7% white, the page they come back to 0.0%, the whitest frame between 9.7% at 0 ms
+  ok   dark phone, coming back: never white
+RESULT dark phone, coming back after the phone closed it to save memory: 78 frames, 43 after the tap, the home screen is 9.8% white, the page they come back to 0.0%, the whitest frame between 9.8% at 0 ms
+  ok   dark phone, coming back after the phone closed it to save memory: never white
+  page process: 3689 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 ;  5629 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessSe
+RESULT dark phone, coming back after the page was thrown away: 67 frames, 38 after the tap, the home screen is 9.8% white, the page they come back to 0.0%, the whitest frame between 9.8% at 0 ms
+  ok   dark phone, coming back after the page was thrown away: never white
+  ok   the page thrown away: it comes back by itself
+RESULT light phone, coming back: 56 frames, 28 after the tap, the home screen is 15.5% white, the page they come back to 0.0%, the whitest frame between 15.5% at 0 ms
+  ok   light phone, coming back: never white
+  page process: 5828 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1
+RESULT light phone, coming back after the page was thrown away: 61 frames, 31 after the tap, the home screen is 15.5% white, the page they come back to 0.0%, the whitest frame between 15.5% at 0 ms
+  ok   light phone, coming back after the page was thrown away: never white
+  ok   and again on a light phone
+
+Inside  (3 min in)
+  ok   the page opens in the app
+  from the tap to a ready page: 2991 ms on this test phone
+  size 360x592 of 360x640 top 0px bottom 0px app true font 17px wide 360
+  ok   it knows it is in an app
+  ok   it fills the glass, or stops neatly at the clock and the bottom bar
+
+Pictures, videos, sharing, calendar  (3 min in)
+  ok   a picture saves to photos
+  ok   it really is in the phone's photos
+  ok   a video saves too
+  ok   and every byte of it
+  ok   the share screen opens
+  ok   closing it brings them back
+  ok   and the next tap counts
+  ok   Add to calendar opens a calendar, or says there is none
+  it went to: topResumedActivity=ActivityRecord{6dba36b u0 com.google.android.calendar/.launch.oobe.WhatsNewFullScreen t12} ResumedActivity: ActivityRecor
+
+Printer, PDF, a page to read  (4 min in)
+  ok   the printer screen opens
+  ok   a page to read shows inside the app
+  ok   Share makes a PDF and opens the share screen
+  total 76 ; -rwx------ 1 u0_a209 u0_a209_cache 35942 2026-12-25 06:06 A-page-to-read.pdf ; -rw------- 1 u0_a209 u0_a209_cache   307 2026-12-25 06:05 days.ics ; -rw------- 1 u0_a209 u0_a209_cache 23222 2026-12-25 06:05 look.png
+  ok   it is a real PDF
+  25 06:06:13.423  6550  6550 I Phone   : pdf go 1 made 341 ms
+  before back: page 1, sheet 0, keyboard 0
+  ok   the phone's back button closes the page, not the app
+
+Back, typing, turning, links  (4 min in)
+  the page starts 48 dots down
+  ok   typing works and the box stays above the keyboard
+  ok   back closes the keyboard first
+  sideways size 640x312 of 640x360 top 0px bottom 0px app true font 17px wide 640
+  ok   turned: same page, same words
+  ok   a paying page is stopped, and it says so
+  ok   a buying link in a new window is stopped
+  ok   and it says so
+  ok   a buying link our script can't see is stopped
+  ok   and it says so
+  ok   leaving a plan opens in the browser
+  ok   the back button brings them back to the app
+  ok   and they are where they left it
+  ok   another page of the site opens in the browser
+  ok   and the app is where they left it
+  ok   a new-window link opens in the browser
+  ok   email opens, or says there is no email app
+  before back: page 0, sheet 0, keyboard 1
+  after the keyboard went: page 0, sheet 0, keyboard 0
+  ok   nothing is left open
+  ok   back with nothing open steps out of the app
+  ok   and it is still where they left it
+  ok   copying works
+
+A ping when the job finishes  (5 min in)
+  ok   it offers a ping in the app's own words
+  ok   then the phone asks
+  ok   no ping while they are looking
+  ok   closed: the phone shows the job is running
+  ping 11 seconds later
+  ok   closed: the ping comes when it is done, once
+  ping 11 seconds later
+  ok   closed: the ping comes when it is done, twice
+  ping 11 seconds later
+  ok   closed: the ping comes when it is done, three times
+  ok   back in the app, the answer is there
+  ok   and the ping has gone
+  a 100 second job: ping after 99 seconds
+  ok   a long job gets its ping too
+  ok   the camera can be used when allowed
+
+Signing out on a phone two people use  (8 min in)
+  ok   Ann signs in
+  ok   a picture of hers waits for the share screen
+  ok   Ann signs out with a job still running
+  ok   her files have gone from the app
+  ok   the phone no longer says a job is running
+  ok   and no ping comes for her job
+  ok   closed and opened again: nobody
+  the app closed half a second after signing out, without our fix: hello Ann
+  the app closed half a second after signing out, with it: nobody is signed in
+  ok   closed half a second after signing out: still nobody
+  ok   and once more
+  ok   Bob signs in on the same phone
+  ok   and he stays signed in
+  ok   Ann can come back, and stays
+
+Big words  (10 min in)
+  size 360x592 of 360x640 top 0px bottom 0px app true font 22.1px wide 360
+  ok   nothing hangs off the side with bigger words
+
+No internet  (10 min in)
+RESULT no internet, very first opening: 82 frames, the home screen is 15.5% white, the whitest frame of all 15.7%, whitest once the app is up 0.6%, our logo after -1 ms
+  ok   no internet, very first opening: never white
+  ok   our own screen, not the phone's error page
+  ok   it opens by itself when the internet is back
+
+The store version, shrunk the way customers get it  (11 min in)
+  ok   it opens and stays open
+  ok   a real finger saves a picture
+  ok   a real finger opens a page to read
+  ok   its Share makes the PDF
+  ok   nothing crashed
+
+78 passed, 0 failed
