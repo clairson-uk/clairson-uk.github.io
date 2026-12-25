@@ -1,0 +1,31 @@
+++ dirname emu.sh
++ cd .
++ W=/home/runner/work/clairson-uk.github.io/clairson-uk.github.io
++ R=/home/runner/work/clairson-uk.github.io/clairson-uk.github.io/out
++ mkdir -p /home/runner/work/clairson-uk.github.io/clairson-uk.github.io/out
++ adb root
++ sleep 3
++ adb wait-for-device
++ adb shell getprop ro.build.version.release
+9
++ printf '127.0.0.1 localhost\n10.0.2.2 www.phonetest.test phonetest.test\n'
++ adb push /tmp/hosts /data/local/tmp/hosts
+/tmp/hosts: 1 file pushed, 0 skipped. 0.8 MB/s (63 bytes in 0.000s)
++ adb shell 'chmod 644 /data/local/tmp/hosts; chcon u:object_r:system_file:s0 /data/local/tmp/hosts; mount -o bind /data/local/tmp/hosts /system/etc/hosts; cat /system/etc/hosts'
+127.0.0.1 localhost
+10.0.2.2 www.phonetest.test phonetest.test
++ adb install -r out/app.apk
+Performing Streamed Install
+Success
++ adb install -r out/shrunk.apk
+Performing Streamed Install
+Success
++ timeout 2700 node phone.mjs out
++ tail -5 out/run.log
+  ok   it says which update to get, instead of half working
+  ok   its button opens the store or the browser
+  ok   nothing crashed
+
+14 passed, 0 failed
++ adb logcat -d -t 1500
++ true
