@@ -1,0 +1,1550 @@
+--------- beginning of main
+12-25 06:14:41.655  1639 10651 D PickerNotificationSender: Sending a notification for media update
+12-25 06:14:41.655  1639 10651 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-25 06:14:41.655  1639 10651 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-25 06:14:41.656  1639 10651 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-25 06:14:41.656  1639 10651 D PickerNotificationSender: Sending a notification for album media update Videos
+12-25 06:14:41.656  1639 10651 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.PAGE_TOKEN=1798179248000|18, android.provider.extra.SYNC_GENERATION=48, android.provider.extra.PAGE_SIZE=1000}] Total Rows: 0
+12-25 06:14:41.656  1639 10651 I PickerSyncTracker: Marked sync future complete for work id: 2293f8cc-e947-4304-ae5d-d4da08061b34. Future map: {}
+12-25 06:14:41.656  1639 10651 I PSyncWorker: Completed picker proactive sync complete from local provider.
+12-25 06:14:41.657  1639  1816 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=2293f8cc-e947-4304-ae5d-d4da08061b34, tags={ com.android.providers.media.photopicker.sync.ProactiveSyncWorker } ]
+12-25 06:14:41.657  1639  1639 D WM-Processor: Processor 2293f8cc-e947-4304-ae5d-d4da08061b34 executed; reschedule = false
+12-25 06:14:41.657  1639  1639 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=2293f8cc-e947-4304-ae5d-d4da08061b34, generation=0)
+12-25 06:14:41.658  1639  1639 D WM-SystemJobService: 2293f8cc-e947-4304-ae5d-d4da08061b34 executed on JobScheduler
+12-25 06:14:41.658  1639  1816 D WM-GreedyScheduler: Cancelling work ID 2293f8cc-e947-4304-ae5d-d4da08061b34
+--------- beginning of system
+12-25 06:14:41.659   669  1527 W JobScheduler: Job didn't exist in JobStore: ec5cb4a {androidx.work.systemjobscheduler} #u0a194/6 @androidx.work.systemjobscheduler@com.google.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService
+12-25 06:14:41.660  1639  1639 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=2293f8cc-e947-4304-ae5d-d4da08061b34, generation=0)
+12-25 06:14:41.661  1639  1816 D WM-GreedyScheduler: Ignoring {WorkSpec: 61fa162c-e8c8-4c52-adee-347086ccf3f2}. Requires device idle.
+12-25 06:14:41.661  1639  1816 D WM-GreedyScheduler: Ignoring {WorkSpec: cf372503-b5fa-4491-946d-30d8d001c98b}. Requires device idle.
+12-25 06:14:41.661  1639  1816 D WM-BrdcstRcvrCnstrntTrc: BatteryNotLowTracker: unregistering receiver
+12-25 06:14:42.028   669   974 D WifiClientModeImpl[39966:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-25 06:14:42.028   669   974 D WifiDataStall: tx tput in kbps: 37000
+12-25 06:14:42.028   669   974 D WifiDataStall: rx tput in kbps: 37000
+12-25 06:14:42.028   669   974 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:42.029   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:42.029   669   974 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1773758692 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-25 06:14:42.029   669   974 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-25 06:14:42.029   669   974 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1058473895 RSSI -50 txSpeed -1
+12-25 06:14:42.029   669   974 D WifiClientModeImpl[39966:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3003] from screen [on:0 period:-1412014995] score=60
+12-25 06:14:42.227 10634 10634 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-25 06:14:42.227   669  2165 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:42.228   669  2165 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:42.228   669  2165 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.228   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:42.229   669   669 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-25 06:14:42.230  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:42.230  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:42.230  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:42.230  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:42.230  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:42.230  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:42.230  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:42.230  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:42.230  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:42.230  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:42.230  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:42.230 10634 10634 D AndroidRuntime: Shutting down VM
+12-25 06:14:42.231 10634 10650 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:42.231  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:42.231 10634 10647 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:42.231  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:42.231 10634 10646 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:42.232  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:42.232  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:42.232  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:42.232  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:42.232  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:42.234  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:43.132 10656 10656 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-25 06:14:43.133 10656 10656 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-25 06:14:43.133 10656 10656 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-25 06:14:43.134   530   605 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-25 06:14:43.134   530   605 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+--------- beginning of kernel
+12-25 06:14:43.336     0     0 I servicemanager: Caller(pid=10656,uid=0,sid=u:r:su:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-25 06:14:43.342     0     0 I servicemanager: Caller(pid=10656,uid=0,sid=u:r:su:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-25 06:14:43.345     0     0 I servicemanager: Caller(pid=10656,uid=0,sid=u:r:su:s0) Found mapper/ranchu in device VINTF manifest.
+12-25 06:14:45.033   669   974 D WifiClientModeImpl[39966:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-25 06:14:45.033   669   777 D ActivityManager: freezing 1765 com.google.android.gms
+12-25 06:14:45.033   669   974 D WifiDataStall: tx tput in kbps: 37000
+12-25 06:14:45.033   669   974 D WifiDataStall: rx tput in kbps: 37000
+12-25 06:14:45.033   669   974 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-25 06:14:45.033   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:45.034   669   777 D ActivityManager: freezing 4633 com.google.android.adservices.api
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:45.034   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:45.034   669   974 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1773758692 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-25 06:14:45.035   669   974 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-25 06:14:45.035   669   974 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1058473895 RSSI -50 txSpeed -1
+12-25 06:14:45.035   669   974 D WifiClientModeImpl[39966:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:-1412011989] score=60
+12-25 06:14:45.073   669   980 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-25 06:14:45.073   669   980 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-25 06:14:45.073   669   980 D InetDiagMessage: Destroyed live tcp sockets for uids={10213} in 1ms
+12-25 06:14:46.399 10658 10658 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-25 06:14:46.402 10658 10658 I AndroidRuntime: Using default boot image
+12-25 06:14:46.402 10658 10658 I AndroidRuntime: Leaving lock profiling enabled
+12-25 06:14:46.403 10658 10658 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 06:14:46.404 10658 10658 I app_process: Using CollectorTypeCMC GC.
+12-25 06:14:46.456 10658 10658 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 06:14:46.464 10658 10658 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:46.465 10658 10658 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-25 06:14:46.465 10658 10658 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-25 06:14:46.465 10658 10658 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:46.466 10658 10658 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:46.467 10658 10658 W app_process: Unexpected CPU variant for x86: x86_64.
+12-25 06:14:46.467 10658 10658 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-25 06:14:46.468 10658 10658 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-25 06:14:46.469 10658 10658 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-25 06:14:46.483 10658 10658 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-25 06:14:46.483 10658 10658 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 06:14:46.485 10658 10658 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-25 06:14:46.485 10658 10658 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.admin.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.database.sqlite is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.companion is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.controls.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.text.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.intentresolver is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.dreams is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.hardware.input is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.sdk is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.input.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.tracing is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.job is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.content.res is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.net.platform.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.server.app is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.speech.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.stats is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.car.feature is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.adpf is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.location.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.assist.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.net is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.internal.jank is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.providers.settings is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.multiuser is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.shell.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.hardware.radio is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: suspend_service.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.media.midi is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.notification is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.jank is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.wearable is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.audio is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.chooser is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.compat is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.alarm is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.apex.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.usage is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.utils is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.chre.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.content.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.media.codec is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.internal.os is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.app is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.security.keystore2 is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.hardware.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.policy is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.egg.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.security is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.autofill is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.view.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.systemui is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.widget.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.nfc is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.permission.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.voice.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.content.pm is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.os is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.service.dreams is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-25 06:14:46.486 10658 10658 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.provider is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.job is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.webkit is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.credentials.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.notification is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.appwidget.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.window.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.adaptiveauth is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.media.tv.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.os.vibrator is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.usage is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.server is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.wm.shell is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.view.inputmethod is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.backup is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.view.accessibility is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: android.media.audio is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.server.am is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-25 06:14:46.487 10658 10658 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-25 06:14:46.487 10658 10658 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-25 06:14:46.488 10658 10658 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-25 06:14:46.488 10658 10658 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-25 06:14:46.488 10658 10658 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-25 06:14:46.488 10658 10658 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-25 06:14:46.488 10658 10658 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-25 06:14:46.489 10658 10658 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-25 06:14:46.489 10658 10658 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-25 06:14:46.489 10658 10658 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-25 06:14:46.490 10658 10658 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-25 06:14:46.492 10658 10658 D UiAutomationConnection: Created on user UserHandle{0}
+12-25 06:14:46.492 10658 10658 I UiAutomation: Initialized for user 0 on display 0
+12-25 06:14:46.492 10658 10658 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-25 06:14:46.493   669  2161 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-25 06:14:46.493   669  2161 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-25 06:14:46.493   669  2161 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:46.493   669  2161 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:46.494  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:46.494  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:46.494  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:46.494  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:46.494  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:46.494  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:46.495  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:46.495  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:46.495  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:46.495  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:46.495  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:46.495  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:46.495  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:46.496  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:46.496  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:46.496  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.496  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.496  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.496  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.496   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497 10658 10670 V UiAutomation: Init UiAutomation@e7b9412[id=4, displayId=0, flags=0]
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.497   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.498   669   669 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-25 06:14:46.499   669  2112 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:46.499   669  2112 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:46.500   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.500   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.500   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.500   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.500   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.501  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:46.501  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:46.501  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:46.501   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.502  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:46.502   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.502   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.502   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:46.502  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:46.502  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:46.502  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:46.502  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:46.502  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:46.502  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:46.502  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:46.502  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:46.503  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:46.503  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.503  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.503  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:46.503  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:47.505 10658 10658 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-25 06:14:47.506   669  2091 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:47.506   669  2091 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:47.506   669  2091 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-25 06:14:47.507  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:47.507 10658 10658 D AndroidRuntime: Shutting down VM
+12-25 06:14:47.507  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:47.507 10658 10667 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:47.507  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:47.507  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:47.507  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:47.507 10658 10671 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:47.507   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508 10658 10668 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.508   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.509   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.509   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.509   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.509   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.509   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.510  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:47.510  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:47.510  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:47.510  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:47.510  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:47.512  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:47.512  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:47.521   669   669 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-25 06:14:47.527  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:47.527  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:47.528  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:47.528  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:47.528  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:47.528  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:48.038   669   974 D WifiClientModeImpl[39966:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-25 06:14:48.039   669   974 D WifiDataStall: tx tput in kbps: 37000
+12-25 06:14:48.039   669   974 D WifiDataStall: rx tput in kbps: 37000
+12-25 06:14:48.039   669   974 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:48.039   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:48.039   669   974 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1773758692 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-25 06:14:48.039   669   974 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-25 06:14:48.039   669   974 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1058473895 RSSI -50 txSpeed -1
+12-25 06:14:48.039   669   974 D WifiClientModeImpl[39966:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:-1412008985] score=60
+12-25 06:14:48.208   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.216   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.461 10679 10679 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-25 06:14:48.466 10679 10679 I AndroidRuntime: Using default boot image
+12-25 06:14:48.466 10679 10679 I AndroidRuntime: Leaving lock profiling enabled
+12-25 06:14:48.470 10679 10679 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 06:14:48.470 10679 10679 I app_process: Using CollectorTypeCMC GC.
+12-25 06:14:48.555 10679 10679 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 06:14:48.567 10679 10679 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:48.567 10679 10679 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-25 06:14:48.567 10679 10679 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-25 06:14:48.568 10679 10679 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:48.569 10679 10679 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:48.571 10679 10679 W app_process: Unexpected CPU variant for x86: x86_64.
+12-25 06:14:48.571 10679 10679 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-25 06:14:48.573 10679 10679 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-25 06:14:48.574 10679 10679 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-25 06:14:48.599 10679 10679 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-25 06:14:48.599 10679 10679 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 06:14:48.602 10679 10679 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-25 06:14:48.602 10679 10679 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-25 06:14:48.603 10679 10679 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-25 06:14:48.603 10679 10679 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-25 06:14:48.603 10679 10679 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-25 06:14:48.603 10679 10679 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-25 06:14:48.603 10679 10679 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-25 06:14:48.604 10679 10679 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: android.app.admin.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: android.database.sqlite is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-25 06:14:48.604 10679 10679 I AconfigPackage: android.companion is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: android.service.controls.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.text.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.intentresolver is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.server.dreams is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: com.android.hardware.input is mapped to system
+12-25 06:14:48.605 10679 10679 I AconfigPackage: android.sdk is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: com.android.input.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.tracing is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.app.job is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.content.res is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.net.platform.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.server.app is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: android.speech.flags is mapped to system
+12-25 06:14:48.606 10679 10679 I AconfigPackage: com.android.server.stats is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.car.feature is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.adpf is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.location.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.app.assist.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.server.net is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.internal.jank is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.providers.settings is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.multiuser is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.media.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.server.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.shell.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.hardware.radio is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: suspend_service.flags is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: android.media.midi is mapped to system
+12-25 06:14:48.607 10679 10679 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.service.notification is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.app.jank is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.app.wearable is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.media.audio is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.service.chooser is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.compat is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.alarm is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.apex.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.app.usage is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.utils is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.chre.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.content.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.media.codec is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.internal.os is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.app is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.security.keystore2 is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.hardware.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.policy is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.egg.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.security is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.service.autofill is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.view.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.systemui is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: android.widget.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-25 06:14:48.608 10679 10679 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.nfc is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.permission.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.service.voice.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.content.pm is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.os is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.service.dreams is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.provider is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.job is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.webkit is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.credentials.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.notification is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.appwidget.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.window.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.adaptiveauth is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.media.tv.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.os.vibrator is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.usage is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.server is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.wm.shell is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.view.inputmethod is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.backup is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.view.accessibility is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: android.media.audio is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.server.am is mapped to system
+12-25 06:14:48.609 10679 10679 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-25 06:14:48.611 10679 10679 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-25 06:14:48.611 10679 10679 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-25 06:14:48.611 10679 10679 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-25 06:14:48.611 10679 10679 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-25 06:14:48.612 10679 10679 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-25 06:14:48.612 10679 10679 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-25 06:14:48.613 10679 10679 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-25 06:14:48.614 10679 10679 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-25 06:14:48.614 10679 10679 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-25 06:14:48.614 10679 10679 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-25 06:14:48.615 10679 10679 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-25 06:14:48.615 10679 10679 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-25 06:14:48.615 10679 10679 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-25 06:14:48.616 10679 10679 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-25 06:14:48.617 10679 10679 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-25 06:14:48.617 10679 10679 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-25 06:14:48.618 10679 10679 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-25 06:14:48.618 10679 10679 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-25 06:14:48.618 10679 10679 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-25 06:14:48.619 10679 10679 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-25 06:14:48.619 10679 10679 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-25 06:14:48.619 10679 10679 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-25 06:14:48.619 10679 10679 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-25 06:14:48.619 10679 10679 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-25 06:14:48.620 10679 10679 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-25 06:14:48.620 10679 10679 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-25 06:14:48.620 10679 10679 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-25 06:14:48.620 10679 10679 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-25 06:14:48.620 10679 10679 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-25 06:14:48.620 10679 10679 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-25 06:14:48.621 10679 10679 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-25 06:14:48.621 10679 10679 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-25 06:14:48.623 10679 10679 D UiAutomationConnection: Created on user UserHandle{0}
+12-25 06:14:48.623 10679 10679 I UiAutomation: Initialized for user 0 on display 0
+12-25 06:14:48.623 10679 10679 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-25 06:14:48.624   669  2161 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-25 06:14:48.624   669  2161 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-25 06:14:48.624   669  2161 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:48.625   669  2161 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:48.625  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:48.625  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:48.625  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:48.625  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:48.625  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:48.625  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:48.625  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.626   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.627   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.628   669   669 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-25 06:14:48.628  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:48.628  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:48.628  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:48.628  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:48.632 10679 10691 V UiAutomation: Init UiAutomation@43877c[id=5, displayId=0, flags=0]
+12-25 06:14:48.633  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:48.633  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:48.653   669  2091 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:48.656   669  2091 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.656   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:48.657  1636  8397 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:48.659  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:48.659  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:48.659  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:48.659  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:48.660  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:48.660  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:48.660  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:48.660  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:48.660  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:48.660  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:48.664  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:48.664  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:48.664  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:48.674  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:49.221   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.716 10679 10679 W AccessibilityNodeInfoDumper: Fetch time: 77ms
+12-25 06:14:49.717   669  1527 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:49.717   669  1527 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:49.717   669  1527 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718  1636  8397 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:49.718  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:49.718  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:49.718  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:49.718 10679 10679 D AndroidRuntime: Shutting down VM
+12-25 06:14:49.718  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:49.718  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:49.718  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:49.718  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:49.718  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.718   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719 10679 10692 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:49.719 10679 10689 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719 10679 10688 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.719  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:49.719  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:49.720  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:49.720  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:49.720  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:49.720  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:49.720  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:49.720  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:49.722   669   669 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-25 06:14:50.166   669   770 D ActivityManager: sync unfroze 6823 com.google.android.apps.photos for 6
+12-25 06:14:50.168   669  2091 W ProcessStats: Tracking association SourceState{e414638 system/1000 ImpBg #7410} whose proc state 6 is better than process ProcessState{f6aa9d1 com.google.android.apps.photos/10157 pkg=com.google.android.apps.photos} proc state 14 (9 skipped)
+12-25 06:14:50.172   669  2091 D CompatChangeReporter: Compat change id reported: 311402873; UID 10157; state: ENABLED
+12-25 06:14:50.172   669  2091 D CompatChangeReporter: Compat change id reported: 323349338; UID 10157; state: ENABLED
+12-25 06:14:50.173   669  2091 W JobScheduler: Job didn't exist in JobStore: 814c467 #u0a157/1034 com.google.android.apps.photos/com.google.android.libraries.social.mediamonitor.MediaMonitorJobSchedulerService
+12-25 06:14:50.177   669  2091 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.177   669  2091 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.180   453   489 I netd    : tetherGetStats() -> {[]} <0.39ms>
+12-25 06:14:50.190   669  2165 W JobInfo : Job 'com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskJobService#1043' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-25 06:14:50.201   669  2091 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.201   669  2091 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.207  6823 10695 I XmpUtil : XMP parse: only JPEG file is supported
+12-25 06:14:50.214   669  2161 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.215   669  2161 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+12-25 06:14:50.302   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.303   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.367  1237  1488 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-25 06:14:50.622 10699 10699 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-25 06:14:50.625 10699 10699 I AndroidRuntime: Using default boot image
+12-25 06:14:50.625 10699 10699 I AndroidRuntime: Leaving lock profiling enabled
+12-25 06:14:50.627 10699 10699 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 06:14:50.627 10699 10699 I app_process: Using CollectorTypeCMC GC.
+12-25 06:14:50.681 10699 10699 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 06:14:50.688 10699 10699 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:50.688 10699 10699 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-25 06:14:50.689 10699 10699 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-25 06:14:50.689 10699 10699 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:50.690 10699 10699 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-25 06:14:50.691 10699 10699 W app_process: Unexpected CPU variant for x86: x86_64.
+12-25 06:14:50.691 10699 10699 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-25 06:14:50.692 10699 10699 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-25 06:14:50.692 10699 10699 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-25 06:14:50.707 10699 10699 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-25 06:14:50.707 10699 10699 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 06:14:50.709 10699 10699 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-25 06:14:50.709 10699 10699 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-25 06:14:50.710 10699 10699 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-25 06:14:50.710 10699 10699 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-25 06:14:50.710 10699 10699 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-25 06:14:50.710 10699 10699 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-25 06:14:50.710 10699 10699 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.admin.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.database.sqlite is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.companion is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.service.controls.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.text.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.intentresolver is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.dreams is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.hardware.input is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.sdk is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.input.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.tracing is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.job is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.content.res is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.net.platform.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.server.app is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.speech.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.stats is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.car.feature is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.adpf is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.location.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.assist.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.net is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.internal.jank is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.providers.settings is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.multiuser is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.media.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.server.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-25 06:14:50.711 10699 10699 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.shell.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.hardware.radio is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: suspend_service.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.media.midi is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.service.notification is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.app.jank is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.app.wearable is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.media.audio is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.service.chooser is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.compat is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.alarm is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.apex.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.app.usage is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.utils is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.chre.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.content.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.media.codec is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.internal.os is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.app is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.security.keystore2 is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: android.hardware.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-25 06:14:50.712 10699 10699 I AconfigPackage: com.android.server.policy is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.egg.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.security is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.service.autofill is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.view.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.systemui is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.widget.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.nfc is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.permission.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.service.voice.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.content.pm is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.os is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.service.dreams is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.provider is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.job is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.webkit is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.credentials.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.notification is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.appwidget.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.window.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.adaptiveauth is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.media.tv.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.os.vibrator is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.usage is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.server is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.wm.shell is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.view.inputmethod is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.backup is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.view.accessibility is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: android.media.audio is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.server.am is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-25 06:14:50.713 10699 10699 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-25 06:14:50.714 10699 10699 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-25 06:14:50.714 10699 10699 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-25 06:14:50.715 10699 10699 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-25 06:14:50.715 10699 10699 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-25 06:14:50.715 10699 10699 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-25 06:14:50.715 10699 10699 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-25 06:14:50.715 10699 10699 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-25 06:14:50.716 10699 10699 D UiAutomationConnection: Created on user UserHandle{0}
+12-25 06:14:50.717 10699 10699 I UiAutomation: Initialized for user 0 on display 0
+12-25 06:14:50.717 10699 10699 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-25 06:14:50.717   669  2161 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-25 06:14:50.717   669  2161 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-25 06:14:50.717   669  2161 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:50.718   669  2161 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:50.718  1636  8397 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.719   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720 10699 10711 V UiAutomation: Init UiAutomation@20b7ae6[id=6, displayId=0, flags=0]
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.720   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.721  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:50.721  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:50.721  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:50.721   669  2165 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:50.721   669  2165 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:50.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.721   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.722   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.721  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:50.722  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:50.722  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:50.722  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:50.722  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:50.722  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.723   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:50.724  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.724   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:50.725   669   669 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-25 06:14:50.726  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:50.727  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:50.727  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.727  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.727  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.727  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:50.728  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:50.728  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:50.729  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:50.729  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:50.729  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:50.729  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:50.729  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:50.732  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:50.732  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:50.732  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:50.732  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:50.733  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:50.733  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:50.733  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:50.748  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:50.748  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.748  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.748  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:50.748  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:51.041   669   974 D WifiClientModeImpl[39966:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-25 06:14:51.041   669   974 D WifiDataStall: tx tput in kbps: 37000
+12-25 06:14:51.041   669   974 D WifiDataStall: rx tput in kbps: 37000
+12-25 06:14:51.041   669   974 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:51.041   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:51.041   669   974 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1773758692 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-25 06:14:51.041   669   974 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-25 06:14:51.041   669   974 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1058473895 RSSI -50 txSpeed -1
+12-25 06:14:51.042   669   974 D WifiClientModeImpl[39966:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3003] from screen [on:0 period:-1412005982] score=60
+12-25 06:14:51.804 10699 10699 W AccessibilityNodeInfoDumper: Fetch time: 77ms
+12-25 06:14:51.805   669  2091 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-25 06:14:51.805   669  2091 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 06:14:51.805   669  2091 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-25 06:14:51.805  1636  1655 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806 10699 10709 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.806 10699 10699 D AndroidRuntime: Shutting down VM
+12-25 06:14:51.806   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.807   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.807 10699 10708 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-25 06:14:51.808  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:51.808  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:51.808  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:51.808  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:51.808  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:51.808  1636  1863 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-25 06:14:51.808  1636  1863 I AiAiEcho: EchoTargets: 
+12-25 06:14:51.808  1636  1863 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 06:14:51.808  1636  1863 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-25 06:14:51.808  1636  1863 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-25 06:14:51.810  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 06:14:51.810  1636  1863 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 06:14:51.823   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.823   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.823   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.823   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:51.824   669   669 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-25 06:14:51.827  1063  1063 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 06:14:51.828  1351  1351 D SsBaseTemplateCard: No text view can be set up
+12-25 06:14:51.828  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:51.828  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:51.828  1351  1351 D SsBaseTemplateCard: Passed-in item info is null
+12-25 06:14:51.828  1351  1351 I SsBaseTemplateCard: Secondary card pane is null
+12-25 06:14:52.239   669   699 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:52.289   669  2161 D ActivityManager: sync unfroze 1765 com.google.android.gms for 6
+12-25 06:14:52.290   669  2161 D ActivityManager: sync unfroze 4633 com.google.android.adservices.api for 6
+12-25 06:14:52.295  1415 10455 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 759 [CONTEXT service_id=218 ]
+12-25 06:14:52.299  1415 10203 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 759 [CONTEXT service_id=218 ]
+12-25 06:14:52.304   453   489 I netd    : tetherGetStats() -> {[]} <0.38ms>
+12-25 06:14:52.707 10720 10720 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: activity
+12-25 06:14:53.037 10487 10546 I phone.app.trial: AssetManager2(0x7c8a04012bb8) locale list changing from [] to [en-US]
+12-25 06:14:53.040   669  2161 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10110, packageName = null, attributionTag = null, token = android.os.Binder@f5144b0, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-25 06:14:53.040   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-25 06:14:53.040   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-25 06:14:53.040   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-25 06:14:53.040   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-25 06:14:53.041   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-25 06:14:53.043   530   947 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-25 06:14:53.044   669  2161 I ActivityTaskManager: START u0 {act=android.intent.action.CHOOSER cat=[android.intent.category.DEFAULT] flg=0x1 xflg=0x4 cmp=com.android.intentresolver/.ChooserActivityLauncher clip={text/uri-list hasLabel(0) {U(content)}} (has extras)} with LAUNCH_MULTIPLE from uid 10217 (rr=192561404) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-25 06:14:53.044  1063  1144 V WindowManagerShell: Transition requested (#109): android.os.BinderProxy@c704eaf TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=25 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=test.phone.app.trial/test.phone.app.MainActivity } baseActivity=ComponentInfo{test.phone.app.trial/test.phone.app.MainActivity} topActivity=ComponentInfo{com.android.intentresolver/com.android.intentresolver.ChooserActivity} origActivity=null realActivity=ComponentInfo{test.phone.app.trial/test.phone.app.MainActivity} numActivities=2 lastActiveTime=760767 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@e2502bc} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{5ffa245 com.android.intentresolver.ChooserActivityLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(269, 600 - 812, 1680) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2280) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 109 }
+12-25 06:14:53.044  1063  1144 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+12-25 06:14:53.053   669  2161 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-25 06:14:53.053   669  2161 W IPCThreadState: Sending oneway calls to frozen process.
+12-25 06:14:53.056   669  1022 D BackgroundInstallControlService: Package event received: 0
+12-25 06:14:53.056   669  2161 D ActivityManager: quick sync unfreeze 7030 for 1
+12-25 06:14:53.060   669   694 D ActivityManager: sync unfroze 7030 com.android.intentresolver for 1
+12-25 06:14:53.061   530   530 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-25 06:14:53.062   669  1022 D BackgroundInstallControlService: Package event received: 0
+12-25 06:14:53.066   669  1022 D BackgroundInstallControlService: Package event received: 0
+12-25 06:14:53.066   669  1022 D BackgroundInstallControlService: Package event received: 0
+12-25 06:14:53.068  7030  7043 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-25 06:14:53.069  7030  7043 I EGL_emulation: Opening libGLESv2_emulation.so
+12-25 06:14:53.086  7030  7030 I ChooserActivity: onCreate
+12-25 06:14:53.099  7030  7030 I ChooserHelper: CREATE
+12-25 06:14:53.100  7030  7030 I ChooserHelper: ActivityModel(intent=Intent { act=android.intent.action.CHOOSER cat=[android.intent.category.DEFAULT] flg=0x800001 xflg=0x4 cmp=com.android.intentresolver/.ChooserActivityLauncher clip={text/uri-list hasLabel(0) {U(content)}} (has extras) }, launchedFromUid=10217, launchedFromPackage=test.phone.app.trial, referrer=android-app://test.phone.app.trial, isTaskRoot=false)
+12-25 06:14:53.101  7030  7030 W ChooserHelper: ['android.intent.extra.TITLE']: Ignored. deprecated in P. You may wish to set a preview title by using EXTRA_TITLE property of the wrapped EXTRA_INTENT.
+12-25 06:14:53.102  7030  9386 D UserRepository: userStateList: []
+12-25 06:14:53.102  7030  9386 D UserRepository: userEvent: Initialize
+12-25 06:14:53.104  7030  9386 D UserRepository: userStateList: [UserWithState(user=User(id=0, role=PERSONAL), available=true)]
+12-25 06:14:53.109  7030  7030 D ShortcutLoader: [34o5ru] reset shortcut loader for user UserHandle{0}
+12-25 06:14:53.110  7030 10727 D ShortcutLoader: [34o5ru] querying direct share targets for user UserHandle{0}
+12-25 06:14:53.110  7030 10727 D ShortcutLoader: [34o5ru] query AppPredictor for user UserHandle{0}
+12-25 06:14:53.110  7030  7030 D ChooserActivity: createMultiProfilePagerAdapter
+12-25 06:14:53.113  1636  1636 I AiAiEcho: AppPredictionInputConnectorImpl#createPredictionSession
+12-25 06:14:53.113  1636  1636 I AiAiEcho: SharesheetManagerImpl#onCreatePredictionSession finished.
+12-25 06:14:53.120  1636  1863 I AiAiEcho:  shortcutManager#getShareTargets finished with 0 shortcuts.
+12-25 06:14:53.120  1636  1863 I AiAiPeopleSuggest: EchoSharesheetPredictorImpl predictDirectShare
+12-25 06:14:53.121  1636  1863 I AiAiPeopleSuggest: EchoSharesheetPredictorImpl predictDirectShare finishes, 0 result
+12-25 06:14:53.122  7030  9386 D ShortcutLoader: [34o5ru] AppPredictor query duration for user UserHandle{0}: 11 ms
+12-25 06:14:53.122  7030  9386 D ShortcutLoader: [34o5ru] receive app targets from AppPredictor
+12-25 06:14:53.122  7030  9386 D ShortcutLoader: [34o5ru] query ShortcutManager for user UserHandle{0}
+12-25 06:14:53.122  7030  9386 D ShortcutLoader: [34o5ru] receive shortcuts from ShortcutManager for user UserHandle{0}
+12-25 06:14:53.125  7030  7043 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-25 06:14:53.142  7030  7058 D AbstractResolverComp: Setting watchdog timer for 500ms
+12-25 06:14:53.143  1636  1636 I AiAiPeopleSuggest: EchoSharesheetPredictorImpl predictAppShare
+12-25 06:14:53.144  1636  1636 I AiAiPeopleSuggest: EchoSharesheetPredictorImpl predictAppShare finishes, 6 result
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: AppPredictionService response received
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #0: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #1: ComponentInfo{com.google.android.gm/com.google.android.gm.ComposeActivityGmailExternal}
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #2: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #3: ComponentInfo{com.android.bips/com.android.bips.PdfPrintActivity}
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #4: ComponentInfo{com.google.android.bluetooth/com.android.bluetooth.opp.BluetoothOppLauncherActivity}
+12-25 06:14:53.152  7030 10733 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #5: ComponentInfo{com.google.android.gms/com.google.android.gms.nearby.sharing.send.SendActivity}
+12-25 06:14:53.156  7030  7030 W ChooserActions: No data available to copy to clipboard
+12-25 06:14:53.164  7030  7030 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-25 06:14:53.165  7030  7030 D ChooserActivity: System Time Cost is 59
+12-25 06:14:53.166  7030  7030 I ChooserHelper: START
+12-25 06:14:53.167  7030  7030 D ChooserActivity: onResume: com.android.intentresolver/.ChooserActivityLauncher
+12-25 06:14:53.167  7030  7030 I ChooserHelper: RESUME
+12-25 06:14:53.169   669  2091 D CoreBackPreview: Window{3af6937 u0 com.android.intentresolver/com.android.intentresolver.ChooserActivityLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ee7540d, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-25 06:14:53.174  7030  7030 W RecyclerView: No adapter attached; skipping layout
+12-25 06:14:53.174  7030  7030 W View    : requestLayout() improperly called by androidx.recyclerview.widget.RecyclerView{72ff657 VFED..... ......ID 0,0-1080,0 #10204c2 android:id/resolver_list} during layout: running second layout pass
+12-25 06:14:53.341 10735 10735 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: activity
+12-25 06:14:53.372 10738 10738 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: activity
+12-25 06:14:53.488 10743 10743 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-25 06:14:53.488 10743 10743 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-25 06:14:53.488 10743 10743 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-25 06:14:53.490   530   605 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-25 06:14:53.490   530   605 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-25 06:14:53.697     0     0 I servicemanager: Caller(pid=10743,uid=0,sid=u:r:su:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-25 06:14:53.705     0     0 I servicemanager: Caller(pid=10743,uid=0,sid=u:r:su:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-25 06:14:53.715     0     0 I servicemanager: Caller(pid=10743,uid=0,sid=u:r:su:s0) Found mapper/ranchu in device VINTF manifest.
+12-25 06:14:53.628  7030  7030 D ChooserActivity: onListRebuilt(listAdapter.userHandle=UserHandle{0}, rebuildComplete=false)
+12-25 06:14:53.630  7030  7030 D ChooserListAdapter: getDisplayResolveInfoCount() == 0
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.gms/com.google.android.gms.nearby.sharing.send.SendActivity}, intent component: ComponentInfo{com.google.android.gms/com.google.android.gms.nearby.sharing.send.SendActivity}
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}, intent component: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.gm/com.google.android.gm.ComposeActivityGmailExternal}, intent component: ComponentInfo{com.google.android.gm/com.google.android.gm.ComposeActivityGmailExternal}
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}, intent component: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.android.bips/com.android.bips.PdfPrintActivity}, intent component: ComponentInfo{com.android.bips/com.android.bips.PdfPrintActivity}
+12-25 06:14:53.630  7030  7030 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.bluetooth/com.android.bluetooth.opp.BluetoothOppLauncherActivity}, intent component: ComponentInfo{com.google.android.bluetooth/com.android.bluetooth.opp.BluetoothOppLauncherActivity}
+12-25 06:14:53.644  1063  1074 V WindowManagerShell: onTransitionReady(transaction=2873333123945)
+12-25 06:14:53.644  1063  1144 V WindowManagerShell: onTransitionReady (#109) android.os.BinderProxy@c704eaf: {id=109 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-25 06:14:53.644  1063  1144 V WindowManagerShell:         {m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{136591843 u0 com.android.intentresolver/.ChooserActivityLauncher)/@0x7a74d9a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ffeeedf4 component=com.android.intentresolver/.ChooserActivity opt={t=FROM_STYLE mUserId=0}}
+12-25 06:14:53.644  1063  1144 V WindowManagerShell:     ]}
+12-25 06:14:53.644  1063  1144 V WindowManagerShell: Playing animation for (#109) android.os.BinderProxy@c704eaf@0
+12-25 06:14:53.644  1063  1144 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-25 06:14:53.644  1063  1144 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=109 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{136591843 u0 com.android.intentresolver/.ChooserActivityLauncher)/@0x7a74d9a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ffeeedf4 component=com.android.intentresolver/.ChooserActivity opt={t=FROM_STYLE mUserId=0}}]}
+12-25 06:14:53.645  1063  1144 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@f5022c8 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e67ef61, appThread = android.app.IApplicationThread$Stub$Proxy@336aa86, debugName = overlayBackTransition }}
+12-25 06:14:53.645  1063  1144 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@fdf9f47, appThread = android.app.IApplicationThread$Stub$Proxy@ca8a374, debugName = LauncherToDream }}
+12-25 06:14:53.645  1063  1144 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@553209d, appThread = android.app.IApplicationThread$Stub$Proxy@ec2e912, debugName = QuickstepLaunchHome }}
+12-25 06:14:53.645  1063  1144 V WindowManagerShell:  Delegate animation for (#109) to null
+12-25 06:14:53.645  1063  1144 V WindowManagerShell: start default transition animation, info = {id=109 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{136591843 u0 com.android.intentresolver/.ChooserActivityLauncher)/@0x7a74d9a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ffeeedf4 component=com.android.intentresolver/.ChooserActivity opt={t=FROM_STYLE mUserId=0}}]}
+12-25 06:14:53.645  1063  1144 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@59ca966 animAttr=0x4 type=OPEN isEntrance=true
+12-25 06:14:53.646  1063  1144 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@ea817a7
+12-25 06:14:53.656   669   691 I ActivityTaskManager: Displayed com.android.intentresolver/.ChooserActivityLauncher for user 0: +599ms
+12-25 06:14:53.656   669   691 V WindowManager: Sent Transition (#109) createdAt=12-25 06:14:53.041 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=25 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=test.phone.app.trial/test.phone.app.MainActivity } baseActivity=ComponentInfo{test.phone.app.trial/test.phone.app.MainActivity} topActivity=ComponentInfo{com.android.intentresolver/com.android.intentresolver.ChooserActivity} origActivity=null realActivity=ComponentInfo{test.phone.app.trial/test.phone.app.MainActivity} numActivities=2 lastActiveTime=760767 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{6f03abf Task{1c2a385 #25 type=standard A=10217:test.phone.app.trial}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{1040228 com.android.intentresolver.ChooserActivityLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(269, 600 - 812, 1680) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2280) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 109 }
+12-25 06:14:53.656   669   691 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-25 06:14:53.656   669   691 V WindowManager:     info={id=109 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-25 06:14:53.656   669   691 V WindowManager:         {m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{136591843 u0 com.android.intentresolver/.ChooserActivityLauncher)/@0xf233e3c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ffeeedf4 component=com.android.intentresolver/.ChooserActivity opt={t=FROM_STYLE mUserId=0}}
+12-25 06:14:53.656   669   691 V WindowManager:     ]}
+12-25 06:14:53.670  7030 10732 I .intentresolver: AssetManager2(0x7c8a04014e18) locale list changing from [] to [en-US]
+12-25 06:14:53.684  7030 10727 W HWUI    : Image decoding logging dropped!
+12-25 06:14:53.686  7030  7043 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-25 06:14:53.686  7030  7043 I EGL_emulation: Opening libGLESv2_emulation.so
+12-25 06:14:53.688  7030  9391 I .intentresolver: AssetManager2(0x7c8a04007358) locale list changing from [] to [en-US]
+12-25 06:14:53.688  7030 10728 I .intentresolver: AssetManager2(0x7c8a040192d8) locale list changing from [] to [en-US]
+12-25 06:14:53.689  7030 10730 I .intentresolver: AssetManager2(0x7c8a04010f98) locale list changing from [] to [en-US]
+12-25 06:14:53.696  7030 10746 I .intentresolver: AssetManager2(0x7c8a0401f098) locale list changing from [] to [en-US]
+12-25 06:14:53.706  7030 10730 W HWUI    : Image decoding logging dropped!
+12-25 06:14:53.709  7030  7043 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-25 06:14:53.714  7030 10747 W HWUI    : Image decoding logging dropped!
+12-25 06:14:53.732  7030  7030 D ChooserActivity: onListRebuilt(listAdapter.userHandle=UserHandle{0}, rebuildComplete=true)
+12-25 06:14:53.736  7030  7030 D ChooserActivity: app target loading time 599 ms
+12-25 06:14:53.744  7030  7058 I .intentresolver: AssetManager2(0x7c8a04023b98) locale list changing from [] to [en-US]
+12-25 06:14:53.936  1063  1170 W Looper  : Slow delivery took 160ms wmshell.anim app=com.android.systemui main=false group=FOREGROUND h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@be51398 m=0
+12-25 06:14:53.995  1063  1170 W Looper  : Drained
+12-25 06:14:54.079   669   974 D WifiClientModeImpl[39966:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=36 freq=2437 RxLinkSpeed=2
+12-25 06:14:54.080   669   974 D WifiDataStall: tx tput in kbps: 37000
+12-25 06:14:54.080   669   974 D WifiDataStall: rx tput in kbps: 37000
+12-25 06:14:54.080   669   974 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-25 06:14:54.080   669   974 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-25 06:14:54.081   669   974 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1773758692 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 36Mbps, Tx Link speed: 36Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-25 06:14:54.081   669   974 D WifiScoreCard: txRate: 2 txSpeed: 36
+12-25 06:14:54.081   669   974 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1058473895 RSSI -50 txSpeed -1
+12-25 06:14:54.081   669   974 D WifiClientModeImpl[39966:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=36 tx=1.8, 0.0, 0.0 rx=2.1 bcn=0 [on:0 tx:0 rx:0 period:3039] from screen [on:0 period:-1412002943] score=60
+12-25 06:14:54.266  1063  1144 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#109) android.os.BinderProxy@c704eaf@0
+12-25 06:14:54.269   669   691 V WindowManager: Finish Transition (#109): created at 12-25 06:14:53.041 collect-started=0.023ms request-sent=3.156ms started=8.159ms ready=15.765ms sent=602.435ms commit=17.115ms finished=1225.689ms
+12-25 06:14:54.271  1063  1144 V WindowManagerShell: Track 0 became idle
+12-25 06:14:54.271  1063  1144 V WindowManagerShell: All active transition animations finished
+12-25 06:14:54.614     0     0 I logd    : logdr: UID=0 GID=0 PID=10749 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
